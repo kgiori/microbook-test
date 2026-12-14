@@ -53,6 +53,10 @@ let answers = [];      // answers[i] = one of CHOICES, or undefined
 let score = 0;
 let finished = false;
 
+// ---- Confetti reward for a perfect score ----
+let confetti = [];     // particles fired by two cannons at the bottom corners
+const CONFETTI_COLORS = ['#00779c', '#a95500', '#B1529A', 'gold', 'limegreen', 'tomato', 'deepskyblue'];
+
 // ---- Controls ----
 let choiceButtons = [];
 let nextButton, restartButton;
@@ -104,6 +108,7 @@ function restart() {
   answers = [];
   score = 0;
   finished = false;
+  confetti = [];
   updateButtons();
 }
 
@@ -117,7 +122,10 @@ function choose(label) {
 function goNext() {
   if (finished || answers[current] === undefined) return;
   if (current < SNIPPETS.length - 1) current++;
-  else finished = true;
+  else {
+    finished = true;
+    if (score === SNIPPETS.length) fireConfetti();
+  }
   updateButtons();
 }
 
@@ -155,6 +163,57 @@ function draw() {
   textSize(14);
   textAlign(LEFT, BOTTOM);
   text('Illustrative code in a Python-like language.', margin, drawHeight - 6);
+
+  drawConfetti();
+}
+
+// Two cannons, one in each bottom corner of the drawing region, aimed
+// up and toward the middle
+function fireConfetti() {
+  confetti = [];
+  for (let side = 0; side < 2; side++) {
+    const x0 = side === 0 ? 0 : canvasWidth;
+    const dir = side === 0 ? 1 : -1;
+    for (let n = 0; n < 90; n++) {
+      const angle = radians(random(50, 75));     // degrees above horizontal
+      const speed = random(9, 17);
+      confetti.push({
+        x: x0, y: drawHeight - 4,
+        vx: dir * cos(angle) * speed,
+        vy: -sin(angle) * speed,
+        size: random(6, 11),
+        spin: random(-0.3, 0.3),
+        angle: random(TWO_PI),
+        color: random(CONFETTI_COLORS),
+        life: random(160, 240)                    // frames before it fades out
+      });
+    }
+  }
+}
+
+function drawConfetti() {
+  if (confetti.length === 0) return;
+  noStroke();
+  for (const p of confetti) {
+    p.vy += 0.25;            // gravity
+    p.vx *= 0.99;            // air drag
+    p.vy *= 0.99;
+    p.x += p.vx;
+    p.y += p.vy;
+    p.angle += p.spin;
+    p.life--;
+    // Only draw inside the drawing region, never over the buttons
+    if (p.y > drawHeight - p.size) continue;
+    push();
+    translate(p.x, p.y);
+    rotate(p.angle);
+    const c = color(p.color);
+    c.setAlpha(constrain(p.life * 4, 0, 255));
+    fill(c);
+    rect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+    pop();
+  }
+  confetti = confetti.filter(p => p.life > 0 && p.y < drawHeight + 40);
 }
 
 function drawSnippet() {

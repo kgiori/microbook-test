@@ -371,11 +371,68 @@ function choose(id) {
 
 function nextQuestion() {
   if (q < QUIZ.length - 1) { q++; quizAnswer = null; side = 'front'; }
-  else quizDone = true;
+  else {
+    quizDone = true;
+    if (quizScore === QUIZ.length) fireConfetti();
+  }
   render();
 }
 
+// ---------- confetti reward for a perfect quiz score ----------
+// Two cannons in the bottom corners of the board area fire confetti
+// on a canvas laid over the sim; it lets clicks pass through.
+const CONFETTI_COLORS = ['#00779c', '#a95500', '#B1529A', 'gold', 'limegreen', 'tomato', 'deepskyblue'];
+let confetti = [];
+let confettiRunning = false;
+
+function fireConfetti() {
+  const canvas = document.getElementById('confetti');
+  const main = document.querySelector('main');
+  canvas.width = main.clientWidth;
+  canvas.height = main.clientHeight;
+  const floorY = document.querySelector('.board-wrap').getBoundingClientRect().bottom -
+                 main.getBoundingClientRect().top;
+  confetti = [];
+  const rand = (a, b) => a + Math.random() * (b - a);
+  for (let side = 0; side < 2; side++) {
+    const dir = side === 0 ? 1 : -1;
+    for (let n = 0; n < 90; n++) {
+      const angle = rand(50, 75) * Math.PI / 180;
+      const speed = rand(9, 17);
+      confetti.push({
+        x: side === 0 ? 0 : canvas.width, y: floorY,
+        vx: dir * Math.cos(angle) * speed, vy: -Math.sin(angle) * speed,
+        size: rand(6, 11), spin: rand(-0.3, 0.3), angle: rand(0, 2 * Math.PI),
+        color: CONFETTI_COLORS[Math.floor(Math.random() * CONFETTI_COLORS.length)],
+        life: rand(160, 240)
+      });
+    }
+  }
+  if (!confettiRunning) { confettiRunning = true; requestAnimationFrame(stepConfetti); }
+}
+
+function stepConfetti() {
+  const canvas = document.getElementById('confetti');
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  for (const p of confetti) {
+    p.vy += 0.25; p.vx *= 0.99; p.vy *= 0.99;
+    p.x += p.vx; p.y += p.vy; p.angle += p.spin; p.life--;
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.angle);
+    ctx.globalAlpha = Math.max(0, Math.min(1, p.life * 4 / 255));
+    ctx.fillStyle = p.color;
+    ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+    ctx.restore();
+  }
+  confetti = confetti.filter(p => p.life > 0 && p.y < canvas.height + 40);
+  if (confetti.length > 0) requestAnimationFrame(stepConfetti);
+  else { confettiRunning = false; ctx.clearRect(0, 0, canvas.width, canvas.height); }
+}
+
 function startQuiz() {
+  confetti = [];
   mode = 'quiz';
   q = 0; quizAnswer = null; quizScore = 0; quizMissed = []; quizDone = false;
   side = 'front';
