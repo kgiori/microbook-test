@@ -38,8 +38,25 @@ nav:
 
   - Chapters:
       - List of Chapters: chapters/index.md
-      # Add chapter entries here as content is generated, e.g.:
-      # - 1. Introduction: chapters/01-introduction/index.md
+      - 1. Physical Computing and MicroBlocks: chapters/01-physical-computing-microblocks/index.md
+      - 2. Teaching for Curiosity and Confidence: chapters/02-teaching-curiosity-confidence/index.md
+      - 3. Getting Set Up: chapters/03-getting-set-up/index.md
+      - 4. Blocks, Scripts and Predictions: chapters/04-blocks-scripts-predictions/index.md
+      - 5. Lighting Up the Display: chapters/05-lighting-up-display/index.md
+      - 6. Text, Timing and Loops: chapters/06-text-timing-loops/index.md
+      - 7. Sensing Tilt and Graphing Data: chapters/07-sensing-tilt-graphing/index.md
+      - 8. Decisions and Randomness: chapters/08-decisions-randomness/index.md
+      - 9. Mapping Values: chapters/09-mapping-values/index.md
+      - 10. Gravity, Free Fall and Magnets: chapters/10-gravity-free-fall-magnets/index.md
+      - 11. Making Sounds: chapters/11-making-sounds/index.md
+      - 12. Pins, Voltage and Analog Input: chapters/12-pins-voltage-analog/index.md
+      - 13. Counting Loops and Custom Blocks: chapters/13-counting-loops-custom-blocks/index.md
+      - 14. Lists, Messages and Radio: chapters/14-lists-messages-radio/index.md
+      - 15. Text as Data and Debugging: chapters/15-text-data-debugging/index.md
+      - 16. Variables, Timers and Games: chapters/16-variables-timers-games/index.md
+      - 17. Sound Synthesis: chapters/17-sound-synthesis/index.md
+      - 18. Number Systems and Maya Numerals: chapters/18-number-systems-maya-numerals/index.md
+      - 19. Leading MicroBlocks Sessions: chapters/19-leading-microblocks-sessions/index.md
 
   - Learning Graph:
       - Introduction: learning-graph/index.md
