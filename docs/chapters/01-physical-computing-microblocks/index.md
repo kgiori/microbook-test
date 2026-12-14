@@ -244,6 +244,10 @@ The sorting activity below lets learners practice exactly that.
 
 #### Diagram: Sensor or Actuator Sorter
 
+<iframe src="../../sims/sensor-actuator-sorter/main.html" height="414px" width="100%" scrolling="no"></iframe>
+
+[Run the Sensor or Actuator Sorter MicroSim Fullscreen](../../sims/sensor-actuator-sorter/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>Sensor or Actuator Sorter</summary>
 Type: microsim
@@ -329,6 +333,10 @@ The **micro:bit V2** is the second version of the board, released in 2020. It ke
 
 #### Diagram: micro:bit V2 Parts Explorer
 
+<iframe src="../../sims/microbit-v2-parts-explorer/main.html" height="574px" width="100%" scrolling="no"></iframe>
+
+[Run the micro:bit V2 Parts Explorer MicroSim Fullscreen](../../sims/microbit-v2-parts-explorer/main.html){ .md-button .md-button--primary }
+
 <details markdown="1">
 <summary>micro:bit V2 Parts Explorer</summary>
 Type: infographic
@@ -337,7 +345,7 @@ Type: infographic
 **Status:** Specified<br/>
 **Bloom Level:** Remember<br/>
 **Bloom Verb:** identify<br/>
-**Learning Objective:** The learner will identify each of the 12 parts of the micro:bit V2 shown in this sim and state whether each is an input, an output, both, or power.
+**Learning Objective:** The learner will identify each of the 14 parts of the micro:bit V2 shown in this sim and state whether each is an input, an output, both, power, or the processor.
 
 **Prerequisites:** input, output, sensor, actuator, micro:bit V2 (all defined in the sections above this block).
 
@@ -349,7 +357,7 @@ Type: infographic
 
 **Content:**
 
-Explore mode shows a picture of the micro:bit V2 with each of these parts selectable. Selecting a part shows its name, its role (Input, Output, Both, or Power) and its description.
+Explore mode shows a picture of the micro:bit V2 with each of these parts selectable. Selecting a part shows its name, its role (Input, Output, Both, Power, or Processor) and its description.
 
 | # | Part | Role | Description shown |
 |---|------|------|-------------------|
@@ -359,12 +367,14 @@ Explore mode shows a picture of the micro:bit V2 with each of these parts select
 | 4 | Touch-sensitive logo | Input | The gold logo on the front. Notices a finger touching it. |
 | 5 | Microphone | Input | Measures sound. |
 | 6 | Speaker | Output | Plays tones and sounds. |
-| 7 | Accelerometer | Input | Measures tilt, shaking and movement. |
+| 7 | Accelerometer | Input | Measures tilt, shaking and movement in three directions: x (left and right), y (forward and back) and z (up and down). |
 | 8 | Magnetometer | Input | Measures magnetic fields, like a compass. |
 | 9 | Radio and Bluetooth | Both | Send and receive messages wirelessly. |
 | 10 | Pins on the edge connector | Both | Connection points along the bottom edge for adding outside parts. |
 | 11 | USB port | Power | Connects to a computer, and powers the board. |
 | 12 | Battery connector | Power | Connector on the back for a small battery pack. |
+| 13 | Reset button | Input | Small button on the back, next to the USB port. Pressing it restarts the board, so the program starts again from the beginning. |
+| 14 | Microcontroller (nRF52833) | Processor | The brain of the board: a small computer on one chip, the nRF52833 made by Nordic Semiconductor. It runs your MicroBlocks program, reads the inputs, controls the outputs and runs the radio. |
 
 Quiz mode prompts, in this order:
 
@@ -393,7 +403,7 @@ Quiz mode prompts, in this order:
 
 **Starting State:** The front of the board is shown with every part selectable and the text "Select a part to learn what it does".
 
-**Chapter Anchors:** The chapter's parts table has 11 rows because it combines Buttons A and B in one row; this sim lists them separately, so it has 12 parts. The chapter says the micro:bit has a 5x5 grid of 25 LEDs, two buttons A and B, an accelerometer, a magnetometer, radio and Bluetooth, pins on the bottom edge, a USB port and a battery connector. It says the V2 adds a speaker, a microphone and a touch-sensitive logo.
+**Chapter Anchors:** The chapter's parts table has 11 rows because it combines Buttons A and B in one row; this sim lists them separately and adds the microcontroller chip and the reset button, so it has 14 parts. The chapter says the micro:bit has a 5x5 grid of 25 LEDs, two buttons A and B, an accelerometer, a magnetometer, radio and Bluetooth, pins on the bottom edge, a USB port and a battery connector. It says the V2 adds a speaker, a microphone and a touch-sensitive logo.
 </details>
 
 !!! mascot-tip "Use the Board's Own Display"
@@ -427,6 +437,10 @@ The last row of the table is the one to remember. Blocks remove syntax errors, b
     Do not tell students that blocks "can't go wrong", or they will be confused the first time a script behaves strangely. Say instead that blocks can't have typing mistakes, and that finding and fixing bugs is a normal part of the fun.
 
 #### Diagram: Syntax Error Hunt
+
+<iframe src="../../sims/syntax-error-hunt/main.html" height="504px" width="100%" scrolling="no"></iframe>
+
+[Run the Syntax Error Hunt MicroSim Fullscreen](../../sims/syntax-error-hunt/main.html){ .md-button .md-button--primary }
 
 <details markdown="1">
 <summary>Syntax Error Hunt</summary>

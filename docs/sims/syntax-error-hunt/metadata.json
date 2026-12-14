@@ -1,0 +1,51 @@
+{
+  "title": "Syntax Error Hunt",
+  "creator": "Kathy Giori",
+  "subject": "Learning MicroBlocks",
+  "description": "Classify 8 short text-code snippets as runs correctly, syntax error, or runs but is wrong, then see the same idea built from blocks.",
+  "date": "2026-12-14",
+  "educational": {
+    "gradeLevel": [
+      "5-8"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Syntax Error Hunt",
+    "learningObjectives": [
+      "Classify each of 8 short text-code snippets as \"Runs correctly\", \"Syntax error\" or \"Runs but is wrong\" by comparing the snippet with its stated goal."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "duration": "10 minutes",
+    "prerequisites": [],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 500
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict, commit, then get feedback",
+    "keyQuestions": [
+      "What is the difference between a syntax error and a bug?",
+      "Why can't blocks have a syntax error?",
+      "Snippet 8 should show \"big\" when x is 5. How would you fix it?"
+    ],
+    "commonMisconceptions": [
+      "Code that looks neat must work.",
+      "A program that runs must be right.",
+      "A syntax error and a bug are the same thing.",
+      "Blocks programs cannot have any mistakes."
+    ],
+    "assessmentOpportunities": []
+  },
+  "chapter": "01-physical-computing-microblocks"
+}

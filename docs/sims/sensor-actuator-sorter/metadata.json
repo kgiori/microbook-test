@@ -1,0 +1,51 @@
+{
+  "title": "Sensor or Actuator Sorter",
+  "creator": "Kathy Giori",
+  "subject": "Learning MicroBlocks",
+  "description": "Sort 12 board parts into sensors, which measure the world, and actuators, which change it, with feedback and a reason after every answer.",
+  "date": "2026-12-14",
+  "educational": {
+    "gradeLevel": [
+      "5-8"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Sensor or Actuator Sorter",
+    "learningObjectives": [
+      "Distinguish sensors from actuators in a set of 12 board parts by deciding whether each part measures the physical world or changes it."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10 minutes",
+    "prerequisites": [],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 410
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict, commit, then get feedback",
+    "keyQuestions": [
+      "Which part was hardest to place? Why?",
+      "The micro:bit's LED display gives off light. Why is it an actuator and not a sensor?",
+      "Name one sensor and one actuator in your classroom or kitchen."
+    ],
+    "commonMisconceptions": [
+      "Anything with a light is a sensor.",
+      "Sensors only measure light.",
+      "A speaker is an input because sound is involved.",
+      "A motor measures how fast it spins."
+    ],
+    "assessmentOpportunities": []
+  },
+  "chapter": "01-physical-computing-microblocks"
+}
