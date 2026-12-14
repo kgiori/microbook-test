@@ -19,9 +19,9 @@ const PARTS = {
   speaker:  { name: 'Speaker', role: 'Output', side: 'back',
               desc: 'Plays tones and sounds.' },
   accel:    { name: 'Accelerometer', role: 'Input', side: 'back',
-              desc: 'Measures tilt, shaking and movement in three directions: x (left and right), y (forward and back) and z (up and down). On the V2 it shares one small chip with the magnetometer.' },
+              desc: 'Measures tilt, shaking and movement in three directions: x (left and right), y (forward and back) and z (up and down).' },
   magnet:   { name: 'Magnetometer', role: 'Input', side: 'back',
-              desc: 'Measures magnetic fields, like a compass. On the V2 it shares one small chip with the accelerometer.' },
+              desc: 'Measures magnetic fields, like a compass.' },
   radio:    { name: 'Radio and Bluetooth', role: 'Both', side: 'back',
               desc: 'Send and receive messages wirelessly. The drawing shows the antenna.' },
   pins:     { name: 'Pins on the edge connector', role: 'Both', side: 'both',
@@ -90,6 +90,16 @@ function part(svg, id, hit, art) {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(id); }
   });
   return g;
+}
+
+// A small dark sensor chip with short legs on its left and right sides
+function sensorChip(g, x, y, w, h) {
+  for (let i = 0; i < 4; i++) {
+    const py = y + 16 + i * (h - 32) / 3;
+    el('rect', { x: x - 5, y: py - 2, width: 6, height: 4, fill: 'silver' }, g);
+    el('rect', { x: x + w - 1, y: py - 2, width: 6, height: 4, fill: 'silver' }, g);
+  }
+  el('rect', { x: x, y: y, width: w, height: h, rx: 4, fill: '#111', stroke: 'dimgray' }, g);
 }
 
 // An axis line with a triangular arrowhead at (x2, y2)
@@ -238,21 +248,22 @@ function drawBack(svg) {
     t.textContent = 'nRF52';
   });
 
-  // Motion sensor chip: accelerometer (left half) and magnetometer (right half)
-  el('rect', { x: 318, y: 196, width: 152, height: 112, rx: 4, fill: '#111', stroke: 'dimgray' }, svg);
-  // Accelerometer: x, y and z axes, the three directions it measures
-  part(svg, 'accel', { x: 314, y: 192, w: 84, h: 120 }, g => {
-    const ox = 352, oy = 270;                   // where the three axes meet
-    arrow(g, ox, oy, 390, oy, 'tomato');        // x: left and right
-    arrow(g, ox, oy, ox, 210, 'limegreen');     // y: forward and back
-    arrow(g, ox, oy, 328, 294, 'deepskyblue');  // z: up and down, drawn toward you
-    label(g, 384, 292, 'x', 'tomato');
-    label(g, 366, 220, 'y', 'limegreen');
-    label(g, 344, 302, 'z', 'deepskyblue');
+  // Accelerometer chip: x, y and z axes, the three directions it measures
+  part(svg, 'accel', { x: 290, y: 204, w: 100, h: 116 }, g => {
+    sensorChip(g, 296, 208, 88, 108);
+    const ox = 330, oy = 280;                   // where the three axes meet
+    arrow(g, ox, oy, 368, oy, 'tomato');        // x: left and right
+    arrow(g, ox, oy, ox, 222, 'limegreen');     // y: forward and back
+    arrow(g, ox, oy, 308, 302, 'deepskyblue');  // z: up and down, drawn toward you
+    label(g, 362, 302, 'x', 'tomato');
+    label(g, 344, 232, 'y', 'limegreen');
+    label(g, 324, 310, 'z', 'deepskyblue');
   });
-  // Magnetometer: a compass face with a needle pointing north
-  part(svg, 'magnet', { x: 398, y: 192, w: 76, h: 120 }, g => {
-    const cx = 434, cy = 258, r = 26;
+
+  // Magnetometer chip: a compass face with a needle pointing north
+  part(svg, 'magnet', { x: 398, y: 204, w: 100, h: 116 }, g => {
+    sensorChip(g, 404, 208, 88, 108);
+    const cx = 448, cy = 270, r = 26;
     el('circle', { cx: cx, cy: cy, r: r, fill: '#2a2a2a', stroke: 'silver', 'stroke-width': 2.5 }, g);
     for (let i = 0; i < 4; i++) {               // tick marks at N, E, S, W
       const a = i * Math.PI / 2;

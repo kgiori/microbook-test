@@ -17,7 +17,7 @@ status: built
 
 ## About This MicroSim
 
-**Explore** mode shows a drawing of the micro:bit V2. Selecting any part shows its name, its role (Input, Output, Both, Power or Processor) and a short description. The **Show back of board** button flips the board, because the microcontroller chip, the speaker, the motion sensor chip, the radio antenna, the USB port, the reset button and the battery connector are on the back.
+**Explore** mode shows a drawing of the micro:bit V2. Selecting any part shows its name, its role (Input, Output, Both, Power or Processor) and a short description. The **Show back of board** button flips the board, because the microcontroller chip, the speaker, the accelerometer, the magnetometer, the radio antenna, the USB port, the reset button and the battery connector are on the back.
 
 **Quiz** mode asks 6 questions in a fixed order. For each one, the learner selects the matching part. The sim marks the answer, highlights the correct part, and flips the board if that part is on the other side. Part positions are simplified for teaching.
 
