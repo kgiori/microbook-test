@@ -65,6 +65,7 @@ nav:
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Mascot Test: learning-graph/mascot-test.md
 
   - MicroSims:
       - List of MicroSims: sims/index.md
@@ -158,9 +159,6 @@ exclude_docs: |
   **/cover-prompt.md
   **/cover-image-prompt.md
   **/TODO.md
-  # Mascot test page: remove this line and add it to the nav once the seven
-  # Boardie images exist in docs/img/mascot/ (its image links fail --strict until then).
-  learning-graph/mascot-test.md
   img/mascot/character-sheet.md
 
 # Rebuild on changes during `mkdocs serve`

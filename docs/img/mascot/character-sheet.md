@@ -29,7 +29,7 @@ top.
   small notched tab on top. Two white (`#FAFAFA`) ring-shaped eyes (hollow
   circles, no pupils) and a simple white curved smile. No nose, no ears.
 - **Body blocks (stacked below the head, each slightly smaller):** teal
-  `#01928B`, then magenta `#B6519D`, then orange `#F58518`.
+  `#01928B`, then magenta `#B1529A`, then orange `#F58518`.
 - **Arms:** two short, rounded stubby arms in the same sky blue as the head,
   attached to the sides of the teal block. They appear only as needed for
   gestures (waving, pointing, thumbs up) and stay small and simple.
@@ -40,6 +40,9 @@ top.
 - **Expression:** friendly and curious, shown through the ring eyes and smile.
 - **Size proportion:** small and compact, readable at icon size (about 90 px
   tall).
+- **Color source:** the four block colors are the exact values from the
+  microblocks.fun stylesheet. The pose images were recolored to these values
+  after generation, so re-check (or recolor) any newly generated pose.
 - **Art style:** flat vector cartoon, bold clean shapes, flat colors, no
   gradients or 3D shading, soft drop shadow at most.
 

@@ -19,7 +19,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. Boardie holds a small
 dark charcoal microcontroller board with a 5x5 grid of square LEDs, mostly
@@ -49,7 +49,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. Boardie holds a small
 dark charcoal microcontroller board with a 5x5 grid of square LEDs, mostly
@@ -79,7 +79,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. Boardie holds a small
 dark charcoal microcontroller board with a 5x5 grid of square LEDs, mostly
@@ -110,7 +110,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. Boardie holds a small
 dark charcoal microcontroller board with a 5x5 grid of square LEDs, mostly
@@ -139,7 +139,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. The character is small
 and compact, readable at icon size. Style: flat vector cartoon, bold clean
@@ -168,7 +168,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. Boardie holds a small
 dark charcoal microcontroller board with a 5x5 grid of square LEDs, mostly
@@ -197,7 +197,7 @@ Boardie is built from a stack of rounded, snap-together programming blocks,
 each with a small notched tab on top. The top block is the head: bright sky
 blue (#009ECE), with two white ring-shaped eyes (hollow circles, no pupils)
 and a simple white curved smile, no nose or ears. Below it are stacked blocks
-in teal (#01928B), magenta (#B6519D) and orange (#F58518), each slightly
+in teal (#01928B), magenta (#B1529A) and orange (#F58518), each slightly
 smaller. Boardie has two short, rounded stubby arms in the same sky blue,
 attached to the sides of the teal block, and no legs. Boardie holds a small
 dark charcoal microcontroller board with a 5x5 grid of square LEDs, mostly
