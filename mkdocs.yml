@@ -79,9 +79,10 @@ theme:
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   # logo: img/logo.png
   # favicon: img/favicon.ico
+  # Colors match Boardie, the mascot; the custom values are set in docs/css/extra.css.
   palette:
-    primary: 'indigo'
-    accent: 'orange'
+    primary: custom
+    accent: custom
   include_sidebar: true
   features:
     - content.code.copy
@@ -144,6 +145,7 @@ markdown_extensions:
 # Custom CSS — file is created by init-textbook
 extra_css:
   - css/extra.css
+  - css/mascot.css
 
 # Custom JavaScript — uncomment once a corresponding file exists
 # extra_javascript:
@@ -156,6 +158,10 @@ exclude_docs: |
   **/cover-prompt.md
   **/cover-image-prompt.md
   **/TODO.md
+  # Mascot test page: remove this line and add it to the nav once the seven
+  # Boardie images exist in docs/img/mascot/ (its image links fail --strict until then).
+  learning-graph/mascot-test.md
+  img/mascot/character-sheet.md
 
 # Rebuild on changes during `mkdocs serve`
 watch:
