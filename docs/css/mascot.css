@@ -1,14 +1,14 @@
 /* ============================================
-   Learning Mascot: Boardie the Code-Block Buddy
+   Learning Mascot: Blocksie the Code-Block Buddy
    Pedagogical agent for Learning MicroBlocks
-   Colors follow Boardie's blocks: sky blue head, teal, magenta, orange.
+   Colors follow Blocksie's blocks: sky blue head, teal, magenta, orange.
    ============================================ */
 
 :root {
-  --mascot-primary:   #007ba3;  /* darker shade of Boardie's sky blue #009ECE, for white title text */
-  --mascot-secondary: #9c3f85;  /* darker shade of Boardie's magenta #B1529A */
+  --mascot-primary:   #007ba3;  /* darker shade of Blocksie's sky blue #009ECE, for white title text */
+  --mascot-secondary: #9c3f85;  /* darker shade of Blocksie's magenta #B1529A */
   --mascot-bg:        #e1f4fa;  /* light sky blue */
-  --mascot-border:    #009ece;  /* Boardie's sky blue */
+  --mascot-border:    #009ece;  /* Blocksie's sky blue */
   --mascot-size: 90px;
 }
 
@@ -32,7 +32,7 @@
   font-size: inherit;
 }
 
-/* ---- Welcome (chapter openings) — Boardie sky blue ---- */
+/* ---- Welcome (chapter openings) — Blocksie sky blue ---- */
 .md-typeset .admonition.mascot-welcome,
 .md-typeset details.mascot-welcome {
   border-color: var(--mascot-primary);
@@ -44,7 +44,7 @@
   color: white;
 }
 
-/* ---- Thinking (key concepts) — Boardie magenta ---- */
+/* ---- Thinking (key concepts) — Blocksie magenta ---- */
 .md-typeset .admonition.mascot-thinking,
 .md-typeset details.mascot-thinking {
   border-color: var(--mascot-secondary);
@@ -56,7 +56,7 @@
   color: white;
 }
 
-/* ---- Tip (hints) — Boardie teal ---- */
+/* ---- Tip (hints) — Blocksie teal ---- */
 .md-typeset .admonition.mascot-tip,
 .md-typeset details.mascot-tip {
   border-color: #01928b;
@@ -95,7 +95,7 @@
   color: white;
 }
 
-/* ---- Encourage (difficult content) — Boardie orange ---- */
+/* ---- Encourage (difficult content) — Blocksie orange ---- */
 .md-typeset .admonition.mascot-encourage,
 .md-typeset details.mascot-encourage {
   border-color: #f58518;

@@ -8,9 +8,9 @@ version: 1.11
 
 # Physical Computing and MicroBlocks
 
-!!! mascot-welcome "Hi, I'm Boardie!"
-    ![Boardie waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
-    I'm Boardie, a Code-Block Buddy, and I love finding out what happens when blocks snap together. I show up in this book to do six jobs, always in the same order:
+!!! mascot-welcome "Hi, I'm Blocksie!"
+    ![Blocksie waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
+    I'm Blocksie, a Code-Block Buddy, and I love finding out what happens when blocks snap together. I show up in this book to do six jobs, always in the same order:
 
     1. **Welcome:** I open a chapter and tell you what you will be able to build.
     2. **Think:** I mark an idea worth pausing on, where your mental picture needs to change.
@@ -92,7 +92,7 @@ Computers are far more common than the machines we call "computers". The table b
 Now count. Include anything with a button, a screen, a speaker or a plug. Most people guess too low. If your number was lower than your count, you just found out how much of the world runs on computers that never look like computers. This is exactly the kind of guess-then-check habit this book asks students to practice.
 
 !!! mascot-thinking "A Computer Does Exactly What It's Told"
-    ![Boardie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
+    ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
     A computer never guesses what you meant. It follows the instructions you gave, one at a time, even when that is not what you wanted. Think of it as a very fast, very literal helper.
 
 ### Programs and Algorithms
@@ -125,7 +125,7 @@ Algorithms matter for a second reason: writing one forces a learner to say exact
 Was the guess right? Most pairs find that the drawing is different from the original, and that is the point. "Draw a triangle on top" does not say how big, where, or which way up. If a drawing came out differently than expected, the pair just found a **bug** in their algorithm, and the fix is to be more precise. Ask each pair to improve one instruction and try again.
 
 !!! mascot-tip "Make It a Game"
-    ![Boardie giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
+    ![Blocksie giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
     Let one student play the "computer" and follow the sheet word for word, even when it makes a funny drawing. Laughing at the result takes the sting out of the mistake, and students quickly start fixing their own instructions.
 
 ### Programming Languages
@@ -151,7 +151,7 @@ Every computer is built from electrical parts, so one more idea is needed before
 A water analogy helps. Think of wires as pipes and electric charge as water. A battery acts like a pump that pushes water through the pipes. The push is called **voltage** and is measured in volts. The amount of water flowing past a point each second is called **current**. A tiny computer chip needs only a gentle push, about three volts, which is why a small battery pack can run it. (Chapter 12 goes deeper into voltage and measures a real battery. For now, "voltage is the push" is enough.)
 
 !!! mascot-warning "A Picture Is Not a Proof"
-    ![Boardie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
+    ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     Analogies like "wires are pipes" help you picture electricity, but they are not exactly how it works. If a student pushes the water picture too far (for example, asking where the "water" is stored), say it is a helpful model and move on.
 
 ### Electrical Signals
@@ -170,7 +170,7 @@ Other signals are not just on or off. A light sensor, for example, can produce a
 | Light sensor in a bright room | A higher voltage | "It is bright" |
 
 !!! mascot-thinking "Everything Becomes a Signal"
-    ![Boardie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
+    ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
     Light, sound, tilt and touch all become voltages before a computer can use them. Once the world is turned into signals, the computer only has to work with numbers.
 
 ## Microcontrollers and Microcontroller Boards
@@ -196,7 +196,7 @@ The figures are approximate and vary by model, but the pattern holds. A microcon
 A bare chip is hard to use: its connection points are tiny, and it needs a power supply and other support parts to work. A **microcontroller board** is a circuit board that carries a microcontroller together with the extra parts that make it usable: a USB port to connect to a computer, power circuitry, and often built-in lights, buttons and sensors. When people say "I'm programming a micro:bit", they mean the board. The microcontroller is the main chip on it.
 
 !!! mascot-warning "Board or Chip?"
-    ![Boardie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
+    ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     It is easy to say "microcontroller" when you mean "board". Use "board" for the whole thing students hold, and "microcontroller" for the chip inside, so a student who hears both words is not left wondering whether they are two different things.
 
 ## Input, Output, Sensors and Actuators
@@ -237,7 +237,7 @@ Was the guess right? Many groups say the processor is busiest, but the sensor an
 The activity also shows that each part of the loop can be swapped without changing the others: any number can come from the sensor, and any rule can run in the processor. The same is true of real boards.
 
 !!! mascot-encourage "Lots of New Words"
-    ![Boardie encouraging](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
+    ![Blocksie encouraging](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
     Input, output, sensor and actuator are four new words at once, and it is normal to mix them up at first. Use the table above as a cheat sheet, and sort real examples a few times until the words feel natural.
 
 The sorting activity below lets learners practice exactly that.
@@ -407,7 +407,7 @@ Quiz mode prompts, in this order:
 </details>
 
 !!! mascot-tip "Use the Board's Own Display"
-    ![Boardie giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
+    ![Blocksie giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
     The 25 LEDs on the board are the easiest way for a student to see a program work, with no extra parts. Start every first project on the display, and add outside parts later.
 
 ## Blocks and Text: Two Ways to Write Programs
@@ -433,7 +433,7 @@ In a blocks-based language, a block that does not fit simply will not snap into 
 The last row of the table is the one to remember. Blocks remove syntax errors, but they do not remove **bugs**, which are mistakes in the idea behind a program. A program built from perfectly snapped blocks can still do the wrong thing. Fixing those is real programming, and it is a skill students build in Chapters 4 and 15.
 
 !!! mascot-warning "Blocks Can Still Have Bugs"
-    ![Boardie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
+    ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     Do not tell students that blocks "can't go wrong", or they will be confused the first time a script behaves strangely. Say instead that blocks can't have typing mistakes, and that finding and fixing bugs is a normal part of the fun.
 
 #### Diagram: Syntax Error Hunt
@@ -519,7 +519,7 @@ Many other tools work in a longer cycle: edit the program, press a button to bui
 A worked example: a student wants to know what a "display a smiley" block does. In a build-and-upload tool they would assemble a program, send it to the board and wait. In MicroBlocks they click the block and the smiley appears on the board's display straight away. If it is the wrong picture, they change it and click again. This is the same predict-try-compare cycle that Chapter 4 formalizes: guess, click, look, adjust.
 
 !!! mascot-thinking "A Block Is a Question You Can Ask the Board"
-    ![Boardie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
+    ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
     Because blocks run the moment you click them, every click is a tiny experiment that answers "what do you think will happen?" in a second or two. That is why this book can ask for a prediction before almost every step.
 
 ### Parallel Programming
@@ -556,7 +556,7 @@ For educators this means that skills transfer. A student who learns on a micro:b
 Here is the chain of ideas from this chapter. A **computer** follows a **program**, an **algorithm** written in a **programming language**. Computers run on **electricity** and send information as **electrical signals**. A **microcontroller** is a small computer on one chip, and a **microcontroller board** such as the **micro:bit** adds the support parts that make it usable. Using **sensors** (which create **inputs**) and **actuators** (which carry out **outputs**), a board takes part in **physical computing**. **MicroBlocks** is a **blocks-based language** with no syntax errors that is **live**, **parallel**, **autonomous** and **hardware-agnostic**.
 
 !!! mascot-celebration "You Know the Big Picture"
-    ![Boardie celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
+    ![Blocksie celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now explain what a microcontroller does, how a sensor differs from an actuator, and why MicroBlocks is live, parallel and autonomous. That is the whole map for the rest of the book.
 
 ### Questions to Reflect On

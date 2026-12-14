@@ -118,19 +118,19 @@
 .md-status--instrumented:hover:after { background-color: #00695c; }
 
 /* ============================================
-   Site theme colors matching Boardie the mascot
+   Site theme colors matching Blocksie the mascot
    (sky blue #009ECE head, orange #F58518 block).
    mkdocs.yml sets palette primary/accent to `custom`.
    The header uses a darker blue so white text stays readable (WCAG AA).
    ============================================ */
 :root,
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color:        #00779c;  /* darker Boardie blue: header, nav highlights */
-  --md-primary-fg-color--light: #009ece;  /* Boardie sky blue */
+  --md-primary-fg-color:        #00779c;  /* darker Blocksie blue: header, nav highlights */
+  --md-primary-fg-color--light: #009ece;  /* Blocksie sky blue */
   --md-primary-fg-color--dark:  #005f7d;
   --md-primary-bg-color:        #ffffff;  /* text on the header */
   --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
-  --md-accent-fg-color:         #a95500;  /* darker Boardie orange: link hover */
+  --md-accent-fg-color:         #a95500;  /* darker Blocksie orange: link hover */
   --md-accent-fg-color--transparent: rgba(245, 133, 24, 0.1);
   --md-accent-bg-color:         #ffffff;
   --md-typeset-a-color:         #00779c;  /* links */

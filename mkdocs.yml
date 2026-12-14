@@ -84,7 +84,7 @@ theme:
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   # logo: img/logo.png
   # favicon: img/favicon.ico
-  # Colors match Boardie, the mascot; the custom values are set in docs/css/extra.css.
+  # Colors match Blocksie, the mascot; the custom values are set in docs/css/extra.css.
   palette:
     primary: custom
     accent: custom

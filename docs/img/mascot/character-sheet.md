@@ -1,27 +1,28 @@
-# Character Sheet: Boardie the Code-Block Buddy
+# Character Sheet: Blocksie the Code-Block Buddy
 
-The canonical identity document for Boardie, the pedagogical mascot for the
+The canonical identity document for Blocksie, the pedagogical mascot for the
 **Learning MicroBlocks** textbook. Every pose prompt and every piece of
 AI-generated content involving this character must re-anchor to the
 description below. It is the source of truth for visual and voice
 consistency.
 
-Boardie is the mascot of the MicroBlocks project
-(<https://microblocks.fun>, © John Maloney and Bernat Romagosa). This book
-uses Boardie's name and likeness by the author's choice, to match the
-MicroBlocks environment that readers use.
+Blocksie is this book's name for a character based on Boardie, the mascot
+of the MicroBlocks project (<https://microblocks.fun>, © John Maloney and
+Bernat Romagosa). The book uses that likeness by the author's choice, to
+match the MicroBlocks environment that readers use, under its own name so it
+is easy to find in a web search.
 
 ## Identity
 
-- **Name:** Boardie
+- **Name:** Blocksie
 - **Species:** Code-Block Buddy
 - **Subject:** programming and physical computing with MicroBlocks
 - **Catchphrase:** "What do you think will happen?"
-- **Pronouns:** Boardie has no gender. Always write "Boardie" or *they/them*.
+- **Pronouns:** Blocksie has no gender. Always write "Blocksie" or *they/them*.
 
 ## Visual Description
 
-Boardie is built from a stack of rounded, snap-together programming blocks,
+Blocksie is built from a stack of rounded, snap-together programming blocks,
 the same shape as MicroBlocks command blocks, each with a small notch tab on
 top.
 
@@ -33,7 +34,7 @@ top.
 - **Arms:** two short, rounded stubby arms in the same sky blue as the head,
   attached to the sides of the teal block. They appear only as needed for
   gestures (waving, pointing, thumbs up) and stay small and simple.
-- **Legs:** none. Boardie stands on the bottom orange block.
+- **Legs:** none. Blocksie stands on the bottom orange block.
 - **Signature prop:** a small dark charcoal (`#2C2C2C`) microcontroller board
   with a 5x5 grid of square LEDs. Most LEDs are dark gray (`#444444`); a few
   glow green (`#25D366`). A thin gray USB cable may curve away from the board.
@@ -80,8 +81,8 @@ character sheet exactly.
 
 ## Why This Mascot
 
-Boardie is the character readers already meet on the MicroBlocks website, so
-using Boardie ties the book directly to the tool students use. A body made of
+Blocksie looks like Boardie, the character readers already meet on the
+MicroBlocks website, which ties the book directly to the tool students use. A body made of
 code blocks makes programming feel like building with toys, and the LED board
 connects every pose to the micro:bit's display. The question-first catchphrase
 builds in the book's predict-before-you-try habit.
