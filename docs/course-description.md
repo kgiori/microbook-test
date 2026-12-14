@@ -1,16 +1,24 @@
+---
+title: Course Description for Learning MicroBlocks
+description: A detailed course description for Learning MicroBlocks including overview, topics covered and learning objectives in the format of the 2001 Bloom Taxonomy
+quality_score: 98
+---
+
 # Course Description
 
 **Title:** Learning MicroBlocks
 
-**Target Audience:** Beginners to programming and physical computing: upper
-elementary and middle school students (roughly ages 10–14) learning in a
-classroom, club or at home, plus the teachers, parents and adult hobbyists who
-guide them. The material also suits adult beginners who want a gentle,
-hands-on introduction to microcontrollers.
+**Target Audience:** Educators who teach programming and physical computing
+to others: classroom teachers and instructors, after-school and club mentors,
+and volunteers in libraries, makerspaces and outreach programs. Many are new
+to MicroBlocks and microcontrollers themselves. The book is written for these
+educators, but some lessons and student-facing materials are written at a
+younger reading level (upper elementary and middle school, roughly ages
+10–14) so they can be shared directly with the students being taught.
 
-**Prerequisites:** None. Learners need basic computer skills (using a mouse,
-a web browser and a file explorer). No prior programming or electronics
-experience is assumed. Hardware needed: a computer with a USB port, a USB
+**Prerequisites:** None. Educators need basic computer skills (using a mouse,
+a web browser and a file explorer). No prior programming, electronics or
+teaching-with-technology experience is assumed. Hardware needed: a computer with a USB port, a USB
 cable, and a BBC micro:bit (v2 recommended) or another MicroBlocks-supported
 board with a 5x5 LED display or screen, buttons, accelerometer and speaker.
 A few projects also use a battery pack, alligator clips, a magnet, or a second
@@ -34,13 +42,32 @@ experiments, games, sound, and a final project. Each project introduces one or
 two new programming ideas (loops, conditions, variables, lists, messages,
 custom blocks) in the context of something learners can hold, wear, shake or
 play with. Projects grow in difficulty, but each stays short enough to finish
-in one sitting, so teachers can use them directly as classroom activities.
+in one sitting, so educators can learn a project themselves and then run it
+as a classroom, club or workshop activity.
 
 Physical computing connects code to real phenomena such as gravity, magnetism,
 voltage and sound waves, so this course is also a doorway into science and
 mathematics. Learners who finish it will be able to read sensor data, reason
 about it, and turn their own ideas into working devices, a foundation that
 carries over to text-based languages and to more advanced electronics.
+
+## Course Goal
+
+The main goal is for students to have an early STEM experience that
+succeeds. Learning MicroBlocks should leave young learners engaged,
+curious and confident, believing that they *can* make technology do what
+they imagine, and eager to keep exploring science, technology, engineering
+and math.
+
+The book helps educators reach that goal. Every project gives students a
+quick, visible win (something lights up, beeps or moves within minutes),
+then invites them to tinker, ask "what if?", and make the project their
+own. Before students try each new step, they are asked to predict what will
+happen, then compare the result with their guess, so every step becomes a
+small experiment. Mistakes and bugs are treated as a normal, even fun, part of building
+things, not as failure. Educators learn how to set up sessions so every
+student succeeds, how to spark and follow students' questions, and how to
+point curious students toward their next STEM adventure.
 
 ## Main Topics Covered
 
@@ -77,6 +104,15 @@ carries over to text-based languages and to more advanced electronics.
 - **Sound and synthesis:** notes, octaves, MIDI numbers, noise vs. signal,
   damping, square/sine/triangle waves, frequency and amplitude
 - **Number systems:** bases other than ten, using the base-20 Maya numerals
+- **Teaching for engagement and confidence:** quick first wins, predicting
+  before trying, tinkering and open-ended challenges, asking "what if?"
+  questions, treating bugs as
+  puzzles, pair programming, celebrating and sharing student creations,
+  adapting projects for different ages and reading levels, connecting
+  projects to STEM careers and everyday life
+- **Running a session:** preparing boards and computers, fixing common
+  connection and firmware problems, pacing a 45–60 minute session, managing
+  a room full of beeping boards
 - **Projects:** mood badge, scrolling billboard, heartbeat, falling sand,
   bubble level, free fall, magnet finder, battery tester, rock-paper-scissors,
   haunted board, mumble speech, treasure hunt, tambourine, tilt tone, Maya
@@ -97,7 +133,11 @@ carries over to text-based languages and to more advanced electronics.
 
 ## Learning Outcomes
 
-After completing this course, students will be able to:
+After completing this course, educators will be able to lead MicroBlocks
+sessions that leave students engaged, curious and confident, and their
+students will be able to do what is listed below. Outcomes marked
+*(Educator)* describe teaching skills; all others describe what students
+learn.
 
 ### Remember
 *Retrieving, recognizing, and recalling relevant knowledge from long-term memory.*
@@ -111,6 +151,8 @@ After completing this course, students will be able to:
 - List the ranges of common sensor values (tilt −100 to 100, acceleration in
   centi-G, analog 0 to 1023)
 - Recall the steps to install firmware and connect a board over USB or BLE
+- *(Educator)* List the common setup problems (missing firmware, wrong serial
+  port, library not loaded, Linux permissions) and their quick fixes
 
 ### Understand
 *Constructing meaning from instructional messages, including oral, written, and graphic communication.*
@@ -123,6 +165,8 @@ After completing this course, students will be able to:
 - Describe how scripts running in parallel can interfere with each other
 - Explain the difference between noise and a signal, and between analog and
   digital input
+- *(Educator)* Explain why quick visible wins, tinkering and a "bugs are
+  puzzles" attitude build students' confidence and curiosity
 
 ### Apply
 *Carrying out or using a procedure in a given situation.*
@@ -136,17 +180,28 @@ After completing this course, students will be able to:
 - Send and receive radio messages to coordinate several boards
 - Create a custom block with an input and reuse it in more than one project
 - Read an analog pin to measure a battery's voltage
+- *(Educator)* Run a project as a classroom or club session, including setup,
+  a quick first win, open tinkering time, and sharing at the end
+- *(Educator)* Use "what if?" prompts to turn a step-by-step project into an
+  open-ended challenge
+- *(Educator)* Pause before each new step to collect students' predictions,
+  then help them compare what happened with what they expected
 
 ### Analyze
 *Breaking material into constituent parts and determining how the parts relate to one another and to an overall structure or purpose.*
 
 - Break a finished project into its scripts and explain the job of each one
+- Predict what a block or script will do before running it, then explain
+  any difference between the prediction and the result
 - Debug a project that only works some of the time by tracing the order in
   which parallel scripts run
 - Compare different ways of solving the same task (drawing letters by hand
   vs. `display character` vs. `scroll`) and the trade-offs of each
 - Examine noisy sensor data and decide whether averaging is needed
 - Work out the rule that maps a Maya digit to dots and lines on the display
+- *(Educator)* Diagnose where a struggling student is stuck (setup, a
+  missing block, a logic error, or lost interest) and choose the right kind
+  of help
 
 ### Evaluate
 *Making judgments based on criteria and standards through checking and critiquing.*
@@ -158,6 +213,10 @@ After completing this course, students will be able to:
 - Decide which sensor best fits a project idea, considering accuracy and
   environment (for example, light level vs. tilt for an instrument)
 - Check a measurement (such as a battery reading) against an expected value
+- *(Educator)* Judge whether a project fits a group's age, reading level and
+  attention span, and simplify or stretch it as needed
+- *(Educator)* Assess student engagement and confidence from what students
+  say, build and share, not only from whether the project works
 
 ### Create
 *Putting elements together to form a coherent or functional whole; reorganizing elements into a new pattern or structure.*
@@ -171,6 +230,11 @@ After completing this course, students will be able to:
   converter, optionally sending numbers between boards by radio
 - **Capstone alternative:** invent an original multi-board game or science
   experiment that combines sensors, variables, messages and custom blocks
+- *(Educator)* Design a multi-session MicroBlocks program (for example, a
+  six-week club) that builds from quick wins to a student-chosen final
+  project and ends with a showcase for families or peers
+- *(Educator)* Write a new project or "what if?" challenge in kid-friendly
+  language that connects MicroBlocks to a STEM topic students care about
 
 ## Source and Credit
 

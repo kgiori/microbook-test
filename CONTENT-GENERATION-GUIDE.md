@@ -85,6 +85,47 @@ sometimes hallucinated content. All generating agents must follow these rules.
 4. **Examples over prose.** When explaining abstract logic, prefer a short
    commented example or a MicroSim to a long descriptive passage.
 
+## Predict Before You Try
+
+Before a student is asked to perform a task (click a block, run a script,
+change a value, tilt or shake the board, try a MicroSim), first ask them what
+they think will happen. Then have them try it and compare the result with
+their prediction.
+
+**Why:** a prediction turns every step into a small experiment. Students pay
+closer attention, notice surprises, and build the habit of forming and
+testing ideas, which is the heart of science and engineering. A wrong
+prediction is a discovery, not a failure, so this also supports the book's
+goal of building confidence and curiosity.
+
+**How to write it:**
+
+1. **Ask first, in the student's voice.** Put a short, kid-friendly question
+   right before the instruction, e.g. "What do you think will happen when
+   you click this block?" or "Which way will the dot move if you tilt the
+   board to the left?"
+2. **Keep it quick.** One question, answerable in a word or a sentence.
+   Students can say it to a partner, write it down, or just think it.
+3. **Then the task, then the reflection.** After the step, add a line that
+   helps students compare: "Was your guess right? What surprised you?"
+   Briefly explain the actual result when it is likely to surprise.
+4. **Never punish a wrong guess.** Phrase reflections so that any prediction
+   is welcome, e.g. "If you guessed differently, you just found something
+   interesting to explore."
+5. **Use judgment on repeats.** Ask before each *new* idea or block, not
+   before every repeated click of the same thing.
+
+In Markdown, use a `question` admonition for the prediction prompt:
+
+```markdown
+!!! question "Predict"
+    What do you think will happen on the board when you click this block?
+```
+
+**Instructor-facing content** (teacher guides, lesson plans) should remind
+educators to pause for predictions, give students time to answer, and
+collect a few guesses aloud before anyone tries the step.
+
 ## MicroSims (Interactive Examples)
 
 This book targets Level 2+ textbook intelligence, so interactivity is a
