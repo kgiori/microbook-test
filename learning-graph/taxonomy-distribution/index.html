@@ -1,0 +1,2962 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Test creating an intelligent textbook for teaching MicroBlocks and referencing the Microbook examples.">
+      
+      
+        <meta name="author" content="Kathy Giori">
+      
+      
+        <link rel="canonical" href="https://kgiori.github.io/microbook-test/learning-graph/taxonomy-distribution/">
+      
+      
+        <link rel="prev" href="../quality-metrics/">
+      
+      
+        <link rel="next" href="../mascot-test/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Taxonomy Distribution - Learning MicroBlocks</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/mascot.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#taxonomy-distribution-report" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Learning MicroBlocks" class="md-header__button md-logo" aria-label="Learning MicroBlocks" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Learning MicroBlocks
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Taxonomy Distribution
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kgiori/microbook-test" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Learning MicroBlocks" class="md-nav__button md-logo" aria-label="Learning MicroBlocks" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Learning MicroBlocks
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kgiori/microbook-test" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../chapters/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapters
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning Graph
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Learning Graph
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../course-description-assessment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course Description Assessment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concept-list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept Enumeration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concept-taxonomy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concept Taxonomy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quality-metrics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Graph Quality Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Distribution
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taxonomy Distribution
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#distribution-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distribution Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visual-distribution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Distribution
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#balance-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Balance Analysis
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Balance Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#no-over-represented-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ No Over-Represented Categories
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#category-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Category Details
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Category Details">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sensors-and-inputs-sens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sensors and Inputs (SENS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#teaching-practice-teach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teaching Practice (TEACH)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sound-and-synthesis-sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sound and Synthesis (SOUND)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#environment-and-setup-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Environment and Setup (SETUP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#operators-and-math-oper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operators and Math (OPER)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#foundation-concepts-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Foundation Concepts (FOUND)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variables-lists-and-text-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables, Lists and Text (DATA)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#control-flow-and-events-ctrl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control Flow and Events (CTRL)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#projects-proj" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projects (PROJ)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blocks-and-scripts-block" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocks and Scripts (BLOCK)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#abstraction-and-debugging-dsgn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Abstraction and Debugging (DSGN)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#led-display-output-disp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LED Display Output (DISP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#science-connections-sci" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Science Connections (SCI)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#concurrency-and-communication-conc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concurrency and Communication (CONC)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#number-systems-num" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Number Systems (NUM)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommendations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recommendations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recommendations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#educational-use-recommendations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Educational Use Recommendations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mascot-test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mascot Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mascot-colors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mascot Color Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MicroSims
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contact/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contact
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#distribution-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distribution Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visual-distribution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Distribution
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#balance-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Balance Analysis
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Balance Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#no-over-represented-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ No Over-Represented Categories
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#category-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Category Details
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Category Details">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sensors-and-inputs-sens" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sensors and Inputs (SENS)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#teaching-practice-teach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teaching Practice (TEACH)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sound-and-synthesis-sound" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sound and Synthesis (SOUND)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#environment-and-setup-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Environment and Setup (SETUP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#operators-and-math-oper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operators and Math (OPER)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#foundation-concepts-found" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Foundation Concepts (FOUND)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variables-lists-and-text-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variables, Lists and Text (DATA)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#control-flow-and-events-ctrl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control Flow and Events (CTRL)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#projects-proj" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projects (PROJ)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blocks-and-scripts-block" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocks and Scripts (BLOCK)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#abstraction-and-debugging-dsgn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Abstraction and Debugging (DSGN)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#led-display-output-disp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LED Display Output (DISP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#science-connections-sci" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Science Connections (SCI)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#concurrency-and-communication-conc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concurrency and Communication (CONC)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#number-systems-num" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Number Systems (NUM)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommendations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recommendations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recommendations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#educational-use-recommendations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Educational Use Recommendations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/kgiori/microbook-test/blob/main/docs/learning-graph/taxonomy-distribution.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="taxonomy-distribution-report">Taxonomy Distribution Report<a class="headerlink" href="#taxonomy-distribution-report" title="Permanent link">&para;</a></h1>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Total Concepts</strong>: 318</li>
+<li><strong>Number of Taxonomies</strong>: 15</li>
+<li><strong>Average Concepts per Taxonomy</strong>: 21.2</li>
+</ul>
+<h2 id="distribution-summary">Distribution Summary<a class="headerlink" href="#distribution-summary" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>TaxonomyID</th>
+<th>Count</th>
+<th>Percentage</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensors and Inputs</td>
+<td>SENS</td>
+<td>32</td>
+<td>10.1%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Teaching Practice</td>
+<td>TEACH</td>
+<td>31</td>
+<td>9.7%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Sound and Synthesis</td>
+<td>SOUND</td>
+<td>28</td>
+<td>8.8%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Environment and Setup</td>
+<td>SETUP</td>
+<td>25</td>
+<td>7.9%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Operators and Math</td>
+<td>OPER</td>
+<td>25</td>
+<td>7.9%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Foundation Concepts</td>
+<td>FOUND</td>
+<td>22</td>
+<td>6.9%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Variables, Lists and Text</td>
+<td>DATA</td>
+<td>20</td>
+<td>6.3%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Control Flow and Events</td>
+<td>CTRL</td>
+<td>19</td>
+<td>6.0%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Projects</td>
+<td>PROJ</td>
+<td>19</td>
+<td>6.0%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Blocks and Scripts</td>
+<td>BLOCK</td>
+<td>18</td>
+<td>5.7%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Abstraction and Debugging</td>
+<td>DSGN</td>
+<td>18</td>
+<td>5.7%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>LED Display Output</td>
+<td>DISP</td>
+<td>17</td>
+<td>5.3%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Science Connections</td>
+<td>SCI</td>
+<td>17</td>
+<td>5.3%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Concurrency and Communication</td>
+<td>CONC</td>
+<td>15</td>
+<td>4.7%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Number Systems</td>
+<td>NUM</td>
+<td>12</td>
+<td>3.8%</td>
+<td>✅</td>
+</tr>
+</tbody>
+</table>
+<h2 id="visual-distribution">Visual Distribution<a class="headerlink" href="#visual-distribution" title="Permanent link">&para;</a></h2>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Sensors and Inputs        █████  32 ( 10.1%)
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Teaching Practice         ████  31 (  9.7%)
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Sound and Synthesis       ████  28 (  8.8%)
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Environment and Setup     ███  25 (  7.9%)
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>Operators and Math        ███  25 (  7.9%)
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Foundation Concepts       ███  22 (  6.9%)
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>Variables, Lists and Text ███  20 (  6.3%)
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>Control Flow and Events   ██  19 (  6.0%)
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>Projects                  ██  19 (  6.0%)
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>Blocks and Scripts        ██  18 (  5.7%)
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>Abstraction and Debugging ██  18 (  5.7%)
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>LED Display Output        ██  17 (  5.3%)
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>Science Connections       ██  17 (  5.3%)
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Concurrency and Communica ██  15 (  4.7%)
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>Number Systems            █  12 (  3.8%)
+</span></code></pre></div>
+<h2 id="balance-analysis">Balance Analysis<a class="headerlink" href="#balance-analysis" title="Permanent link">&para;</a></h2>
+<h3 id="no-over-represented-categories">✅ No Over-Represented Categories<a class="headerlink" href="#no-over-represented-categories" title="Permanent link">&para;</a></h3>
+<p>All categories are under the 30% threshold. Good balance!</p>
+<h2 id="category-details">Category Details<a class="headerlink" href="#category-details" title="Permanent link">&para;</a></h2>
+<h3 id="sensors-and-inputs-sens">Sensors and Inputs (SENS)<a class="headerlink" href="#sensors-and-inputs-sens" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 32 concepts (10.1%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Basic Sensors Library</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Buttons A and B</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Button Press</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Accelerometer</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tilt</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tilt X</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tilt Y</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Axis</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Acceleration Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Centi-G Units</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Detecting a Shake or Tap</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Magnetometer</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Magnetic Field Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Light Sensor</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Light Level Block</li>
+</ol>
+</li>
+<li><em>...and 17 more</em></li>
+</ul>
+<h3 id="teaching-practice-teach">Teaching Practice (TEACH)<a class="headerlink" href="#teaching-practice-teach" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 31 concepts (9.7%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Engagement</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Curiosity</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Confidence</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Growth Mindset</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Quick First Win</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Predict Try Compare Cycle</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Prediction Prompt</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tinkering</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>What If Questions</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Open-Ended Challenge</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Bugs as Puzzles</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Pair Programming</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Scaffolding Instruction</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Differentiation</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Reading Level Adaptation</li>
+</ol>
+</li>
+<li><em>...and 16 more</em></li>
+</ul>
+<h3 id="sound-and-synthesis-sound">Sound and Synthesis (SOUND)<a class="headerlink" href="#sound-and-synthesis-sound" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 28 concepts (8.8%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Sound</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Sound Wave</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Air Pressure</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Speaker</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tone Library</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Play Note Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Musical Note</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Octave</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Note Duration</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Pitch</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>MIDI Note Number</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Play MIDI Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Analog Synthesis Library</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Audio Sample</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Output Sample Block</li>
+</ol>
+</li>
+<li><em>...and 13 more</em></li>
+</ul>
+<h3 id="environment-and-setup-setup">Environment and Setup (SETUP)<a class="headerlink" href="#environment-and-setup-setup" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 25 concepts (7.9%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>MicroBlocks Web App</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>MicroBlocks Desktop App</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Web Browser</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>USB Cable</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>USB Connection</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Firmware</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Updating Board Firmware</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>MICROBIT Drive</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Serial Port</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Connecting a Board</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Connection Status Icon</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Bluetooth Low Energy</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Wireless BLE Connection</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Linux Serial Permissions</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Programming Environment</li>
+</ol>
+</li>
+<li><em>...and 10 more</em></li>
+</ul>
+<h3 id="operators-and-math-oper">Operators and Math (OPER)<a class="headerlink" href="#operators-and-math-oper" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 25 concepts (7.9%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Number</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Arithmetic Operators</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Addition and Subtraction</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Multiplication and Division</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Integer Division</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Comparison Operators</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Greater Than Comparison</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Equality Comparison</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Boolean Value</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>True and False</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>And Operator</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Or Operator</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Not Operator</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Random Number</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Random Range</li>
+</ol>
+</li>
+<li><em>...and 10 more</em></li>
+</ul>
+<h3 id="foundation-concepts-found">Foundation Concepts (FOUND)<a class="headerlink" href="#foundation-concepts-found" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 22 concepts (6.9%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Computer</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Program</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Programming Language</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Algorithm</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Microcontroller</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Physical Computing</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Input</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Output</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Sensor</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Actuator</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Electrical Signal</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>BBC Micro:bit</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Micro:bit V2</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Microcontroller Board</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Hardware-Agnostic Language</li>
+</ol>
+</li>
+<li><em>...and 7 more</em></li>
+</ul>
+<h3 id="variables-lists-and-text-data">Variables, Lists and Text (DATA)<a class="headerlink" href="#variables-lists-and-text-data" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 20 concepts (6.3%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Variable</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Variables Category</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Creating a Variable</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Set Variable Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Change Variable Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Reading a Variable</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Initial Variable Value</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Naming Variables</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Data Category</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>List</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>List Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>List Item</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Random List Item</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Text String</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Character</li>
+</ol>
+</li>
+<li><em>...and 5 more</em></li>
+</ul>
+<h3 id="control-flow-and-events-ctrl">Control Flow and Events (CTRL)<a class="headerlink" href="#control-flow-and-events-ctrl" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 19 concepts (6.0%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Sequence</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Wait Milliseconds</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Millisecond</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Loop</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Repeat Loop</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Forever Loop</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>For Loop</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Loop Counter Variable</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Iterating Over a List</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Repeat Until Loop</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Condition</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>If Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>If Else</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Nested Loops</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Event</li>
+</ol>
+</li>
+<li><em>...and 4 more</em></li>
+</ul>
+<h3 id="projects-proj">Projects (PROJ)<a class="headerlink" href="#projects-proj" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 19 concepts (6.0%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Mood Badge Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Scrolling Billboard Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Heartbeat Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Falling Sand Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Bubble Level Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Free Fall Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Magnet Finder Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Battery Tester Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Rock Paper Scissors Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Haunted Board Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Mumble Speech Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Treasure Hunt Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tambourine Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Tilt Tone Project</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Maya Numerals Project</li>
+</ol>
+</li>
+<li><em>...and 4 more</em></li>
+</ul>
+<h3 id="blocks-and-scripts-block">Blocks and Scripts (BLOCK)<a class="headerlink" href="#blocks-and-scripts-block" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 18 concepts (5.7%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Command Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Reporter Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Hat Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Script</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Running a Script</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Stopping a Script</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Script Highlighting</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Start Button</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Stop Button</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Input Slot</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Block Expansion Arrow</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Duplicating Blocks</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Clicking a Block to Test</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Say Block</li>
+</ol>
+</li>
+<li><em>...and 3 more</em></li>
+</ul>
+<h3 id="abstraction-and-debugging-dsgn">Abstraction and Debugging (DSGN)<a class="headerlink" href="#abstraction-and-debugging-dsgn" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 18 concepts (5.7%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Abstraction</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Custom Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>My Blocks Category</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Block Definition</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Block Parameter</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Renaming a Parameter</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Reusing a Custom Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Helper Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Show Block Definition</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Code Duplication</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Code Style</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Decomposition</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Debugging</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Bug</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Testing a Program</li>
+</ol>
+</li>
+<li><em>...and 3 more</em></li>
+</ul>
+<h3 id="led-display-output-disp">LED Display Output (DISP)<a class="headerlink" href="#led-display-output-disp" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 17 concepts (5.3%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>LED</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>5x5 LED Display</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>LED Display Library</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Drawing an Image</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Clear Display</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Display Character</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Scroll Text</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Scrolling Speed</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Pixel</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>X and Y Coordinates</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Plot Pixel</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Unplot Pixel</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Display Row</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Animation</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Frame Delay</li>
+</ol>
+</li>
+<li><em>...and 2 more</em></li>
+</ul>
+<h3 id="science-connections-sci">Science Connections (SCI)<a class="headerlink" href="#science-connections-sci" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 17 concepts (5.3%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Scientific Experiment</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Gravity</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Acceleration</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Acceleration of Gravity</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Free Fall</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Weightlessness</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Magnetism</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Magnet</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Magnetic Field</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Geiger Counter</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Electricity</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Voltage</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Volt</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Battery</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Battery Charge Level</li>
+</ol>
+</li>
+<li><em>...and 2 more</em></li>
+</ul>
+<h3 id="concurrency-and-communication-conc">Concurrency and Communication (CONC)<a class="headerlink" href="#concurrency-and-communication-conc" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 15 concepts (4.7%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Concurrency</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Parallel Scripts</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Task</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Race Condition</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Initialization Order</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Message</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Broadcast Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>When I Receive Hat</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Modular Program</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Restarting a Task</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Radio Library</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Radio Communication</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Radio Send Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Radio Received Block</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Multi-Board Program</li>
+</ol>
+</li>
+</ul>
+<h3 id="number-systems-num">Number Systems (NUM)<a class="headerlink" href="#number-systems-num" title="Permanent link">&para;</a></h3>
+<p><strong>Count</strong>: 12 concepts (3.8%)</p>
+<p><strong>Concepts</strong>:</p>
+<ul>
+<li>
+<ol>
+<li>Number System</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Digit</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Number Base</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Decimal Number System</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Base 20 Numbers</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Maya Civilization</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Maya Numerals</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Maya Dots and Bars</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Maya Zero Symbol</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Place Value</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Converting Between Bases</li>
+</ol>
+</li>
+<li>
+<ol>
+<li>Binary Numbers</li>
+</ol>
+</li>
+</ul>
+<h2 id="recommendations">Recommendations<a class="headerlink" href="#recommendations" title="Permanent link">&para;</a></h2>
+<ul>
+<li>✅ <strong>Excellent balance</strong>: Categories are evenly distributed (spread: 6.3%)</li>
+<li>✅ <strong>MISC category minimal</strong>: Good categorization specificity</li>
+</ul>
+<h3 id="educational-use-recommendations">Educational Use Recommendations<a class="headerlink" href="#educational-use-recommendations" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Use taxonomy categories for color-coding in graph visualizations</li>
+<li>Design curriculum modules based on taxonomy groupings</li>
+<li>Create filtered views for focused learning paths</li>
+<li>Use categories for assessment organization</li>
+<li>Enable navigation by topic area in interactive tools</li>
+</ul>
+<hr />
+<p><em>Report generated by learning-graph-reports/taxonomy_distribution.py</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../quality-metrics/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Graph Quality Analysis">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Graph Quality Analysis
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../mascot-test/" class="md-footer__link md-footer__link--next" aria-label="Next: Mascot Test">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Mascot Test
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Kathy Giori. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "content.action.edit", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

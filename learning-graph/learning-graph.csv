@@ -1,0 +1,319 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Computer,,FOUND
+2,Program,1,FOUND
+3,Programming Language,2,FOUND
+4,Algorithm,2,FOUND
+5,Microcontroller,1,FOUND
+6,Physical Computing,5|2,FOUND
+7,Input,1,FOUND
+8,Output,1,FOUND
+9,Sensor,7|11,FOUND
+10,Actuator,8|11,FOUND
+11,Electrical Signal,222,FOUND
+12,BBC Micro:bit,14|9|10,FOUND
+13,Micro:bit V2,12,FOUND
+14,Microcontroller Board,5,FOUND
+15,Hardware-Agnostic Language,19|14,FOUND
+16,Blocks-Based Language,3,FOUND
+17,Text-Based Language,3,FOUND
+18,Syntax Error,17,FOUND
+19,MicroBlocks,16|5,FOUND
+20,Live Programming,19,FOUND
+21,Parallel Programming,19,FOUND
+22,Autonomous Programs,19|14,FOUND
+23,MicroBlocks Web App,37|25,SETUP
+24,MicroBlocks Desktop App,37,SETUP
+25,Web Browser,1,SETUP
+26,USB Cable,1,SETUP
+27,USB Connection,26|14,SETUP
+28,Firmware,2|14,SETUP
+29,Updating Board Firmware,28|30|45,SETUP
+30,MICROBIT Drive,27|12,SETUP
+31,Serial Port,27,SETUP
+32,Connecting a Board,31|29|33,SETUP
+33,Connection Status Icon,37,SETUP
+34,Bluetooth Low Energy,14,SETUP
+35,Wireless BLE Connection,34|32,SETUP
+36,Linux Serial Permissions,31,SETUP
+37,Programming Environment,19,SETUP
+38,Block Palette,37|48,SETUP
+39,Block Category,38,SETUP
+40,Scripting Area,37,SETUP
+41,Library,39,SETUP
+42,Library Browser,41,SETUP
+43,Loading a Library,42|32,SETUP
+44,Advanced Mode,45|38,SETUP
+45,Settings Menu,37,SETUP
+46,Battery Pack Power,12|225,SETUP
+47,Unplugged Operation,22|46,SETUP
+48,Block,16,BLOCK
+49,Command Block,48,BLOCK
+50,Reporter Block,48,BLOCK
+51,Hat Block,48|97,BLOCK
+52,Script,49|40,BLOCK
+53,Running a Script,52|32,BLOCK
+54,Stopping a Script,53,BLOCK
+55,Script Highlighting,53,BLOCK
+56,Start Button,53|63,BLOCK
+57,Stop Button,54,BLOCK
+58,Input Slot,48,BLOCK
+59,Block Expansion Arrow,58,BLOCK
+60,Duplicating Blocks,48|40,BLOCK
+61,Clicking a Block to Test,20|53,BLOCK
+62,Say Block,49|50,BLOCK
+63,When Started Hat,51,BLOCK
+64,When Button Pressed Hat,51|149,BLOCK
+65,When Condition Hat,51|93,BLOCK
+66,LED,10,DISP
+67,5x5 LED Display,66|12,DISP
+68,LED Display Library,67|43,DISP
+69,Drawing an Image,68|61,DISP
+70,Clear Display,68,DISP
+71,Display Character,68|141,DISP
+72,Scroll Text,68|140,DISP
+73,Scrolling Speed,72|59,DISP
+74,Pixel,67,DISP
+75,X and Y Coordinates,74|102,DISP
+76,Plot Pixel,75|68,DISP
+77,Unplot Pixel,76,DISP
+78,Display Row,76|89,DISP
+79,Animation,69|84,DISP
+80,Frame Delay,79,DISP
+81,Screen Refresh Flicker,88|70|80,DISP
+82,TFT and OLED Screens,67|15,DISP
+83,Sequence,52|4,CTRL
+84,Wait Milliseconds,83|85,CTRL
+85,Millisecond,102,CTRL
+86,Loop,83,CTRL
+87,Repeat Loop,86|58,CTRL
+88,Forever Loop,86,CTRL
+89,For Loop,87|90,CTRL
+90,Loop Counter Variable,127,CTRL
+91,Iterating Over a List,89|136,CTRL
+92,Repeat Until Loop,86|93,CTRL
+93,Condition,110,CTRL
+94,If Block,93|83,CTRL
+95,If Else,94,CTRL
+96,Nested Loops,89,CTRL
+97,Event,2,CTRL
+98,Event-Driven Program,97|51|52,CTRL
+99,Stop Other Scripts,180|54,CTRL
+100,Timer,85|50,CTRL
+101,Reset Timer,100,CTRL
+102,Number,,OPER
+103,Arithmetic Operators,102|50,OPER
+104,Addition and Subtraction,103,OPER
+105,Multiplication and Division,103,OPER
+106,Integer Division,105,OPER
+107,Comparison Operators,102|50,OPER
+108,Greater Than Comparison,107,OPER
+109,Equality Comparison,107,OPER
+110,Boolean Value,111|50,OPER
+111,True and False,102,OPER
+112,And Operator,110|107,OPER
+113,Or Operator,110|107,OPER
+114,Not Operator,110,OPER
+115,Random Number,102|50,OPER
+116,Random Range,115|117,OPER
+117,Value Range,102,OPER
+118,Rescale Block,117|44|105,OPER
+119,Reversing a Range,118,OPER
+120,Threshold,108|162,OPER
+121,Average,104|105,OPER
+122,Accumulating a Sum,131|87,OPER
+123,Inverse Proportion,105,OPER
+124,Negative Numbers,102,OPER
+125,Offset Value,104|124,OPER
+126,Scaling Factor,105,OPER
+127,Variable,102|2,DATA
+128,Variables Category,127|39,DATA
+129,Creating a Variable,128|134,DATA
+130,Set Variable Block,129|49,DATA
+131,Change Variable Block,130|104,DATA
+132,Reading a Variable,129|50,DATA
+133,Initial Variable Value,130,DATA
+134,Naming Variables,127,DATA
+135,Data Category,39,DATA
+136,List,127,DATA
+137,List Block,136|135|59,DATA
+138,List Item,137,DATA
+139,Random List Item,138|115,DATA
+140,Text String,141,DATA
+141,Character,,DATA
+142,Split Text,140|136|143,DATA
+143,Separator,141,DATA
+144,Unicode,141|102,DATA
+145,Unicode Value Block,144|44|50,DATA
+146,Letter Range in Unicode,145|117,DATA
+147,Basic Sensors Library,41|9,SENS
+148,Buttons A and B,12|7,SENS
+149,Button Press,148|97,SENS
+150,Accelerometer,9|214,SENS
+151,Tilt,150|154,SENS
+152,Tilt X,151|147,SENS
+153,Tilt Y,151|147,SENS
+154,Axis,75,SENS
+155,Acceleration Block,150|147|50,SENS
+156,Centi-G Units,155|215,SENS
+157,Detecting a Shake or Tap,155|120,SENS
+158,Magnetometer,9|220,SENS
+159,Magnetic Field Block,158|147|50,SENS
+160,Light Sensor,9|67,SENS
+161,Light Level Block,160|147|50,SENS
+162,Sensor Reading,9|50|117,SENS
+163,Sensor Noise,162|244,SENS
+164,Smoothing Sensor Data,163|121|122,SENS
+165,Pin,14|11,SENS
+166,Edge Connector,165|12,SENS
+167,GND Pin,166|223,SENS
+168,Analog Signal,11|117,SENS
+169,Digital Signal,11|111,SENS
+170,Analog Input Pin,165|168|169,SENS
+171,Read Analog Block,170|50,SENS
+172,Analog-to-Digital Conversion,171|223,SENS
+173,Pull-Down Resistor,171|163|59,SENS
+174,Alligator Clips,166,SENS
+175,Graph Block,49|162,SENS
+176,Data Graph Window,175,SENS
+177,Live Sensor Graph,176|88,SENS
+178,Reading a Graph,177|117,SENS
+179,Concurrency,21|52,CONC
+180,Parallel Scripts,179|51,CONC
+181,Task,53,CONC
+182,Race Condition,180|133,CONC
+183,Initialization Order,182,CONC
+184,Message,140|97,CONC
+185,Broadcast Block,184|49,CONC
+186,When I Receive Hat,185|51,CONC
+187,Modular Program,186|205,CONC
+188,Restarting a Task,99|185|181,CONC
+189,Radio Library,41|190,CONC
+190,Radio Communication,184|14,CONC
+191,Radio Send Block,189,CONC
+192,Radio Received Block,189|65,CONC
+193,Multi-Board Program,191|192,CONC
+194,Abstraction,4,DSGN
+195,Custom Block,194|197,DSGN
+196,My Blocks Category,39,DSGN
+197,Block Definition,196|52,DSGN
+198,Block Parameter,195|58,DSGN
+199,Renaming a Parameter,198,DSGN
+200,Reusing a Custom Block,195,DSGN
+201,Helper Block,195|205,DSGN
+202,Show Block Definition,197|41,DSGN
+203,Code Duplication,60|86,DSGN
+204,Code Style,203,DSGN
+205,Decomposition,194|52,DSGN
+206,Debugging,207|208,DSGN
+207,Bug,2,DSGN
+208,Testing a Program,53,DSGN
+209,Incremental Development,208|61,DSGN
+210,Predicting Program Behavior,52|61,DSGN
+211,Comparing Solutions,204|208,DSGN
+212,Scientific Experiment,210,SCI
+213,Gravity,,SCI
+214,Acceleration,213,SCI
+215,Acceleration of Gravity,214,SCI
+216,Free Fall,215,SCI
+217,Weightlessness,216,SCI
+218,Magnetism,,SCI
+219,Magnet,218,SCI
+220,Magnetic Field,219,SCI
+221,Geiger Counter,9,SCI
+222,Electricity,,SCI
+223,Voltage,222,SCI
+224,Volt,223,SCI
+225,Battery,223,SCI
+226,Battery Charge Level,225|224,SCI
+227,Positive and Negative Leads,225,SCI
+228,Spirit Level,213,SCI
+229,Sound,,SOUND
+230,Sound Wave,229|231,SOUND
+231,Air Pressure,229,SOUND
+232,Speaker,10|230,SOUND
+233,Tone Library,41|232,SOUND
+234,Play Note Block,233|235,SOUND
+235,Musical Note,238,SOUND
+236,Octave,235,SOUND
+237,Note Duration,235|85,SOUND
+238,Pitch,253,SOUND
+239,MIDI Note Number,235|102,SOUND
+240,Play MIDI Block,239|233,SOUND
+241,Analog Synthesis Library,41|248,SOUND
+242,Audio Sample,230|102,SOUND
+243,Output Sample Block,241|242,SOUND
+244,Noise,229|246,SOUND
+245,Signal,246|11,SOUND
+246,Pattern,,SOUND
+247,Damping,255|89,SOUND
+248,Sound Synthesis,232|249,SOUND
+249,Waveform,230|245,SOUND
+250,Square Wave,249,SOUND
+251,Sine Wave,249,SOUND
+252,Triangle Wave,249,SOUND
+253,Frequency,230|254,SOUND
+254,Hertz,102,SOUND
+255,Amplitude,230,SOUND
+256,Mumble Speech Technique,240|142,SOUND
+257,Number System,102,NUM
+258,Digit,257,NUM
+259,Number Base,258,NUM
+260,Decimal Number System,259,NUM
+261,Base 20 Numbers,259,NUM
+262,Maya Civilization,,NUM
+263,Maya Numerals,262|261,NUM
+264,Maya Dots and Bars,263,NUM
+265,Maya Zero Symbol,263,NUM
+266,Place Value,259,NUM
+267,Converting Between Bases,266|106|260,NUM
+268,Binary Numbers,259,NUM
+269,Mood Badge Project,69|64|47,PROJ
+270,Scrolling Billboard Project,72|71|64,PROJ
+271,Heartbeat Project,79|87|88|63,PROJ
+272,Falling Sand Project,153|116|76|77|65|177,PROJ
+273,Bubble Level Project,152|153|118|81|228,PROJ
+274,Free Fall Project,216|156|177|35|217,PROJ
+275,Magnet Finder Project,159|234|123|221,PROJ
+276,Battery Tester Project,172|226|78|96|201|174|227|167,PROJ
+277,Rock Paper Scissors Project,139|186|157,PROJ
+278,Haunted Board Project,193|157|69,PROJ
+279,Mumble Speech Project,256|91|146|95|126,PROJ
+280,Treasure Hunt Project,273|92|112|109|183|101|132,PROJ
+281,Tambourine Project,243|247|188|157|115,PROJ
+282,Tilt Tone Project,250|164|125|161|152,PROJ
+283,Maya Numerals Project,264|265|201|198|78|267,PROJ
+284,Game Design,98|115,PROJ
+285,Game Score,284|131,PROJ
+286,Wearable Project,47|69,PROJ
+287,Capstone Project,283|280|318,PROJ
+288,Engagement,,TEACH
+289,Curiosity,,TEACH
+290,Confidence,,TEACH
+291,Growth Mindset,290,TEACH
+292,Quick First Win,290|61,TEACH
+293,Predict Try Compare Cycle,294|212,TEACH
+294,Prediction Prompt,210|289,TEACH
+295,Tinkering,289|20,TEACH
+296,What If Questions,295,TEACH
+297,Open-Ended Challenge,296|288,TEACH
+298,Bugs as Puzzles,206|291,TEACH
+299,Pair Programming,288|206,TEACH
+300,Scaffolding Instruction,292|209,TEACH
+301,Differentiation,300|297,TEACH
+302,Reading Level Adaptation,301,TEACH
+303,Session Planning,300|305,TEACH
+304,Pacing a Session,303,TEACH
+305,Classroom Setup,306,TEACH
+306,Board and Device Prep,29|46,TEACH
+307,Troubleshooting Connections,32|36|43,TEACH
+308,Managing a Noisy Room,305|232,TEACH
+309,Formative Assessment,310|293,TEACH
+310,Observing Engagement,288,TEACH
+311,Student Showcase,313|312,TEACH
+312,Celebrating Success,290,TEACH
+313,Sharing Student Work,312,TEACH
+314,Multi-Session Program,304|311|318,TEACH
+315,STEM,,TEACH
+316,STEM Career Connections,315|289,TEACH
+317,Writing Kid-Friendly Challenges,297|302|294,TEACH
+318,Student Choice Projects,297|284|286,TEACH

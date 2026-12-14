@@ -1,0 +1,10 @@
+{
+  "title": "Learning MicroBlocks",
+  "description": "A learning graph for an intelligent textbook that helps educators teach MicroBlocks programming and physical computing on the BBC micro:bit, so young learners stay engaged, curious and confident in STEM.",
+  "creator": "Kathy Giori",
+  "date": "2026-12-14",
+  "version": "1.0",
+  "format": "Learning Graph JSON v1.0",
+  "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+  "license": "CC BY-NC-SA 4.0 DEED"
+}

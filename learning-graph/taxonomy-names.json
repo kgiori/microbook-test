@@ -1,0 +1,17 @@
+{
+  "FOUND": "Foundation Concepts",
+  "SETUP": "Environment and Setup",
+  "BLOCK": "Blocks and Scripts",
+  "DISP": "LED Display Output",
+  "CTRL": "Control Flow and Events",
+  "OPER": "Operators and Math",
+  "DATA": "Variables, Lists and Text",
+  "SENS": "Sensors and Inputs",
+  "CONC": "Concurrency and Communication",
+  "DSGN": "Abstraction and Debugging",
+  "SCI": "Science Connections",
+  "SOUND": "Sound and Synthesis",
+  "NUM": "Number Systems",
+  "PROJ": "Projects",
+  "TEACH": "Teaching Practice"
+}

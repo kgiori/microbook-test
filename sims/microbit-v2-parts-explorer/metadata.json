@@ -1,0 +1,50 @@
+{
+  "title": "micro:bit V2 Parts Explorer",
+  "creator": "Kathy Giori",
+  "subject": "Learning MicroBlocks",
+  "description": "Explore a drawing of the micro:bit V2, front and back, to learn its 14 parts and their roles, then find parts from descriptions in a 6-question quiz.",
+  "date": "2026-12-14",
+  "educational": {
+    "gradeLevel": [
+      "5-8"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "micro:bit V2 Parts Explorer",
+    "learningObjectives": [
+      "Identify each of the 14 parts of the micro:bit V2 and state whether each is an input, an output, both, power, or the processor."
+    ],
+    "bloomsTaxonomy": "Remember",
+    "duration": "10 minutes",
+    "prerequisites": [],
+    "standards": []
+  },
+  "technical": {
+    "framework": "HTML/SVG",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 570
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict, commit, then get feedback",
+    "keyQuestions": [
+      "Which parts are inputs, and which are outputs?",
+      "Why do the pins count as both input and output?",
+      "Which part would you use to make a step counter?"
+    ],
+    "commonMisconceptions": [
+      "The microphone and the speaker are the same part.",
+      "Buttons are outputs because they \"do something\".",
+      "The LED display is a sensor because it shows what is happening."
+    ],
+    "assessmentOpportunities": []
+  },
+  "chapter": "01-physical-computing-microblocks"
+}
