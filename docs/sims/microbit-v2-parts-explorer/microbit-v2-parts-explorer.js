@@ -253,11 +253,11 @@ function drawBack(svg) {
     sensorChip(g, 296, 208, 88, 108);
     const ox = 330, oy = 280;                   // where the three axes meet
     arrow(g, ox, oy, 368, oy, 'tomato');        // x: left and right
-    arrow(g, ox, oy, ox, 222, 'limegreen');     // y: forward and back
-    arrow(g, ox, oy, 308, 302, 'deepskyblue');  // z: up and down, drawn toward you
+    arrow(g, ox, oy, ox, 222, 'deepskyblue');   // z: up and down
+    arrow(g, ox, oy, 308, 302, 'limegreen');    // y: forward and back, drawn toward you
     label(g, 362, 302, 'x', 'tomato');
-    label(g, 344, 232, 'y', 'limegreen');
-    label(g, 324, 310, 'z', 'deepskyblue');
+    label(g, 344, 232, 'z', 'deepskyblue');
+    label(g, 324, 310, 'y', 'limegreen');
   });
 
   // Magnetometer chip: a compass face with a needle pointing north
