@@ -1,19 +1,20 @@
 ---
-title: "Physical Computing and MicroBlocks"
-description: "What computers, programs and microcontrollers are, how the BBC micro:bit senses and acts on the world, and why MicroBlocks is a live, parallel and autonomous blocks language."
+title: "Physical Computing with MicroBlocks"
+description: "What computer programs running on microcontrollers can do, how MicroBlocks makes the coding aspect human friendly, and why educational hardware such as the BBC micro:bit benefits learners by enabling user-friendly electronic sensing, programmable logic, and customized actuation applied to the physical world. All ages that can use a computer or tablet will benefit from hands-on physical computing projects since it makes theoretical concepts more tangible and interesting. Note that MicroBlocks software is free to use, open source, can be downloaded or run in a browser, and the only live, parallel, and autonomous blocks language for physical computing. It was inspired by the liveness and tinkerability of Scratch compared to typical embedded hardware development that requires compiling and downloading code to a microcontroller (which can frustrate learners). It was founded by John Maloney, one of the co-creators of Scratch."
 generated_by: claude skill chapter-content-generator
+updated_manually_by: kathy giori
 date: "2026-12-14 13:34:24"
 version: 1.11
 ---
 
-# Physical Computing and MicroBlocks
+# Physical Computing With MicroBlocks
 
 !!! mascot-welcome "Hi, I'm Blocksie!"
     ![Blocksie waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
-    I'm Blocksie, a Code-Block Buddy, and I love finding out what happens when blocks snap together. I show up in this book to do six jobs, always in the same order:
+    I'm Blocksie, a MicroBlocks coding buddy, and I love finding out what happens when blocks snap together. I show up in this book to do six jobs, always in the same order:
 
     1. **Welcome:** I open a chapter and tell you what you will be able to build.
-    2. **Think:** I mark an idea worth pausing on, where your mental picture needs to change.
+    2. **Think:** I mark an idea worth pausing on, where a solid mental picture can improve your understanding.
     3. **Tip:** I hand you a shortcut you can use right away.
     4. **Warn:** I point out a trap before you fall into it, and show you the way out.
     5. **Encourage:** I cheer you on when a topic is genuinely tricky.
@@ -23,7 +24,7 @@ version: 1.11
 
 ## Summary
 
-Introduces computers, programs and microcontrollers, the BBC micro:bit, and what makes MicroBlocks a live, parallel and autonomous blocks language for physical computing. It gives educators the big picture before any hands-on work. After this chapter, readers can explain what a microcontroller does and why MicroBlocks is a friendly first language for young learners.
+Introduces computers, programming, microcontrollers, the BBC micro:bit, and what makes MicroBlocks an excellent live, parallel and autonomous blocks language for physical computing. It gives educators and creative professionals the big picture before any hands-on work. After this chapter, readers can explain what a microcontroller does and why MicroBlocks is a friendly first language for young learners. Because of its human friendly nature, it is also used for advanced projects by creative makers and by professionals who require real-world electronic prototypes to solve problems, often using design-thinking techniques.
 
 ## Concepts Covered
 
