@@ -7,7 +7,9 @@ Editor files are fetched live from microblocks.fun/run-pilot/. A helper is added
 to the page. Call these from the page (they are all async):
 
     await mb.make('name', text)  load script text, have MicroBlocks draw it, and
-                                 save the picture as <output-dir>/name.png
+                                 save the picture as <output-dir>/name.png. Refuses
+                                 if a block would show its optional inputs, unless
+                                 called as mb.make('name', text, {showOptional: true})
     await mb.open('name')        clear the editor, drop <output-dir>/name.png onto
                                  it as a reader would, and report what came back
     await mb.libraries()         library files that ship with MicroBlocks
@@ -39,6 +41,16 @@ HELPER = rb"""<script>
   function topBlocks() {
     return MB_editor.scriptsPane().children.filter(m => m instanceof BlockMorph);
   }
+  // Blocks drawn with optional inputs showing. Blocks that repeat a section
+  // (if / else if) have no fixed maximum and are not counted.
+  function expandedBlocks(morph, found = []) {
+    if ((morph instanceof BlockMorph) && morph.blockSpec && morph.blockSpec.includes(':') &&
+        (morph.maxInputCount() !== Infinity) && (morph.inputs().length > morph.minInputCount())) {
+      found.push(morph.selector + '   (' + morph.blockSpec + ')');
+    }
+    morph.children.forEach(c => expandedBlocks(c, found));
+    return found;
+  }
   function report() {
     return {
       libraries: [...MB_editor.project.libraries.values()].map(l => l.moduleName),
@@ -46,13 +58,17 @@ HELPER = rb"""<script>
     };
   }
   window.mb = {
-    make: async (name, text) => {
+    make: async (name, text, {showOptional = false} = {}) => {
       if (!/^[a-z0-9][a-z0-9-]*$/.test(name)) throw new Error('name must be lowercase-with-hyphens');
       await clear();
       await MB_editor.pasteScriptText('GP Script\n' + text);
       await sleep(500);
       const tops = topBlocks();
       if (tops.length !== 1) throw new Error('expected one script, got ' + tops.length + '. Make one picture per script.');
+      const expanded = showOptional ? [] : expandedBlocks(tops[0]);
+      if (expanded.length) throw new Error('Not saved: these blocks would show their optional inputs (the ones after the ":").\n  ' +
+        expanded.join('\n  ') + '\nLeave those values out of the script text. If the author asked to see them, ' +
+        'or the script needs a value other than the default, pass {showOptional: true}.');
       let saving = null;
       MB_editor.saveDataAsFile = (data) => {
         saving = fetch('/save/' + name + '.png', {method: 'POST', body: data});

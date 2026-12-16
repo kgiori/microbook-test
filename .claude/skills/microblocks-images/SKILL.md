@@ -75,6 +75,14 @@ picture.
     The result lists the libraries that loaded. If one you named on the
     `depends` line is missing from that list, fix the name before going on.
 
+    **Don't show optional inputs.** Many blocks have extra inputs that
+    MicroBlocks hides behind a small arrow, such as the `x` and `y` of
+    *display image*. Leave their values out of the script text and the block
+    is drawn in its short form. `mb.make` refuses to save a picture that shows
+    them. Pass `{showOptional: true}` as a third argument only if the author
+    asks to see them, or if the script needs a value other than the default
+    to work (and tell the author when that is why).
+
 5. **Look at the PNG** with Read. MicroBlocks will draw a script that is valid
    but not the one you meant, so check every block, label and number against
    the lesson.

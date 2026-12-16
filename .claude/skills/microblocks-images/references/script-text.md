@@ -47,10 +47,20 @@ These need `depends 'LED Display'`.
 | Block in MicroBlocks | Text |
 |----------------------|------|
 | display (5x5 picture, here a smile) | `'[display:mbDisplay]' 15237440` |
-| display image heart | `led_displayImage 'heart' 1 1` |
+| display image heart | `led_displayImage 'heart'` |
 | clear display | `'[display:mbDisplayOff]'` |
 | plot x 2 y 3 | `'[display:mbPlot]' 2 3` |
-| scroll text Done! | `scroll_text 'Done!' 100` |
+| scroll text Done! | `scroll_text 'Done!'` |
+
+## Optional inputs
+
+Write only the inputs a block shows before it is expanded. Each value you add
+past that draws another input on the block.
+
+| Text | Picture |
+|------|---------|
+| `led_displayImage 'heart'` | display image heart ▶ |
+| `led_displayImage 'heart' 1 1` | display image heart x 1 y 1 ◀ |
 
 ## Reading a library's block definitions
 
@@ -64,6 +74,10 @@ In order: the kind of block (`' '` command, `'r'` reporter), the name to write
 in script text, the label on the block with `_` for each input, the input
 types, and the default values. So that block is written
 `'[display:mbUnplot]' 3 3`.
+
+A `:` in the label starts the optional inputs. In
+`'scroll text _ : pausing _ ms'`, the text is always shown and the pause is
+optional.
 
 Quote a name if it contains anything other than letters, numbers and
 underscores. A reporter used as an input goes in parentheses.
