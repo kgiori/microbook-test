@@ -2,7 +2,8 @@
 // CANVAS_HEIGHT: 570
 // Explore mode: select any part of a drawing of the micro:bit V2 (front or
 // back) to read its name, role and description. Quiz mode: six fixed
-// prompts; the learner selects the matching part, one attempt each.
+// prompts; the learner selects the matching part, one attempt each. A prompt
+// can accept more than one part, listed in its `answers` array.
 // Part positions are simplified for teaching, not an exact board layout.
 
 const PARTS = {
@@ -22,7 +23,7 @@ const PARTS = {
               desc: 'Measures tilt, shaking and movement in three directions: x (left and right), y (forward and back) and z (up and down).' },
   magnet:   { name: 'Magnetometer', role: 'Input', side: 'back',
               desc: 'Measures magnetic fields, like a compass.' },
-  radio:    { name: 'Radio and Bluetooth', role: 'Both', side: 'back',
+  radio:    { name: 'Bluetooth radio', role: 'Both', side: 'back',
               desc: 'Send and receive messages wirelessly. The drawing shows the antenna.' },
   pins:     { name: 'Pins on the edge connector', role: 'Both', side: 'both',
               desc: 'Connection points along the bottom edge for adding outside parts.' },
@@ -47,17 +48,17 @@ const ROLE_TEXT = {
 };
 
 const QUIZ = [
-  { prompt: 'Which part shows a picture made of small lights?', answer: 'display',
+  { prompt: 'Which part shows a picture made of small lights?', answers: ['display'],
     wrong: 'The display is an output: it turns signals into light.' },
-  { prompt: 'Which part tells the program that a finger pressed it, and is on the left of the front?', answer: 'buttonA',
+  { prompt: 'Which parts tell the program that a finger pressed them?', answers: ['buttonA', 'buttonB'],
     wrong: 'Buttons are inputs: they send information in, not out.' },
-  { prompt: 'Which part makes sound?', answer: 'speaker',
+  { prompt: 'Which part makes sound?', answers: ['speaker'],
     wrong: 'The speaker is an output. The microphone is a different part that measures sound.' },
-  { prompt: 'Which part measures tilt and shaking?', answer: 'accel',
+  { prompt: 'Which part measures tilt and shaking?', answers: ['accel'],
     wrong: 'The accelerometer senses movement and turns it into a signal.' },
-  { prompt: 'Which part lets the board talk to another board without wires?', answer: 'radio',
-    wrong: 'Radio and Bluetooth carry messages in both directions.' },
-  { prompt: 'Which part powers the board from a computer?', answer: 'usb',
+  { prompt: 'Which part lets the board talk to another board without wires?', answers: ['radio'],
+    wrong: 'The radio can pass messages in both directions (transmit and receive).' },
+  { prompt: 'Which part powers the board from a computer?', answers: ['usb'],
     wrong: 'The USB port carries power, and it also carries data to and from the computer.' }
 ];
 
@@ -182,7 +183,7 @@ function drawFront(svg) {
 function drawBack(svg) {
   drawBoardBase(svg);
 
-  // Radio and Bluetooth antenna (top left)
+  // Bluetooth radio antenna (top left)
   part(svg, 'radio', { x: 26, y: 26, w: 130, h: 56 }, g => {
     el('path', { d: 'M36 70 L36 40 L60 40 L60 70 L84 70 L84 40 L108 40 L108 70 L132 70 L132 40 L146 40',
                  fill: 'none', stroke: 'goldenrod', 'stroke-width': 5 }, g);
@@ -294,7 +295,7 @@ function render() {
     const id = g.getAttribute('data-id');
     g.setAttribute('aria-label', mode === 'explore' ? PARTS[id].name : 'Board part');
     g.classList.toggle('selected', mode === 'explore' && id === selected);
-    g.classList.toggle('correct', mode === 'quiz' && quizAnswer !== null && id === QUIZ[q].answer);
+    g.classList.toggle('correct', mode === 'quiz' && quizAnswer !== null && QUIZ[q].answers.includes(id));
   });
   renderPanel();
 }
@@ -336,11 +337,14 @@ function renderPanel() {
     html += '<p class="muted">Select the part on the board. Some parts are on the back. ' +
             'Correct so far: ' + quizScore + ' of ' + QUIZ.length + '</p>';
   } else {
-    const right = quizAnswer === item.answer;
-    const target = PARTS[item.answer];
+    const right = item.answers.includes(quizAnswer);
+    const target = PARTS[right ? quizAnswer : item.answers[0]];
+    const highlighted = item.answers.length > 1
+      ? ' The answers are highlighted: ' + item.answers.map(id => PARTS[id].name).join(' or ') + '.'
+      : ' The answer is highlighted: ' + target.name + '.';
     html += '<div class="feedback ' + (right ? 'right' : 'wrong') + '">' +
       (right ? '&#10003; Correct: ' + target.name + ', ' + target.role
-             : '&#10007; Not quite. ' + item.wrong + ' The answer is highlighted: ' + target.name + '.') +
+             : '&#10007; Not quite. ' + item.wrong + highlighted) +
       '</div>' +
       '<div class="row"><button id="next-btn">' + (q === QUIZ.length - 1 ? 'See score' : 'Next question') +
       '</button><span class="muted">Correct so far: ' + quizScore + ' of ' + QUIZ.length + '</span></div>';
@@ -359,10 +363,10 @@ function choose(id) {
   }
   if (quizDone || quizAnswer !== null) return;   // one attempt per question
   quizAnswer = id;
-  if (id === QUIZ[q].answer) quizScore++;
+  if (QUIZ[q].answers.includes(id)) quizScore++;
   else quizMissed.push(q);
   // show the side where the correct part is, so it can be highlighted
-  const s = PARTS[QUIZ[q].answer].side;
+  const s = PARTS[QUIZ[q].answers[0]].side;
   if (s !== 'both') side = s;
   render();
   const nb = document.getElementById('next-btn');

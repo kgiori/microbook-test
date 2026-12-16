@@ -326,7 +326,7 @@ With MicroBlocks, the V2 has two ways to send messages wirelessly. It can use th
 | Speaker | Back | Output | Plays tones and sounds |
 | Accelerometer | Back | Input | Measures tilt, shaking and movement |
 | Magnetometer | Back | Input | Measures magnetic fields |
-| Radio and Bluetooth | Back | Input and output | Send and receive messages wirelessly |
+| Bluetooth radio | Back | Input and output | Send and receive messages wirelessly |
 | Pins on the edge connector | Bottom edge front and back | Input and output | Connect outside parts |
 | USB port | Top edge back | Power and data | Connects to a computer and powers the board |
 | Battery connector | Back | Power | Lets the board run on a battery pack |
