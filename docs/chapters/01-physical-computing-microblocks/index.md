@@ -1,6 +1,6 @@
 ---
 title: "Physical Computing with MicroBlocks"
-description: "What computer programs running on microcontrollers can do, how MicroBlocks makes the coding aspect human friendly, and why educational hardware such as the BBC micro:bit benefits learners by enabling user-friendly electronic sensing, programmable logic, and customized actuation applied to the physical world. All ages that can use a computer or tablet will benefit from hands-on physical computing projects since it makes theoretical concepts more tangible and interesting. Note that MicroBlocks software is free to use, open source, can be downloaded or run in a browser, and the only live, parallel, and autonomous blocks language for physical computing. It was inspired by the liveness and tinkerability of Scratch compared to typical embedded hardware development that requires compiling and downloading code to a microcontroller (which can frustrate learners). It was founded by John Maloney, one of the co-creators of Scratch."
+description: "What computer programs running on microcontrollers can do, how MicroBlocks makes the coding aspect human-friendly, and why educational hardware such as the BBC micro:bit benefits learners by enabling user-friendly electronic sensing, programmable logic, and customized actuation applied to the physical world. All ages that can use a computer or tablet will benefit from hands-on physical computing projects since it makes theoretical concepts more tangible and interesting. Note that MicroBlocks software is free to use, open source, can be downloaded or run in a browser, and is the only live, parallel, and autonomous blocks language for physical computing. It was inspired by the liveness and tinkerability of Scratch compared to typical embedded hardware development that requires compiling and downloading code to a microcontroller (which can frustrate learners). It was founded by John Maloney, one of the co-creators of Scratch."
 generated_by: claude skill chapter-content-generator
 updated_manually_by: kathy giori
 date: "2026-12-14 13:34:24"
@@ -24,7 +24,7 @@ version: 1.11
 
 ## Summary
 
-Introduces computers, programming, microcontrollers, the BBC micro:bit, and what makes MicroBlocks an excellent live, parallel and autonomous blocks language for physical computing. It gives educators and creative professionals the big picture before any hands-on work. After this chapter, readers can explain what a microcontroller does and why MicroBlocks is a friendly first language for young learners. Because of its human friendly nature, it is also used for advanced projects by creative makers and by professionals who require real-world electronic prototypes to solve problems, often using design-thinking techniques.
+Introduces computers, programming, microcontrollers, the BBC micro:bit, and what makes MicroBlocks an excellent live, parallel and autonomous blocks language for physical computing. It gives educators and creative professionals the big picture before any hands-on work. After this chapter, readers can explain what a microcontroller does and why MicroBlocks is a friendly first language for young learners. Because of its human-friendly nature, it is also used for advanced projects by creative makers and by professionals who require real-world electronic prototypes to solve problems, often using design-thinking techniques.
 
 ## Concepts Covered
 
@@ -62,11 +62,11 @@ This chapter assumes only the prerequisites listed in the [course description](.
 
 ## Why Start With the Big Picture
 
-Most of what a learner does in the next eighteen chapters is simple to describe: snap a few blocks together, click them, and watch a small board react. That simplicity hides a lot of ideas. When a student asks "why did the lights go out?" or "how does it know I tilted it?", you will want a clear, short answer ready. This chapter builds those answers.
+Most of what a learner does in the next eighteen chapters is simple to describe: snap a few blocks together, click them, and watch a small board react. That simplicity hides a lot of ideas. When a student asks "what do the x and y values mean in the LED Display blocks for 'plot' and 'unplot'?" or "how does it know I tilted it?", you will want a clear, short answer ready. This chapter builds those answers.
 
-You do not need to memorize any of it. Read it once for the shape of the whole subject, and come back to a section when a student's question sends you looking. Each idea is built from the ones before it: computers run programs, programs are written in languages, a tiny kind of computer called a microcontroller can sense and act on the physical world, and MicroBlocks is a language designed to make that easy.
+You do not need to memorize any of it. Read it once for the shape of the whole subject, and come back to a section when a student's question sends you looking. Each idea is built from the ones before it: computers run programs, programs are written in languages, a tiny kind of computer called a microcontroller is the "brain" of a BBC micro:bit board, and the board contains other components that can sense and act on the physical world. The microcontroller is programmed using MicroBlocks, a blocks-based language designed to make physical computing easy.
 
-## Computers, Programs and Algorithms
+## Computers, Microcontrollers, Programs and Algorithms
 
 ### What a Computer Is
 
@@ -77,30 +77,30 @@ A **computer** is a machine that follows a stored list of instructions to take i
 3. **Remember** things for a while (a score, a name, the last button pressed).
 4. **Send out** a result (pixels on a screen, a beep, a motor turning).
 
-Computers are far more common than the machines we call "computers". The table below lists a few everyday devices. Each one does the same four jobs, even though none of them looks like a laptop.
+**Microcontrollers** are essentially tiny computers with limited functionality. They are integrated in most electronic devices these days. Electronic devices are far more common than the machines we call "computers". The table below lists a few everyday devices. Each one does the same four jobs, even though none of them looks like a laptop.
 
 | Everyday device | What it takes in | What it processes | What it sends out |
 |-----------------|------------------|-------------------|-------------------|
-| Microwave oven | Button presses, door switch | Counts down the time you set | Heat, beeps, a number on the display |
-| Smartphone | Touch, voice, camera, tilt | Runs apps | Screen, sound, vibration |
+| Microwave oven | Button presses, door switch | Counts down the time you set | Heat, beeps, numbers on the display |
+| Voice assistant | Audio input to a microphone | Converts speech to text | Speaker output of spoken language (synthetic voice) of a text result |
 | Automatic door | A sensor that notices a person | Decides "someone is here" | A motor that opens the door |
-| Thermostat | Room temperature | Compares it to the target | Switches heating on or off |
+| Thermostat | Room temperature | Compares it to a target | Switches heating or cooling on or off |
 | Fitness band | Wrist movement | Counts steps | Number on a small screen |
 
 !!! question "Predict"
-    Look around the room you are in. How many things do you think contain a computer? Write down a number before you start counting.
+    Look around the room you are in. How many things do you think contain a microcontroller? Write down a number before you start counting.
 
-Now count. Include anything with a button, a screen, a speaker or a plug. Most people guess too low. If your number was lower than your count, you just found out how much of the world runs on computers that never look like computers. This is exactly the kind of guess-then-check habit this book asks students to practice.
+Now count. Include anything with a button, a screen, a speaker, or a source of power (battery or plug). Compare your count with others. Most people guess too low. If your number was lower than your count, you just found out how much of the world runs on microcontrollers that never look like laptop or desktop computers. This is exactly the kind of guess-then-check habit this book asks students to practice.
 
-!!! mascot-thinking "A Computer Does Exactly What It's Told"
+!!! mascot-thinking "A Computer Does What It's Told"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
-    A computer never guesses what you meant. It follows the instructions you gave, one at a time, even when that is not what you wanted. Think of it as a very fast, very literal helper.
+    A traditional computer never guesses what you meant. It follows the instructions you gave, even if its output may not be what you wanted. Note that in the modern age of artificial intelligence (AI) and machine learning (ML), a fixed computational AI or ML model that runs on a computer can produce different results for the same query. That is, AI and ML are "statistical" models that can produce different results in response to the same query. In this introduction to physical computing with MicroBlocks, we won't cover AI and ML, even though running small models locally on a microcontroller is possible. Statistical models are useful for processing a complex and quickly changing input stream such as detecting specific audio, recognizing certain images, or identifying a unique input data pattern.
 
 ### Programs and Algorithms
 
-The list of instructions a computer follows is a **program**. A program is written ahead of time, stored in the computer's memory, and carried out step by step. Changing the program changes what the computer does, without changing any hardware. That is why one phone can be a camera, a map and a game console.
+The list of instructions a computer follows is a **program**. A program is written ahead of time, stored in the computer's memory, and carried out step by step. Changing the program changes what the computer does, without changing any hardware. That is why one smartphone can be a camera, a map, and a game console. A typical microcontroller program runs only one application. One example application is operating a microwave oven. A second application is running a dishwasher. Even if the microcontroller chip in both those appliances is the same, the program running on it, what it takes in, and what it sends out would be different.
 
-An **algorithm** is the idea behind a program: a precise, step-by-step method for solving a problem or finishing a task. An algorithm is not tied to any language. You can describe it in plain words, in a drawing, or as blocks. A program is an algorithm written down so that a computer can carry it out.
+An **algorithm** is the idea behind a program: a precise, step-by-step method for solving a problem or finishing a task. An algorithm is not tied to any programming language. You can describe it in plain words, in a drawing, or as blocks. A program is an algorithm written down so that a computer can carry it out.
 
 Here is a worked example. Suppose a student wants a night light that turns on when the room gets dark. The algorithm, in plain words, is:
 
@@ -116,38 +116,38 @@ Algorithms matter for a second reason: writing one forces a learner to say exact
 !!! question "Predict"
     You are about to write instructions for drawing a simple house, then read them to a partner who must follow them exactly and draw only what you say. How close do you think their drawing will be to the picture in your head?
 
-**Try it: Draw My House (about 10 minutes, no equipment).**
+**Try it: Draw A House (about 10 minutes, no equipment).**
 
 1. Each student secretly draws a simple house (a square, a triangle roof, a door) on one sheet of paper.
 2. Each student writes numbered instructions, in words only, that would let someone else draw the same house.
-3. Partners swap instruction sheets, then follow them literally, with no guessing and no questions.
+3. Partners swap instruction sheets, then follow them literally, with no ability to ask questions.
 4. Partners compare the two drawings.
 
-Was the guess right? Most pairs find that the drawing is different from the original, and that is the point. "Draw a triangle on top" does not say how big, where, or which way up. If a drawing came out differently than expected, the pair just found a **bug** in their algorithm, and the fix is to be more precise. Ask each pair to improve one instruction and try again.
+Were the two houses the same? Most pairs find that the second drawing is different from the original, and that is the point. "Draw a triangle on top" does not say how big, where, or which way up. If a drawing came out differently than expected, the pair just found a **bug** in their algorithm, and the fix is to be more precise. Ask each student to improve at least one instruction and try again with a different partner.
 
 !!! mascot-tip "Make It a Game"
     ![Blocksie giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
-    Let one student play the "computer" and follow the sheet word for word, even when it makes a funny drawing. Laughing at the result takes the sting out of the mistake, and students quickly start fixing their own instructions.
+    Let one student play the "computer" and have the rest of the class follow a set of instructions word for word to make a drawing. Even when the results are funny and not as intended, laughing at the drawings takes the sting out of the mistake, and students quickly learn to improve their own instructions.
 
 ### Programming Languages
 
-A computer cannot follow an algorithm written in plain English, because ordinary language is full of gaps and double meanings ("draw a big triangle" is not a precise instruction). A **programming language** is a strictly defined set of words, symbols and rules for writing instructions so that there is only one way a computer can read them.
+Without AI, a computer would have a hard time following an algorithm written in plain English, because ordinary language is full of gaps and double meanings ("draw a big triangle" is not a precise instruction). A **programming language** is a strictly defined set of words, symbols and rules for writing instructions so that there is only one way a computer can read them.
 
 Every programming language has rules for what a valid instruction looks like, and a way for the computer to turn those instructions into something it can run. Different languages make different trade-offs, as the table shows.
 
 | Language family | Example | How instructions are written | Good for |
 |-----------------|---------|------------------------------|----------|
-| Blocks-based | Scratch, MicroBlocks | Snapping together blocks | First programs, quick experiments |
-| General-purpose text | Python | Typed text with strict rules | Data, web, teaching text coding |
-| Low-level text | C | Typed text close to the hardware | Operating systems, fast or tiny programs |
+| Blocks-based | Scratch, MicroBlocks, Snap*!* | Snapping together blocks | Young learners, prototyping, creative making, live experimenting, ease of sharing and understanding each other's algorithms |
+| General-purpose text | Python | Typed text with strict rules | Web development, teaching text coding |
+| Low-level text | C | Compiled text that runs close to the hardware | Operating systems, fast or tiny programs, hardware-specific tasks |
 
-Languages are tools, not levels on a ladder. A blocks language is not a lesser language: it expresses the same ideas (sequence, repetition, decisions) in a form where beginners cannot make typing mistakes. Later in this chapter we return to blocks and text and compare them directly.
+Languages are tools, not levels on a ladder. A blocks language is not a lesser language: it expresses the same ideas (sequence, repetition, decisions) in a form where beginners cannot make typing mistakes and experts can more quickly develop their algorithms when liveness is supported. Later in this chapter we return to blocks and text and compare them directly.
 
 ## Electricity and Electrical Signals
 
 ### Electricity
 
-Every computer is built from electrical parts, so one more idea is needed before we meet the small computer this book uses. **Electricity** is the flow of electric charge through a material, usually through a metal wire. A battery or a USB port pushes the charge, and the charge does work as it flows: it lights an LED, spins a motor, or powers a computer chip.
+Every computer is built from electrical parts, so one more idea is needed before we meet the small computer this book introduces. **Electricity** is the flow of electric charge through a material, usually through a metal wire. A battery or power coming from a USB port pushes the charge, and the charge does work as it flows: it lights an LED, spins a motor, meets changing resistance, and is needed to power a computer chip.
 
 A water analogy helps. Think of wires as pipes and electric charge as water. A battery acts like a pump that pushes water through the pipes. The push is called **voltage** and is measured in volts. The amount of water flowing past a point each second is called **current**. A tiny computer chip needs only a gentle push, about three volts, which is why a small battery pack can run it. (Chapter 12 goes deeper into voltage and measures a real battery. For now, "voltage is the push" is enough.)
 
@@ -159,46 +159,46 @@ A water analogy helps. Think of wires as pipes and electric charge as water. A b
 
 Electricity can carry power, and it can also carry information. An **electrical signal** is a voltage that changes over time in a way that stands for information. A signal is a message sent by changing the push.
 
-The simplest signal has just two voltage levels. One level, "high", stands for on or yes. The other, "low", stands for off or no. A button is a good example. When nothing is pressing it, the wire connected to it sits at one voltage level. When a finger presses it, the wire changes to the other level. The computer watches that wire, and a change in voltage becomes the message "the button was pressed".
+The simplest signal has just two voltage levels. One level, "high", stands for on or yes. The other, "low", stands for off or no. A button is a good example. When nothing is pressing it, the wire connected to it sits at one voltage level. When a finger presses it, the wire voltage changes to the other level. The computer watches that wire, and a change in voltage becomes the message "the button was pressed".
 
 Other signals are not just on or off. A light sensor, for example, can produce a voltage that rises smoothly as the room gets brighter. A signal that can take any value in a range is called **analog**, and a signal that uses only two levels is called **digital**. Chapter 12 explains both in detail and shows how a board reads each kind.
 
-| Signal | What the voltage does | What it tells the computer |
-|--------|----------------------|----------------------------|
-| Button not pressed | Stays at one level | "No press" |
-| Button pressed | Switches to the other level | "A press happened" |
-| Light sensor in a dim room | A low voltage | "It is dark" |
-| Light sensor in a bright room | A higher voltage | "It is bright" |
+| Signal | What the voltage does | What it tells the computer | Type |
+|--------|----------------------|----------------------------|----------|
+| Button not pressed | Stays at one level | "No press" | Digital |
+| Button pressed | Switches to the other level | "A press happened" | Digital |
+| Light sensor at night | A low voltage | "It is dark" | Analog |
+| Light sensor in daytime or a bright room | A higher voltage | "It is bright" | Analog |
 
 !!! mascot-thinking "Everything Becomes a Signal"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
-    Light, sound, tilt and touch all become voltages before a computer can use them. Once the world is turned into signals, the computer only has to work with numbers.
+    The sensors that detect light, sound, tilt, and touch all become voltages before a computer can use them. Once the world is turned into signals, the computer only has to work with numbers.
 
 ## Microcontrollers and Microcontroller Boards
 
 ### What a Microcontroller Is
 
-A **microcontroller** is a complete small computer built on a single chip: it holds a processor that follows instructions, a little memory to hold the program and its data, and connection points called pins that carry signals to and from the outside world. Microcontrollers are designed to control things. They sit inside microwave ovens, remote controls, toys, thermostats, washing machines and cars.
+As mentioned briefly in the prior section, a **microcontroller** is a complete small computer built on a single chip: it holds a processor that follows instructions, a little memory to hold the program and its data, and connection points called pins that carry signals to and from the outside world. Microcontrollers are designed to monitor and control things. They sit inside microwave ovens, remote controls, toys, thermostats, washing machines, and cars.
 
-A microcontroller is not a smaller laptop. A laptop is built to run many programs at once and to look good doing it. A microcontroller is built to do one job reliably, cheaply and with very little electricity, often for years on a small battery. The comparison below uses rough figures to show the difference in scale.
+A microcontroller is not a smaller laptop. A laptop is built to run many programs at once and to look good doing it. A microcontroller is built to do one job reliably, cheaply and with very little electricity, sometimes for years on a small battery. The comparison below uses rough figures to show the difference in scale.
 
 | | Laptop | Microcontroller (micro:bit V2 chip) |
 |---|--------|-------------------------------------|
 | Processor speed | Billions of steps per second | About 64 million steps per second |
 | Memory for running programs | Billions of bytes (gigabytes) | About 128 thousand bytes (kilobytes) |
 | Typical job | Many programs, windows, web | One small program running all the time |
-| Power | Charged daily | Can run on a small battery for a long time |
-| Cost | Hundreds of dollars | A few dollars for the chip |
+| Power | Plugged in and/or charged daily | Can often run on a small battery for a long time |
+| Cost | Hundreds of dollars | About 20 dollars for a board |
 
-The figures are approximate and vary by model, but the pattern holds. A microcontroller is slower and smaller than a laptop, and still far more than fast enough to read a button and light an LED many times each second.
+The figures are approximate and vary by vendor, but the pattern holds. A microcontroller is slower and smaller than a laptop, and still far more than fast enough to read a button and light an LED many times each second.
 
 ### Microcontroller Boards
 
-A bare chip is hard to use: its connection points are tiny, and it needs a power supply and other support parts to work. A **microcontroller board** is a circuit board that carries a microcontroller together with the extra parts that make it usable: a USB port to connect to a computer, power circuitry, and often built-in lights, buttons and sensors. When people say "I'm programming a micro:bit", they mean the board. The microcontroller is the main chip on it.
+A bare chip is hard to use: its connection points are tiny, and it needs a power supply and other support parts to be useful. A **microcontroller board** is a circuit board that carries a microcontroller together with the extra parts that make it usable: a USB port to connect to a computer, power circuitry, and often built-in lights, buttons and sensors. When people say "I'm programming a micro:bit", they mean the board. The microcontroller is the main chip on it.
 
 !!! mascot-warning "Board or Chip?"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
-    It is easy to say "microcontroller" when you mean "board". Use "board" for the whole thing students hold, and "microcontroller" for the chip inside, so a student who hears both words is not left wondering whether they are two different things.
+    It is easy to say "microcontroller" when you mean "board". Use "board" or "micro:bit" for the whole thing students hold, and "microcontroller" for the chip inside, so a student who hears both words is not left wondering whether they are two different things.
 
 ## Input, Output, Sensors and Actuators
 
@@ -212,19 +212,19 @@ Physical computing rests on four related ideas. Before we define them, here is t
 
 An **input** is information that goes into a computer from the outside world, such as a button press, a tilt, or a sound. An **output** is information or an effect that comes out of a computer, such as a picture, a beep, or a spinning motor.
 
-Two special kinds of parts connect the board to the physical world. A **sensor** is a part that measures something physical, such as tilt, light, sound, temperature or magnetism, and turns it into an electrical signal the computer can read. A sensor produces an input. An **actuator** is a part that turns an electrical signal into a physical effect, such as light, sound or movement. An actuator carries out an output.
+Inputs and outputs can be categorized as two special kinds of parts that connect the board to the physical world. A **sensor** is a part that measures something physical, such as tilt, light, sound, temperature or magnetism, and turns it into an electrical signal the computer can read. A sensor produces an input. An **actuator** is a part that turns an electrical signal into a physical effect, such as light, sound or movement. An actuator carries out an output command provided by the computer.
 
 | Idea | Direction | In one sentence | Example on a micro:bit V2 |
 |------|-----------|-----------------|---------------------------|
 | Input | Into the computer | Information the computer receives | A button press |
 | Output | Out of the computer | A result the computer sends | A picture on the display |
-| Sensor | Part that makes an input | Measures the physical world | The accelerometer measures tilt |
-| Actuator | Part that carries out an output | Changes the physical world | The speaker moves air to make sound |
+| Sensor | Physical part that produces an input | Measures the physical world | The accelerometer measures tilt |
+| Actuator | Part that carries out an output | Changes the physical world | The speaker modifies air waves to make sound |
 
-A worked example makes the loop concrete. Take a night light built on a board. The **sensor** is a light sensor, which measures brightness and produces an electrical signal. That signal is the **input**. The program compares the brightness to a chosen level and decides. The decision becomes an **output**: a signal to an LED. The LED is the **actuator**, because it changes the physical world by giving off light.
+A worked example makes the loop concrete. A micro:bit board can be programmed to act like an automatic night light. The **sensor** is a light sensor, which measures brightness and produces an electrical signal. That signal is the **input**. The program compares the brightness to a chosen level and decides whether or not to turn on the light. The decision becomes an **output**: a signal that controls an LED. The LED is the **actuator**, because it changes the physical world by giving off light.
 
 !!! question "Predict"
-    In a hands-on activity, three students will act as a sensor, a processor and an actuator. Before you start, which role do you think will be the busiest?
+    In a hands-on activity, three students will act as a sensor, a processor, and an actuator. Before you start, which role do you think will be the busiest?
 
 **Try it: The Human Microcontroller (about 15 minutes, three students per group, index cards).**
 
@@ -309,11 +309,13 @@ Type: microsim
 
 The **BBC micro:bit** is a small, inexpensive microcontroller board, small enough to hold in the palm of your hand, designed for teaching. It was created for schools in the United Kingdom by the BBC and partners, and the first version was given to a whole year group of students in 2016. Today it is made and supported by the Micro:bit Educational Foundation and is used by schools around the world.
 
-The micro:bit's strength is that its useful parts are already on the board, so a learner needs no extra wiring to start. It has a grid of 25 LEDs arranged five by five that can show pictures, numbers and scrolling text. It has two buttons labeled A and B, an accelerometer that senses tilt and shaking, and a magnetometer that senses magnetic fields. It has radio and Bluetooth for talking to other boards or devices. Along the bottom edge are connection points, called pins, for adding outside parts such as motors or sensors. A USB port connects it to a computer and provides power, and a separate connector accepts a small battery pack.
+The micro:bit's strength is that its useful parts are already on the board, so a learner needs no extra wiring to start. It has a grid of 25 LEDs arranged five by five that can show pictures, numbers and scrolling text. It has two buttons labeled A and B, an accelerometer that senses tilt and shaking, and a magnetometer that senses magnetic fields. It also has a wireless radio. With MicroBlocks, the original micro:bit (V1) talks to other boards using a library of simple radio protocol blocks, and the V2 adds the option of standard Bluetooth Low Energy (BLE), described below. Along the bottom edge are connection points, called pins, for connecting the board to outside parts such as motors or sensors. A USB port connects it to a computer and provides power, and a separate connector optionally accepts a small battery pack so that it can be operated independently of a laptop. 
 
-### The Micro:bit V2
+### The micro:bit V2
 
-The **micro:bit V2** is the second version of the board, released in 2020. It keeps everything above and adds a built-in speaker, a built-in microphone, and a touch-sensitive gold logo on the front. It also has a faster processor and more memory than the first version. MicroBlocks works with the earlier version, which has less memory and no speaker or microphone, but this book assumes the V2 because many of its projects play sounds.
+The **micro:bit V2** is the second version of the board, released in 2020. It keeps everything above and adds a built-in speaker, a built-in microphone, and a touch-sensitive gold logo on the front. It also has a faster processor and more memory than the first version. MicroBlocks works with the earlier version, which has less memory and no speaker or microphone, but this book assumes the V2 because several projects play sounds. The V2 can even be programmed by MicroBlocks over the BLE radio, rather than having to be tethered by a USB cable. This capability is particularly useful when programming the micro:bit V2 is part of a movable robot kit.
+
+With MicroBlocks, the V2 has two ways to send messages wirelessly. It can use the same simple radio protocol as the V1, or it can use BLE to communicate with other microcontrollers, smartphones, tablets, laptops, or any other device that supports the standard BLE protocol. When both boards are programmed with MicroBlocks, even BLE is easy to use: a simplified "BLE Radio" library sends and receives simple text strings and numbers.
 
 | Part | Where it is | Input or output | What it does |
 |------|-------------|-----------------|--------------|
@@ -322,11 +324,11 @@ The **micro:bit V2** is the second version of the board, released in 2020. It ke
 | Touch-sensitive logo | Front | Input | Notices a finger touching it |
 | Microphone | Front | Input | Measures sound |
 | Speaker | Back | Output | Plays tones and sounds |
-| Accelerometer | On the board | Input | Measures tilt, shaking and movement |
-| Magnetometer | On the board | Input | Measures magnetic fields |
-| Radio and Bluetooth | On the board | Input and output | Send and receive messages wirelessly |
-| Pins on the edge connector | Bottom edge | Input and output | Connect outside parts |
-| USB port | Top edge | Power and data | Connects to a computer and powers the board |
+| Accelerometer | Back | Input | Measures tilt, shaking and movement |
+| Magnetometer | Back | Input | Measures magnetic fields |
+| Radio and Bluetooth | Back | Input and output | Send and receive messages wirelessly |
+| Pins on the edge connector | Bottom edge front and back | Input and output | Connect outside parts |
+| USB port | Top edge back | Power and data | Connects to a computer and powers the board |
 | Battery connector | Back | Power | Lets the board run on a battery pack |
 
 !!! question "Predict"
@@ -354,7 +356,7 @@ Type: infographic
 
 **Misconceptions:** (1) The microphone and the speaker are the same part. (2) Buttons are outputs because they "do something". (3) The LED display is a sensor because it shows what is happening.
 
-**Instructional Rationale:** Remembering the board's parts is a recall task, so the learner first sees each part with its role, then is asked to find parts from descriptions, which requires recalling what each one does rather than recognising a label.
+**Instructional Rationale:** Remembering the board's parts is a recall task, so the learner first sees each part with its role, then is asked to find parts from descriptions, which requires recalling what each one does rather than recognizing a label.
 
 **Content:**
 
@@ -370,22 +372,22 @@ Explore mode shows a picture of the micro:bit V2 with each of these parts select
 | 6 | Speaker | Output | Plays tones and sounds. |
 | 7 | Accelerometer | Input | Measures tilt, shaking and movement in three directions: x (left and right), y (forward and back) and z (up and down). |
 | 8 | Magnetometer | Input | Measures magnetic fields, like a compass. |
-| 9 | Radio and Bluetooth | Both | Send and receive messages wirelessly. |
-| 10 | Pins on the edge connector | Both | Connection points along the bottom edge for adding outside parts. |
-| 11 | USB port | Power | Connects to a computer, and powers the board. |
+| 9 | Bluetooth radio | Input and output | Send and receive messages wirelessly. |
+| 10 | Pins on the edge connector | Input and output | Connection points along the bottom edge for adding outside parts. |
+| 11 | USB port | Power and data | Connects to a computer, and powers the board. |
 | 12 | Battery connector | Power | Connector on the back for a small battery pack. |
 | 13 | Reset button | Input | Small button on the back, next to the USB port. Pressing it restarts the board, so the program starts again from the beginning. |
-| 14 | Microcontroller (nRF52833) | Processor | The brain of the board: a small computer on one chip, the nRF52833 made by Nordic Semiconductor. It runs your MicroBlocks program, reads the inputs, controls the outputs and runs the radio. |
+| 14 | Microcontroller (nRF52833) | Processor | The brain of the board: a small computer on one chip, the nRF52833, made by Nordic Semiconductor. It runs your MicroBlocks program, reads the inputs, controls the outputs, and runs the radio. |
 
 Quiz mode prompts, in this order:
 
 | # | Prompt | Answer | Feedback when wrong |
 |---|--------|--------|---------------------|
 | 1 | Which part shows a picture made of small lights? | 5x5 LED display | The display is an output: it turns signals into light. |
-| 2 | Which part tells the program that a finger pressed it, and is on the left of the front? | Button A | Buttons are inputs: they send information in, not out. |
+| 2 | Which parts tell the program that a finger pressed them? | Button A and/or Button B | Buttons are inputs: they send information in, not out. |
 | 3 | Which part makes sound? | Speaker | The speaker is an output. The microphone is a different part that measures sound. |
 | 4 | Which part measures tilt and shaking? | Accelerometer | The accelerometer senses movement and turns it into a signal. |
-| 5 | Which part lets the board talk to another board without wires? | Radio and Bluetooth | Radio and Bluetooth carry messages in both directions. |
+| 5 | Which part lets the board talk to another board without wires? | Bluetooth radio | The radio can pass messages in both directions (transmit and receive). |
 | 6 | Which part powers the board from a computer? | USB port | The USB port carries power, and it also carries data to and from the computer. |
 
 **Provenance:** The part list and descriptions come from the section "The BBC micro:bit" in this chapter, which follows the micro:bit V2 hardware description published by the Micro:bit Educational Foundation at microbit.org. Role labels follow the definitions of input and output in this chapter.
@@ -404,22 +406,26 @@ Quiz mode prompts, in this order:
 
 **Starting State:** The front of the board is shown with every part selectable and the text "Select a part to learn what it does".
 
-**Chapter Anchors:** The chapter's parts table has 11 rows because it combines Buttons A and B in one row; this sim lists them separately and adds the microcontroller chip and the reset button, so it has 14 parts. The chapter says the micro:bit has a 5x5 grid of 25 LEDs, two buttons A and B, an accelerometer, a magnetometer, radio and Bluetooth, pins on the bottom edge, a USB port and a battery connector. It says the V2 adds a speaker, a microphone and a touch-sensitive logo.
+**Chapter Anchors:** The chapter's parts table has 11 rows because it combines Buttons A and B in one row; this sim lists them separately and adds the microcontroller chip and the reset button, so it has 14 parts. The chapter says the micro:bit has a 5x5 grid of 25 LEDs, two buttons A and B, an accelerometer, a magnetometer, a Bluetooth radio, pins on the bottom edge, a USB port and a battery connector. It says the V2 adds a speaker, a microphone and a touch-sensitive logo.
 </details>
 
 !!! mascot-tip "Use the Board's Own Display"
     ![Blocksie giving a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
-    The 25 LEDs on the board are the easiest way for a student to see a program work, with no extra parts. Start every first project on the display, and add outside parts later.
+    The 25 LEDs on the board are the easiest way for a student to see a program work, with no extra parts. For early learner success, start with example projects showing some sort of output on the display, and add outside parts later.
 
 ## Blocks and Text: Two Ways to Write Programs
 
-Back in the section on programming languages, we described two broad families. Now that we know what a board can do, it is time to compare them directly.
+Back in the section on programming languages, we described two broad families of programming methods. Now that we know what a board can do, it is time to compare those methods directly.
 
-A **text-based language** is a programming language in which instructions are typed as lines of text following exact rules for spelling, punctuation and layout. Python, C and JavaScript are text-based. A **blocks-based language** is a programming language in which instructions are colored shapes that snap together, and the shapes themselves show which blocks can connect. Scratch, Snap! and MicroBlocks are blocks-based.
+A **text-based language** is a programming language in which instructions are typed as lines of text following exact rules for spelling, punctuation and layout. Python, C and JavaScript are text-based. A **blocks-based language** is a programming language in which instructions are colored to help distinguish their type, and shaped in ways that can snap together (or not). The shapes themselves show which blocks are commands (perform an action), which are queries (respond with a value), and which perform some other logical role. Scratch, Snap*!* and MicroBlocks are blocks-based. MicroBlocks programs run directly on a microcontroller whereas Scratch and Snap*!* run on a computer. The programming editors for all three languages run on a laptop, tablet or smartphone.
 
-The most important practical difference is what happens when a learner makes a mistake in the grammar of the language. A **syntax error** is a mistake in the written form of a program, such as a missing bracket, a missing quote mark or a misspelled keyword, that stops a computer from reading the program at all. In a text-based language, a single missing character can stop a program from running, and the error message may be hard for a beginner to read.
+There are several other blocks-based tools for programming microcontrollers, but none of them are "live". They build and compile the code from the laptop or other programming computer into a binary blob, then send that blob to the microcontroller to run. It is more difficult to develop and debug a program when it isn't executing live on the microcontroller.
 
-In a blocks-based language, a block that does not fit simply will not snap into place. A learner cannot forget a closing bracket because there is no bracket to forget. That removes the whole category of typing errors, so students spend their effort on ideas.
+The most important practical difference, whether using a blocks-based user interface or text-based commands, is what happens when a learner makes a mistake in the grammar of the language or the logical steps of the tasks. A **syntax error** is a mistake in the written form of a program, such as a missing bracket, a missing quote mark or a misspelled keyword, that stops a computer from reading the program at all. In a text-based language, a single missing character can stop a program from running, and the error message may be hard for a beginner to read.
+
+In a blocks-based language, a block that does not fit simply will not snap into place. A learner cannot forget a closing bracket because there is no bracket to forget. That removes the whole category of typing and "syntax" errors, so students can spend more effort on ideas.
+
+A **logic error** occurs when the program can't perform one of its algorithm tasks. These can occur in any programming language, but they are easiest to spot and correct in a "live" programming language. In a live language such as Scratch, Snap*!* and MicroBlocks, programs can be tested immediately, with every added, modified, or deleted block. For compiled programming languages, a functional program must be completed first, then built and compiled (a process that would identify syntax errors), and finally downloaded to the microcontroller to run. If the running program doesn't function as the developer expects, it is far more difficult to guess where it went wrong. Any line or block of the program could be at fault. Testing becomes a lengthy trial and error guessing game.
 
 !!! question "Predict"
     In the next activity, you will look at short pieces of text code and decide for each one whether it will run, fail to be read, or run but do the wrong thing. Before you start, how many of the 8 pieces do you think will have a syntax error?
@@ -428,23 +434,23 @@ In a blocks-based language, a block that does not fit simply will not snap into 
 |-----------------|--------------------|-----------------------|
 | Missing bracket or quote | Syntax error, program will not run | Cannot happen, blocks have no brackets to forget |
 | Misspelled command word | Syntax error or "unknown name" error | Cannot happen, blocks are chosen from a palette |
-| Block or statement in the wrong place | Syntax error or odd behavior | Block will not snap in |
+| Block or statement in the wrong place | Syntax error or odd behavior | Block will either not snap in or may produce odd behavior |
 | Wrong idea (for example, off by one) | Runs, does the wrong thing | Runs, does the wrong thing |
 
-The last row of the table is the one to remember. Blocks remove syntax errors, but they do not remove **bugs**, which are mistakes in the idea behind a program. A program built from perfectly snapped blocks can still do the wrong thing. Fixing those is real programming, and it is a skill students build in Chapters 4 and 15.
+The last row of the table is the one to remember. Blocks remove syntax errors, but they do not remove **bugs**, which are mistakes in the logic or the idea behind a program. A program built from perfectly snapped blocks can still do the wrong thing. Fixing those is real programming, and it is a skill students build in Chapters 4 and 15. Fortunately, the "live" aspect of MicroBlocks makes it the most intuitive environment for programming and debugging microcontroller applications.
 
 !!! mascot-warning "Blocks Can Still Have Bugs"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     Do not tell students that blocks "can't go wrong", or they will be confused the first time a script behaves strangely. Say instead that blocks can't have typing mistakes, and that finding and fixing bugs is a normal part of the fun.
 
-#### Diagram: Syntax Error Hunt
+#### Diagram: Syntax and Logic Error Hunt (Python-like)
 
 <iframe src="../../sims/syntax-error-hunt/main.html" height="504px" width="100%" scrolling="no"></iframe>
 
 [Run the Syntax Error Hunt MicroSim Fullscreen](../../sims/syntax-error-hunt/main.html){ .md-button .md-button--primary }
 
 <details markdown="1">
-<summary>Syntax Error Hunt</summary>
+<summary>Syntax Error Hunt (Python-like)</summary>
 Type: microsim
 **sim-id:** syntax-error-hunt<br/>
 **Library:** p5.js<br/>
@@ -473,12 +479,12 @@ The snippets are written in a Python-like text language, labeled "illustrative" 
 | 4 | `for i in range(3) print(i)` | Count three times | Syntax error | A colon is missing after the first part of the line. |
 | 5 | `x = 5 +` | Add 5 and 3 and store the result | Syntax error | The plus sign has nothing after it to add. |
 | 6 | `print("Helo")` | Show Hello | Runs but is wrong | The line is readable, but the word is misspelled, so it shows the wrong word. |
-| 7 | `for i in range(3): print(i)` | Show 1, 2, 3 | Runs but is wrong | It shows 0, 1, 2 because counting starts at 0. |
-| 8 | `if x > 5: print("big")` | Show big when x is 5 or more | Runs but is wrong | When x is exactly 5 the test is false, so nothing is shown. |
+| 7 | `for i in range(3): print(i)` | Show 1, 2, 3 | Runs but is wrong | It shows 0, 1, 2 because counting starts at 0 in Python. |
+| 8 | `if x > 5: print("big")` | Show big when x is 5 or more | Runs but is sometimes wrong | When x is exactly 5 the test is false, so nothing is shown. |
 
 After each answer the sim also shows a blocks version of the same snippet: for snippets 2 to 5 it shows the message "Blocks cannot be put together this way", and for the others it shows the matching blocks with the note "Blocks can still have this kind of mistake" on snippets 6 to 8.
 
-**Provenance:** The snippets are illustrative and invented for this sim, written in a Python-like language. The sim labels them "illustrative". Python's counting from 0 in snippet 7 is a documented behavior of that language.
+**Provenance:** The snippets are illustrative and invented for this sim, written in a Python-like language. The sim labels them "illustrative". Python's counting from 0 in snippet 7 is a documented behavior of that language. Note that MicroBlocks "for" blocks start counting at 1, not 0.
 
 **Rules:** The 8 snippets appear in the fixed order above. Each is answered once. Score = number of correct classifications. The explanation is hidden until the learner has chosen.
 
@@ -494,7 +500,7 @@ After each answer the sim also shows a blocks version of the same snippet: for s
 
 **Starting State:** Snippet 1 is shown with its goal and three classification buttons. The question on screen is "Will this run, fail to be read, or run but be wrong?".
 
-**Chapter Anchors:** The chapter defines a syntax error as a mistake in the written form that stops a computer from reading the program, and says blocks remove syntax errors but not bugs.
+**Chapter Anchors:** The chapter defines a syntax error as a mistake in the written form that stops a computer from reading the program, and says blocks remove syntax errors but not logic bugs.
 </details>
 
 ## MicroBlocks
@@ -503,12 +509,12 @@ After each answer the sim also shows a blocks version of the same snippet: for s
 
 **MicroBlocks** is a free, open-source, blocks-based programming language designed for physical computing on microcontroller boards. It was created by John Maloney, an early developer of Scratch, and Bernat Romagosa, and it is used by students and teachers around the world. Its blocks look and snap together like the blocks in Scratch, but its blocks control a real board with real lights, sound and sensors.
 
-MicroBlocks has three qualities that set it apart. They are worth learning as a set, because together they explain why it suits beginners. The table gives all three, and the next subsections explain each.
+MicroBlocks has three qualities that set it apart. They are worth learning as a set, because together they explain why it suits beginners and attracts advanced professionals who are focused on making, prototyping, and experimenting with ease. The table gives all three, and the next subsections explain each.
 
 | Quality | In one sentence | What it means for a classroom |
 |---------|-----------------|--------------------------------|
 | Live | Changes take effect on the board instantly | Students see the result of each idea right away |
-| Parallel | Many scripts run at the same time | Students can add a new behavior without rewriting the old one |
+| Parallel | Many scripts can run at the same time | Students can easily add a new behavior without rewriting the old one |
 | Autonomous | Programs keep running without the computer | A finished project can be carried around and shown off |
 
 ### Live Programming
@@ -517,7 +523,7 @@ MicroBlocks has three qualities that set it apart. They are worth learning as a 
 
 Many other tools work in a longer cycle: edit the program, press a button to build it, copy the result to the board, wait, and then see what happened. Each wait, even a short one, breaks a student's train of thought. With live programming the loop shrinks to a click.
 
-A worked example: a student wants to know what a "display a smiley" block does. In a build-and-upload tool they would assemble a program, send it to the board and wait. In MicroBlocks they click the block and the smiley appears on the board's display straight away. If it is the wrong picture, they change it and click again. This is the same predict-try-compare cycle that Chapter 4 formalizes: guess, click, look, adjust.
+A worked example: a student wants to know what a "display a smiley" block does. In a build-and-upload tool they would assemble a program, send it to the board and wait. They might forget to include steps to trigger the smiley face to appear. In MicroBlocks they click the block and the smiley appears on the board's display straight away. If it is the wrong picture, they change it and click again. This is the same predict-try-compare cycle that Chapter 4 formalizes: guess, click, look, adjust.
 
 !!! mascot-thinking "A Block Is a Question You Can Ask the Board"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
@@ -525,9 +531,9 @@ A worked example: a student wants to know what a "display a smiley" block does. 
 
 ### Parallel Programming
 
-**Parallel programming** means writing a program as several independent scripts that run at the same time, with each script doing its own job. A micro:bit does not have many processors, so it does this by switching between scripts so quickly that they appear to run at once. For a learner, the effect is the same as having many helpers working side by side.
+**Parallel programming** means writing a program as several independent scripts that run at the same time, with each script doing its own job. A micro:bit does not have multiple processors, so it does this by switching between scripts so quickly that they appear to run at once. For a learner, the effect is the same as having many helpers working side by side.
 
-Here is a worked example. Suppose a student wants a board that blinks a light over and over and also plays a sound whenever a button is pressed. In a language that runs one list of instructions in order, the blinking would have to be tangled together with the button check, or the board could miss a press while waiting. In MicroBlocks, the student writes two short scripts: one that blinks forever, and one that waits for the button. Neither needs to know about the other.
+Here is a worked example. Suppose a student wants a board that blinks a light over and over and also plays a sound whenever a button is pressed. In a language that runs one list of instructions in order, the blinking would have to be tangled together with the button check, or the board could miss a press while waiting. Also, the blinking would be interrupted while the sound is playing. In MicroBlocks, the student writes two short scripts: one that blinks forever, and one that waits for the button then plays a sound if pressed. Neither needs to know about the other.
 
 !!! question "Predict"
     A board has two scripts at once. One keeps a light blinking. The other plays a sound when button A is pressed. What do you think happens to the blinking while the sound is playing?
@@ -536,35 +542,35 @@ Whatever the student guesses, they will be able to test it directly in the next 
 
 ### Autonomous Programs
 
-An **autonomous program** is one that keeps running on the board after the board is unplugged from the computer. MicroBlocks stores the program on the board itself. Once a learner has built a project, they can power the board from a small battery pack, put it in a pocket or on a backpack, and the program carries on without a computer. Chapter 5 builds the first such project, a wearable badge.
+An **autonomous program** is one that keeps running on the board after the board is unplugged from the computer. MicroBlocks stores the program on the board itself as it is being written. Once a learner has built a project they are happy with, they can simply disconnect the board from the computer. They can power the board from a small battery pack, or apply power through the USB port (for example, from a portable charge pack). It's easy to transport in a pocket or a backpack, and the program carries on without a computer whenever power is applied. Chapter 5 builds the first such project, a wearable badge.
 
-This matters for motivation. A project that can leave the computer becomes a thing a student owns: they can show a friend, wear it, or take it home. That sense of ownership is a large part of why physical computing builds confidence.
+This matters for motivation. A project that can leave the computer becomes a thing a student owns: they can show a friend, wear it, or take it home. That sense of ownership is a large part of why physical computing builds confidence. Another magical aspect of MicroBlocks is that students can share their project with others simply by sharing their micro:bit board. Students can select "Open from board" from the MicroBlocks File menu, then connect the board to the computer, and very quickly the blocks of the program reappear in the editor window. The board acts like a USB memory stick for easily sharing various files across different computers.
 
 ### Hardware-Agnostic Language
 
-A **hardware-agnostic language** is a language that works the same way on many different kinds of hardware. MicroBlocks runs on a range of boards, including the micro:bit, the Raspberry Pi Pico, various ESP32 boards and the Circuit Playground Express. The blocks for a given job are the same on each, although boards differ in which parts they have. A board with no speaker, for example, cannot play a sound, so those blocks do nothing useful on it.
+A **hardware-agnostic language** is a language that works the same way on many different kinds of hardware. MicroBlocks runs on a range of boards, including the micro:bit and other nRF52 boards, the Raspberry Pi Pico (both versions), various ESP32 boards, and hardware with other popular microcontroller chips such as STM32 and SAMD21. The blocks for a given job are the same on each, although boards differ in which parts they have, resulting in different functions they can or cannot support. A board with no speaker, for example, cannot play a sound, so those blocks do nothing useful on it. A board with no wireless radio cannot pass messages to other boards (unless a radio is attached as an added module).
 
-For educators this means that skills transfer. A student who learns on a micro:bit can move to another board without learning a new language, and a school can choose boards based on cost or availability instead of being locked into one.
+For educators this means that skills transfer rather than only being associated with specific vendor boards and kits. A student who learns on a micro:bit can move to another board without learning a new language, and a school can choose boards based on cost or availability instead of being locked into one.
 
 | Feature | micro:bit V2 | A board without a built-in display |
 |---------|--------------|--------------------------------------|
 | Same blocks for loops, decisions, variables | Yes | Yes |
-| Display blocks show pictures on the board | Yes | Needs an outside display |
-| Speaker blocks play sound | Yes | Needs an outside speaker |
+| Display blocks show pictures on the board | Yes | Needs an outside display attached |
+| Speaker blocks play sound | Yes | Needs an outside speaker attached |
 
 ## Putting It All Together
 
-Here is the chain of ideas from this chapter. A **computer** follows a **program**, an **algorithm** written in a **programming language**. Computers run on **electricity** and send information as **electrical signals**. A **microcontroller** is a small computer on one chip, and a **microcontroller board** such as the **micro:bit** adds the support parts that make it usable. Using **sensors** (which create **inputs**) and **actuators** (which carry out **outputs**), a board takes part in **physical computing**. **MicroBlocks** is a **blocks-based language** with no syntax errors that is **live**, **parallel**, **autonomous** and **hardware-agnostic**.
+Here is the chain of ideas from this chapter. A **computer** follows a **program**, an **algorithm** written in a **programming language**. Computers run on **electricity** and send information as **electrical signals**. A **microcontroller** is a small computer on one chip, and a **microcontroller board** such as the **micro:bit** includes many support parts that make it immediately usable. Using **sensors** (which create **inputs**) and **actuators** (which carry out **outputs**), a board takes part in **physical computing**. **MicroBlocks** is a **blocks-based language** that helps students avoid syntax errors. Among blocks-based languages for programming microcontrollers, it is uniquely **live**, **parallel**, **autonomous** and **hardware-agnostic**.
 
 !!! mascot-celebration "You Know the Big Picture"
     ![Blocksie celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
-    You can now explain what a microcontroller does, how a sensor differs from an actuator, and why MicroBlocks is live, parallel and autonomous. That is the whole map for the rest of the book.
+    You can now explain what a microcontroller does, how a sensor differs from an actuator, and why MicroBlocks benefits from being live, parallel and autonomous. That is the whole map for the rest of the book.
 
 ### Questions to Reflect On
 
 1. Which everyday device in your own classroom or home would make the best first example of a sensor and an actuator working together?
 2. Which of the three MicroBlocks qualities (live, parallel, autonomous) do you expect to matter most to your learners, and why?
-3. Where in your teaching could a "write instructions, follow them literally" activity like Draw My House help students see what an algorithm is?
+3. Where in your teaching could a "write instructions, follow them literally" activity like "Draw A House" help students see what an algorithm is?
 4. What word from this chapter are you least sure you could explain to a ten-year-old, and how might a quick drawing or action help?
 
 !!! note "Share With Your Students"
