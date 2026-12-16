@@ -103,14 +103,16 @@ picture.
 Show pictures at their natural size, with no `width`: that puts the block text
 at about the size of the body text, which students can read. Every example gets
 alt text that says what the script does, and a download link, because the
-download is what students drag into MicroBlocks.
+download is what students drag into MicroBlocks. Follow the link with the
+Boardie sentence, so readers without hardware know they can run the example.
+Leave that sentence out only if the script needs something Boardie can't do.
 
 For a picture in `docs/chapters/08-.../index.md`:
 
 ```markdown
 ![When button A is pressed, pick a number from 1 to 6. If it is 6, show a heart. Otherwise clear the display.](../../img/examples/ch08/dice-six.png)
 
-[Download this script](../../img/examples/ch08/dice-six.png){ download }, then drag the file into MicroBlocks to try it.
+[Download this script](../../img/examples/ch08/dice-six.png){ download }, then drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
 ```
 
 The book's *Predict Before You Try* rule applies: put a `!!! question "Predict"`
