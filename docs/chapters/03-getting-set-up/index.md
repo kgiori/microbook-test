@@ -302,19 +302,11 @@ On the far left is a column of colored labels: Output, Input, Control and so on.
 !!! question "Predict"
     Which category do you think will have a block that knows when you press button A? Take a guess, then go and see if you can find it.
 
-!!! placeholder "Diagram 3.8: A map of the MicroBlocks window"
-    **Show:** a screenshot of the whole MicroBlocks window with a display block in the scripting area, plus six labels with arrows:
+Here is a map of the whole window. Find the block categories, the blocks palette and the scripting area. Then see how many of the other parts you have already used.
 
-    1. Block categories (the colored labels on the left)
-    2. Block palette (the column of blocks)
-    3. Scripting area (the big space on the right)
-    4. Libraries, with the Add Library button
-    5. Settings (the gear icon)
-    6. Connect button and connection status icon
+[![The MicroBlocks window with its parts labeled. Block categories and the library list are on the left, the blocks palette is in the middle and the scripting area, holding a display block with a smiley face, is on the right. Along the top are the menu bar, project name, graph button, Connect button and start and stop buttons. The help area is along the bottom, with the undo and redo buttons and the block sizing controls just above it. A trash can icon in the blocks palette is labeled: drag scripts to this section to delete them. An arrow button under the libraries is labeled: minimize block navigation labels.](../../img/chapters/ch03/microblocks-window-map.png)](../../img/chapters/ch03/microblocks-window-map.png)
 
-    **Why here:** this is probably the most valuable picture in the chapter. Students will come back to it, and teachers may want to print it.
-
-    **Suggested file name:** `microblocks-window-map.png`
+*Click the map to see it full size.*
 
 !!! mascot-thinking "Who's doing the thinking?"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
