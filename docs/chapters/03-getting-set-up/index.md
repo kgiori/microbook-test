@@ -85,21 +85,16 @@ School laptops and Chromebooks both work well. There are two ways to run the pro
 The **MicroBlocks web app** runs in a **web browser**, the program you use to visit websites. Open [microblocks.fun](https://microblocks.fun) and click **Run**, and you are programming. There is nothing to download. For a classroom, take one more minute and install it:
 
 1. Open MicroBlocks in Chrome.
-2. Click the **install** icon at the right end of the address bar.
+2. Click the **Install** button near the right end of the address bar. It's circled in yellow below.
 3. Confirm. MicroBlocks opens in its own window and gets its own application icon.
+
+![MicroBlocks open in Chrome, with the Install button near the right end of the address bar circled in yellow](../../img/chapters/ch03/chrome-install-icon.png)
 
 Installed this way, it also works when the school's internet is slow or down. On a Chromebook, this is the way to go.
 
 The **MicroBlocks desktop app** is a regular application that you download and install, with versions for Windows, macOS and Linux. Get it from [microblocks.fun/download](https://microblocks.fun/download), and see [Get Started](https://microblocks.fun/get-started) for notes on your operating system. It also works without internet.
 
 Whichever you choose, finish by making sure there is a MicroBlocks icon that students can find and click. "Click the bunny" is a much better first instruction than a web address.
-
-!!! placeholder "Picture 3.2: Installing from Chrome"
-    **Show:** a screenshot of Chrome with MicroBlocks open and the install icon in the address bar circled or marked with an arrow.
-
-    **Why here:** the icon is small, and people who have never installed a web app won't know to look for it.
-
-    **Suggested file name:** `chrome-install-icon.png`
 
 #### Which browser?
 
