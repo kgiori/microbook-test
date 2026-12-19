@@ -1978,16 +1978,26 @@ In a little while, a tiny computer is going to look up at you and smile, because
 <li>Plug the micro:bit into the laptop with a USB cable. Look for a drive called <strong>MICROBIT</strong>.</li>
 <li>In MicroBlocks, click the <strong>gear icon</strong> and choose <strong>update firmware on board</strong>.</li>
 <li>Select <strong>micro:bit</strong>, click <strong>OK</strong> and save the file. Its name ends in <code>.hex</code>.</li>
-<li>Drag the file onto the <strong>MICROBIT</strong> drive. A light on the board flickers while it installs. Wait for it to stop.</li>
-<li>In MicroBlocks, click <strong>Connect</strong> and check that you can connect to the board.</li>
+<li>
+<p>MicroBlocks reminds you what to do next.</p>
+<p><img alt="A MicroBlocks message that says: Drag the firmware file you just saved to the MICROBIT drive" src="../../img/chapters/ch03/firmware-drag-message.png" width="360" /></p>
+</li>
+<li>
+<p>Drag the file onto the <strong>MICROBIT</strong> drive. A light on the board flickers while it installs. Wait for it to stop. On a Mac, it looks like this: find the file in your Downloads folder, then drag it onto <strong>MICROBIT</strong> in the list on the left.</p>
+<p><img alt="A Mac Finder window with a .hex file selected in the Downloads folder and the MICROBIT drive listed on the left" src="../../img/chapters/ch03/hex-to-microbit-drive.png" width="446" /></p>
+<p><video controls muted loop playsinline preload="metadata" style="width: 460px; max-width: 100%;" aria-label="Video of the .hex file being dragged from the Downloads folder onto the MICROBIT drive, followed by the copy progress bar">
+  <source src="../../img/chapters/ch03/firmware-drag.mp4" type="video/mp4">
+</video></p>
+</li>
+<li>
+<p>When the install finishes, MicroBlocks tells you.</p>
+<p><img alt="A MicroBlocks message titled Firmware Installed that says: Reconnect to the board by clicking the Connect button" src="../../img/chapters/ch03/firmware-installed-message.png" width="360" /></p>
+</li>
+<li>
+<p>Click <strong>Ok</strong>, then click <strong>Connect</strong> and check that you can connect to the board.</p>
+</li>
 </ol>
 <p>These steps work for both the micro:bit V1 and V2. Other boards, such as the Calliope mini, Raspberry Pi Pico and ESP32 boards, have their own steps, which are kept up to date in the Board Setup section of <a href="https://microblocks.fun/get-started">microblocks.fun/get-started</a>.</p>
-<div class="admonition placeholder">
-<p class="admonition-title">Picture 3.3: Dropping the file onto the MICROBIT drive</p>
-<p><strong>Show:</strong> a screenshot of Finder or File Explorer with the <code>.hex</code> file in Downloads and the MICROBIT drive visible, ideally with an arrow from one to the other. A short screen recording or GIF would be even better.</p>
-<p><strong>Why here:</strong> this is the step that is hardest to picture from words alone.</p>
-<p><strong>Suggested file name:</strong> <code>hex-to-microbit-drive.png</code></p>
-</div>
 <h3 id="let-the-setup-test-your-equipment">Let the Setup Test Your Equipment<a class="headerlink" href="#let-the-setup-test-your-equipment" title="Permanent link">&para;</a></h3>
 <p>Here is the trick that saves day one: <strong>install the firmware using your classroom laptops, and use every laptop at least once.</strong> Grab a different cable and a different micro:bit as you go. You have to do the installs anyway, and by the time you finish, you will know that every laptop, USB port, cable and board works.</p>
 <p>The cables deserve special attention. A <strong>USB cable</strong> normally has wires for two jobs, carrying power and carrying data. Some cables, especially ones that came with a lamp, a fan or a phone charger, have only the power wires. A micro:bit on one of these <strong>charge-only cables</strong> lights up and looks fine, but the computer will never see it. They look exactly like the good ones.</p>
@@ -2073,12 +2083,10 @@ In a little while, a tiny computer is going to look up at you and smile, because
 <p><strong>Why here:</strong> it shows students which port on the board to use, and it makes the page feel like their classroom.</p>
 <p><strong>Suggested file name:</strong> <code>plugging-in-microbit.jpg</code></p>
 </div>
-<div class="admonition placeholder">
-<p class="admonition-title">Picture 3.6: Choosing your board</p>
-<p><strong>Show:</strong> two screenshots side by side. First, the pop-up window with the micro:bit highlighted in the list. Second, the top right of MicroBlocks afterward, with the plug icon green.</p>
-<p><strong>Why here:</strong> students can check "does my screen look like this?" without raising a hand.</p>
-<p><strong>Suggested file name:</strong> <code>connect-usb-steps.png</code></p>
-</div>
+<p>Here is the pop-up window on a Mac. Yours may look a little different, depending on your computer, so look for <strong>micro:bit</strong> in the list.</p>
+<p><img alt="A pop-up window saying microblocks.fun wants to connect to a serial port, with BBC micro:bit selected in the list and a Connect button at the bottom" src="../../img/chapters/ch03/choose-board.png" width="420" /></p>
+<p>And this is what you see at the top of MicroBlocks once you're connected:</p>
+<p><img alt="A green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it" src="../../img/chapters/ch03/connected-icon.png" width="330" /></p>
 <h3 id="dont-see-your-board-be-a-detective">Don't See Your Board? Be a Detective<a class="headerlink" href="#dont-see-your-board-be-a-detective" title="Permanent link">&para;</a></h3>
 <p>Sometimes the list pops up and your micro:bit isn't in it. This happens to everybody, including people who have been doing this for years. You have a mystery on your hands, and you can solve it by ruling out one suspect at a time.</p>
 <ol>
@@ -2185,12 +2193,7 @@ If you had already started a script before you plugged in, MicroBlocks may not h
 <li>Click the name of the library you want. For practice, find one that sounds interesting to you.</li>
 <li>Click <strong>Open</strong>. The library appears on the left, under LIBRARIES, and its blocks are ready to use.</li>
 </ol>
-<div class="admonition placeholder">
-<p class="admonition-title">Picture 3.9: The library browser</p>
-<p><strong>Show:</strong> a screenshot of the Add Library window with one library selected and the Open button visible.</p>
-<p><strong>Why here:</strong> students can match the three steps to what they see.</p>
-<p><strong>Suggested file name:</strong> <code>add-library.png</code></p>
-</div>
+<p><img alt="The Add Library window in MicroBlocks. LED Display is selected in the list of libraries, its description is on the right and the Open button is at the bottom" src="../../img/chapters/ch03/add-library.png" /></p>
 <h3 id="advanced-mode">Advanced Mode<a class="headerlink" href="#advanced-mode" title="Permanent link">&para;</a></h3>
 <p>MicroBlocks also keeps some blocks and tools out of sight until you ask for them. Choosing <strong>advanced mode</strong> in the gear menu brings them out. You won't need it for your first projects. If a book, a video or a friend mentions a block that you can't find anywhere, that's a good time to check whether advanced mode is on.</p>
 <h3 id="no-cable-connect-with-bluetooth">No Cable? Connect with Bluetooth<a class="headerlink" href="#no-cable-connect-with-bluetooth" title="Permanent link">&para;</a></h3>
