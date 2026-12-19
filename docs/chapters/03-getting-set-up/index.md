@@ -347,8 +347,16 @@ A cable brings power with it and Bluetooth doesn't, so your micro:bit will need 
 
 1. Find the three-letter code on your board's sticker. No sticker? Watch the display when the board powers up.
 2. In MicroBlocks, click **Connect** and choose **connect (BLE)**.
-3. Find *your* code in the list, choose it and click **Pair**.
+
+    ![The Connect menu open, with connect (BLE) highlighted between connect (USB) and open Boardie](../../img/chapters/ch03/ble-connect-menu.png){ width="330" }
+
+3. Find *your* code in the list, choose it and click **Pair**. In this picture, the code is **YRL**.
+
+    ![A pop-up window saying microblocks.fun wants to pair, with MicroBlocks YRL selected in the list and a Pair button at the bottom](../../img/chapters/ch03/ble-pair-window.png){ width="460" }
+
 4. Check the plug icon. Green means go.
+
+    ![The top of the MicroBlocks window showing a green plug icon next to the words micro:bit v2, with the start and stop buttons lit](../../img/chapters/ch03/ble-connected-icon.png){ width="380" }
 
 !!! question "Predict"
     Imagine 25 micro:bits are switched on in your classroom, and you pick a code from the list without checking your sticker. Then you click your display block. Where do you think your face will show up?
