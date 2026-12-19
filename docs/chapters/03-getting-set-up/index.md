@@ -217,18 +217,14 @@ Look at the top right of the MicroBlocks window. You should see a plug icon next
 Now try it:
 
 1. Plug the small end of the cable into your micro:bit and the other end into your laptop.
+
+    ![A hand holding a micro:bit while the small end of a USB cable goes into the port on the board's top edge](../../img/chapters/ch03/plugging-in-microbit.jpg){ width="500" }
+
 2. Click **Connect** and choose **connect (USB)**.
 3. A window pops up with a list of **serial ports**. A serial port is one of the places a device can talk to your computer. Pick the one with your micro:bit's name on it, and click **Connect**.
 4. Look at the plug icon. Did it turn green? You're connected!
 
 Was your prediction right? Did you notice anything else change?
-
-!!! placeholder "Picture 3.5: Plugging in"
-    **Show:** a close-up of a student's hands pushing the USB cable into a micro:bit. No faces needed.
-
-    **Why here:** it shows students which port on the board to use, and it makes the page feel like their classroom.
-
-    **Suggested file name:** `plugging-in-microbit.jpg`
 
 Here is the pop-up window on a Mac. Yours may look a little different, depending on your computer, so look for **micro:bit** in the list.
 
