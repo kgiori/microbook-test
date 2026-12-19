@@ -115,17 +115,25 @@ You install it from the **settings menu**, which is the gear icon at the top of 
 1. Plug the micro:bit into the laptop with a USB cable. Look for a drive called **MICROBIT**.
 2. In MicroBlocks, click the **gear icon** and choose **update firmware on board**.
 3. Select **micro:bit**, click **OK** and save the file. Its name ends in `.hex`.
-4. Drag the file onto the **MICROBIT** drive. A light on the board flickers while it installs. Wait for it to stop.
-5. In MicroBlocks, click **Connect** and check that you can connect to the board.
+4. MicroBlocks reminds you what to do next.
+
+    ![A MicroBlocks message that says: Drag the firmware file you just saved to the MICROBIT drive](../../img/chapters/ch03/firmware-drag-message.png){ width="360" }
+
+5. Drag the file onto the **MICROBIT** drive. A light on the board flickers while it installs. Wait for it to stop. On a Mac, it looks like this: find the file in your Downloads folder, then drag it onto **MICROBIT** in the list on the left.
+
+    ![A Mac Finder window with a .hex file selected in the Downloads folder and the MICROBIT drive listed on the left](../../img/chapters/ch03/hex-to-microbit-drive.png){ width="446" }
+
+    <video controls muted loop playsinline preload="metadata" style="width: 460px; max-width: 100%;" aria-label="Video of the .hex file being dragged from the Downloads folder onto the MICROBIT drive, followed by the copy progress bar">
+      <source src="../../img/chapters/ch03/firmware-drag.mp4" type="video/mp4">
+    </video>
+
+6. When the install finishes, MicroBlocks tells you.
+
+    ![A MicroBlocks message titled Firmware Installed that says: Reconnect to the board by clicking the Connect button](../../img/chapters/ch03/firmware-installed-message.png){ width="360" }
+
+7. Click **Ok**, then click **Connect** and check that you can connect to the board.
 
 These steps work for both the micro:bit V1 and V2. Other boards, such as the Calliope mini, Raspberry Pi Pico and ESP32 boards, have their own steps, which are kept up to date in the Board Setup section of [microblocks.fun/get-started](https://microblocks.fun/get-started).
-
-!!! placeholder "Picture 3.3: Dropping the file onto the MICROBIT drive"
-    **Show:** a screenshot of Finder or File Explorer with the `.hex` file in Downloads and the MICROBIT drive visible, ideally with an arrow from one to the other. A short screen recording or GIF would be even better.
-
-    **Why here:** this is the step that is hardest to picture from words alone.
-
-    **Suggested file name:** `hex-to-microbit-drive.png`
 
 ### Let the Setup Test Your Equipment
 
@@ -215,12 +223,13 @@ Was your prediction right? Did you notice anything else change?
 
     **Suggested file name:** `plugging-in-microbit.jpg`
 
-!!! placeholder "Picture 3.6: Choosing your board"
-    **Show:** two screenshots side by side. First, the pop-up window with the micro:bit highlighted in the list. Second, the top right of MicroBlocks afterward, with the plug icon green.
+Here is the pop-up window on a Mac. Yours may look a little different, depending on your computer, so look for **micro:bit** in the list.
 
-    **Why here:** students can check "does my screen look like this?" without raising a hand.
+![A pop-up window saying microblocks.fun wants to connect to a serial port, with BBC micro:bit selected in the list and a Connect button at the bottom](../../img/chapters/ch03/choose-board.png){ width="420" }
 
-    **Suggested file name:** `connect-usb-steps.png`
+And this is what you see at the top of MicroBlocks once you're connected:
+
+![A green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it](../../img/chapters/ch03/connected-icon.png){ width="330" }
 
 ### Don't See Your Board? Be a Detective
 
@@ -319,12 +328,7 @@ The window that opens when you click **Add Library** is the **library browser**.
 2. Click the name of the library you want. For practice, find one that sounds interesting to you.
 3. Click **Open**. The library appears on the left, under LIBRARIES, and its blocks are ready to use.
 
-!!! placeholder "Picture 3.9: The library browser"
-    **Show:** a screenshot of the Add Library window with one library selected and the Open button visible.
-
-    **Why here:** students can match the three steps to what they see.
-
-    **Suggested file name:** `add-library.png`
+![The Add Library window in MicroBlocks. LED Display is selected in the list of libraries, its description is on the right and the Open button is at the bottom](../../img/chapters/ch03/add-library.png)
 
 ### Advanced Mode
 
