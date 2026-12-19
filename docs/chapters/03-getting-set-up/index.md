@@ -114,12 +114,19 @@ You install it from the **settings menu**, which is the gear icon at the top of 
 
 1. Plug the micro:bit into the laptop with a USB cable. Look for a drive called **MICROBIT**.
 2. In MicroBlocks, click the **gear icon** and choose **update firmware on board**.
-3. Select **micro:bit**, click **OK** and save the file. Its name ends in `.hex`.
-4. MicroBlocks reminds you what to do next.
+3. Select **micro:bit** and click **OK**. MicroBlocks tells you a file is coming.
+
+    ![A MicroBlocks message titled Firmware Install that says: Save the firmware file when prompted](../../img/chapters/ch03/firmware-install-message.png){ width="360" }
+
+4. Click **Ok**, then save the file. Your Downloads folder is a good place for it. Its name ends in `.hex`. On a Mac, Chrome may add the line "this site can see edits you make." That's expected, so click **Save**.
+
+    ![A Mac Save As window with a file name ending in .hex, the Downloads folder chosen and a Save button](../../img/chapters/ch03/firmware-save-dialog.png){ width="460" }
+
+5. MicroBlocks reminds you what to do next.
 
     ![A MicroBlocks message that says: Drag the firmware file you just saved to the MICROBIT drive](../../img/chapters/ch03/firmware-drag-message.png){ width="360" }
 
-5. Drag the file onto the **MICROBIT** drive. A light on the board flickers while it installs. Wait for it to stop. On a Mac, it looks like this: find the file in your Downloads folder, then drag it onto **MICROBIT** in the list on the left.
+6. Drag the file onto the **MICROBIT** drive. A light on the board flickers while it installs. Wait for it to stop. On a Mac, it looks like this: find the file in your Downloads folder, then drag it onto **MICROBIT** in the list on the left.
 
     ![A Mac Finder window with a .hex file selected in the Downloads folder and the MICROBIT drive listed on the left](../../img/chapters/ch03/hex-to-microbit-drive.png){ width="446" }
 
@@ -127,11 +134,11 @@ You install it from the **settings menu**, which is the gear icon at the top of 
       <source src="../../img/chapters/ch03/firmware-drag.mp4" type="video/mp4">
     </video>
 
-6. When the install finishes, MicroBlocks tells you.
+7. When the install finishes, MicroBlocks tells you.
 
     ![A MicroBlocks message titled Firmware Installed that says: Reconnect to the board by clicking the Connect button](../../img/chapters/ch03/firmware-installed-message.png){ width="360" }
 
-7. Click **Ok**, then click **Connect** and check that you can connect to the board.
+8. Click **Ok**, then click **Connect** and check that you can connect to the board.
 
 These steps work for both the micro:bit V1 and V2. Other boards, such as the Calliope mini, Raspberry Pi Pico and ESP32 boards, have their own steps, which are kept up to date in the Board Setup section of [microblocks.fun/get-started](https://microblocks.fun/get-started).
 
