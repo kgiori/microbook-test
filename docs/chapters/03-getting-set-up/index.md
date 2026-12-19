@@ -278,12 +278,9 @@ Is that what you predicted? Notice that you didn't press a "send" or "download" 
 
 Now hold up your micro:bit and show your face to the people around you. Look at theirs. Whose is the happiest? Whose is the strangest? Did anyone draw something that isn't a face at all?
 
-!!! placeholder "Picture 3.7: Faces!"
-    **Show:** several students holding up micro:bits, each showing a different face on the LEDs. If student faces are in the shot, use only photos you have permission to publish. Just hands and boards works great too.
+![Students at a classroom table with Chromebooks and tutorial handouts. A micro:bit plugged into one Chromebook shows a smiling face in red lights](../../img/chapters/ch03/microbit-faces.jpg){ width="500" }
 
-    **Why here:** this is the emotional high point of the chapter, and it shows what success looks like.
-
-    **Suggested file name:** `microbit-faces.jpg`
+*In a real classroom: a micro:bit smiles beside the Chromebook it's plugged into.*
 
 !!! tip "Finished early? Try this"
     Can you make your face wink? You're allowed to use more than one display block. Make a guess about how you might do it, then try your idea and see.
