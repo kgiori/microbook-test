@@ -218,7 +218,7 @@ Now try it:
 
 1. Plug the small end of the cable into your micro:bit and the other end into your laptop.
 
-    ![A hand holding a micro:bit while the small end of a USB cable goes into the port on the board's top edge](../../img/chapters/ch03/plugging-in-microbit.jpg){ width="500" }
+    ![Two hands, one holding a micro:bit and the other lining up the small end of a USB cable with the port on the board's top edge](../../img/chapters/ch03/plugging-in-microbit.jpg){ width="500" }
 
 2. Click **Connect** and choose **connect (USB)**.
 3. A window pops up with a list of **serial ports**. A serial port is one of the places a device can talk to your computer. Pick the one with your micro:bit's name on it, and click **Connect**.
