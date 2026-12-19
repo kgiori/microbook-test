@@ -71,12 +71,9 @@ Getting set up means getting both halves in place and then connecting them:
 2. Put the MicroBlocks firmware on each micro:bit.
 3. Connect the two with a USB cable, or with Bluetooth.
 
-!!! placeholder "Picture 3.1: The whole kit"
-    **Show:** a laptop with MicroBlocks open on the screen, connected by a USB cable to a micro:bit on the desk. A top-down or three-quarter photo would work well.
+![A laptop with MicroBlocks open in Chrome, connected by a USB cable and a small adapter to a micro:bit with a three-letter code sticker on it](../../img/chapters/ch03/laptop-cable-microbit.jpg)
 
-    **Why here:** teachers who have never seen this setup get the whole idea in one look before reading any steps.
-
-    **Suggested file name:** `laptop-cable-microbit.jpg`
+*The whole kit: a laptop, a USB cable and a micro:bit. This laptop needs a small adapter for the cable to fit, so check what your laptops need.*
 
 ### Putting MicroBlocks on the Laptops
 
@@ -161,12 +158,9 @@ Every board that can connect over Bluetooth has its own three-letter code, and t
 
 ![The BLE id block, which reports the board's three-letter Bluetooth code](../../img/examples/ch03/ble-id.png)
 
-!!! placeholder "Picture 3.4: A micro:bit with its Bluetooth sticker"
-    **Show:** a close-up of a micro:bit V2 with a small label on it showing a three-letter code, placed where it doesn't cover the LEDs, buttons or connectors.
+![A micro:bit V2 with a small sticker in its top right corner that reads YRL, clear of the LEDs, buttons and connectors](../../img/chapters/ch03/microbit-ble-sticker.jpg){ width="480" }
 
-    **Why here:** it answers "where do I put the sticker?" without any words.
-
-    **Suggested file name:** `microbit-ble-sticker.jpg`
+*A micro:bit with its Bluetooth code on a sticker. Keep the sticker clear of the lights, buttons and connectors.*
 
 ### Try It Yourself First
 
@@ -263,6 +257,8 @@ The block you want is called **display**. It has 25 little squares on it, one fo
 Now click the word **display**, or the border around the squares. Look at your micro:bit!
 
 Is that what you predicted? Notice that you didn't press a "send" or "download" button first. You clicked, and the board did it.
+
+![A micro:bit plugged in with a USB cable, its red lights showing a smiling face](../../img/chapters/ch03/microbit-smile.jpg){ width="480" }
 
 !!! mascot-warning "I did this wrong the first time"
     ![Blocksie pointing out a common mistake](../../img/mascot/warning.png){ class="mascot-admonition-img" }
