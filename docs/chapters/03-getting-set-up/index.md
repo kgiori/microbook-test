@@ -94,9 +94,9 @@ The **MicroBlocks desktop app** is a regular application that you download and i
 
 Whichever you choose, finish by making sure there is a MicroBlocks icon that students can find and click. "Click the bunny" (the MicroBlocks logo that is named "Rosa") is a much better first instruction than a web address.
 
-![Rosa, the white MicroBlocks bunny with long ears, a smile and two small front teeth, on a dark blue background](../../img/chapters/ch03/rosa-logo.png){ width="180" }
+![The MicroBlocks app icon on a Mac: a white bunny with long ears and two front teeth, drawn in black outline on a light gray rounded square](../../img/chapters/ch03/mac-app-icon.png){ width="180" }
 
-*Rosa, the MicroBlocks bunny. Look for her on the icon.*
+*The MicroBlocks app icon on a Mac.*
 
 #### Which browser?
 
@@ -109,7 +109,7 @@ The browser matters, because not every browser can talk to external hardware. Tw
 | Firefox | Yes, but newer and less tested | No |
 | Safari | No | No |
 
-On a Mac, this is an easy one to trip over, because Safari is often the default browser, yet https://microblocks.fun/run won't allow hardware connectivity when opened with Safari. The MicroBlocks desktop app supports USB and Bluetooth on all operating systems, so installing it avoids the problem of browser differences altogether.
+On a Mac, this is an easy one to trip over, because Safari is often the default browser, yet [https://microblocks.fun/run](https://microblocks.fun/run) won't allow hardware connectivity when opened with Safari. The MicroBlocks desktop app supports USB and Bluetooth on all operating systems, so installing it avoids the problem of browser differences altogether.
 
 ### Installing the Firmware
 
