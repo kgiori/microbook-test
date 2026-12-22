@@ -652,10 +652,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#if-you-might-use-bluetooth" class="md-nav__link">
+  <a href="#if-you-want-to-use-bluetooth" class="md-nav__link">
     <span class="md-ellipsis">
       
-        If You Might Use Bluetooth
+        If You Want to Use Bluetooth
       
     </span>
   </a>
@@ -1575,10 +1575,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#if-you-might-use-bluetooth" class="md-nav__link">
+  <a href="#if-you-want-to-use-bluetooth" class="md-nav__link">
     <span class="md-ellipsis">
       
-        If You Might Use Bluetooth
+        If You Want to Use Bluetooth
       
     </span>
   </a>
@@ -1940,7 +1940,7 @@ In a little while, a tiny computer is going to look up at you and smile, because
 <p><img alt="The MicroBlocks app icon on a Mac: a white bunny with long ears and two front teeth, drawn in black outline on a light gray rounded square" src="../../img/chapters/ch03/mac-app-icon.png" width="180" /></p>
 <p><em>The MicroBlocks app icon on a Mac.</em></p>
 <h4 id="which-browser">Which browser?<a class="headerlink" href="#which-browser" title="Permanent link">&para;</a></h4>
-<p>The browser matters, because not every browser can talk to external hardware. Two browser features are involved: one for devices connected using a USB cable (called Web Serial) and one for devices that can communicate over Bluetooth (called Web Bluetooth). Chrome and Edge support both. Firefox added support for USB recently, so it is less tested, and it does not support Bluetooth connections. Safari supports neither.</p>
+<p>The browser matters, because not every browser can talk to external hardware. Two browser features are involved: one for devices connected using a USB cable (called WebSerial) and one for devices that can communicate over Bluetooth (called WebBLE). Chrome and Edge support both. Firefox added support for USB recently, so it is less tested, and it does not support Bluetooth connections. Safari supports neither.</p>
 <table>
 <thead>
 <tr>
@@ -1972,13 +1972,18 @@ In a little while, a tiny computer is going to look up at you and smile, because
 </tr>
 </tbody>
 </table>
-<p>On a Mac, this is an easy one to trip over, because Safari is often the default browser, yet <a href="https://microblocks.fun/run">https://microblocks.fun/run</a> won't allow hardware connectivity when opened with Safari. The MicroBlocks desktop app supports USB and Bluetooth on all operating systems, so installing it avoids the problem of browser differences altogether.</p>
+<p>On a Mac, this is an easy one to trip over, because Safari is often the default browser, yet <a href="https://microblocks.fun/run">https://microblocks.fun/run</a> can't enable hardware connectivity when opened with Safari. Fortunately, the MicroBlocks desktop app supports USB and Bluetooth on all operating systems, so installing it avoids the problem of browser differences altogether.</p>
 <h3 id="installing-the-firmware">Installing the Firmware<a class="headerlink" href="#installing-the-firmware" title="Permanent link">&para;</a></h3>
-<p><strong>Firmware</strong> is software that is stored on a device and runs as soon as the device powers on. A new micro:bit arrives with firmware that knows nothing about MicroBlocks. Fortunately, installing the MicroBlocks firmware takes just a few seconds and only has to be done once before students can use the board. Installing firmware varies by hardware, with some boards more cumbersome than others. Because you only have to install it once (plus firmware upgrades once or twice a year), this is a job best done before handing over the hardware to students. Once installed, the firmware is fixed unless the board is used with some other programming environment (such as MakeCode, MicroPython, or Arduino).</p>
-<p>You install it from the <strong>settings menu</strong>, which is the gear icon at the top of the MicroBlocks window. When you plug a micro:bit into a computer, it also appears as a drive named <strong>MICROBIT</strong>, much like a memory stick. <strong>Updating the board's firmware</strong> means getting a file from MicroBlocks and dropping it onto that drive:</p>
+<p><strong>Firmware</strong> is software that is stored on a device and runs as soon as the device powers on. A new micro:bit arrives with firmware that knows nothing about MicroBlocks. Luckily, installing the MicroBlocks firmware takes just a few seconds and only has to be done once before students can use the board. Installing firmware on a micro:bit leverages the operating system file manager and a drag and drop operation. Some boards require specific button presses, others can be flashed easily right from within the MicroBlocks IDE. In summary, some boards are more cumbersome than others. It saves time and potential headaches if a teacher or IT staff member performs the initial firmware installation and future upgrades (approximately once or twice a year when the MicroBlocks IDE stable release is updated). One other potential conflict is if the board is programmed using some other programming environment (such as MakeCode, MicroPython, or Arduino) which will overwrite the MicroBlocks firmware. If students switch environments often, it might be worthwhile to teach students how to install the MicroBlocks firmware as well.</p>
+<p>Install firmware from the <strong>settings menu</strong>, which is the gear icon at the top left of the MicroBlocks window. When you plug a micro:bit into a computer, it also appears as a drive named <strong>MICROBIT</strong>, much like a memory stick. <strong>Updating the board's firmware</strong> requires saving a file from MicroBlocks and dropping it onto that drive:</p>
 <ol>
-<li>Plug the micro:bit into the laptop with a USB cable. Look for a drive called <strong>MICROBIT</strong>.</li>
-<li>In MicroBlocks, click the <strong>gear icon</strong> and choose <strong>update firmware on board</strong>.</li>
+<li>
+<p>Plug the micro:bit into the laptop with a USB cable. Look for a drive called <strong>MICROBIT</strong>.</p>
+</li>
+<li>
+<p>In MicroBlocks, click the <strong>gear icon</strong> and choose <strong>update firmware on board</strong>.</p>
+<p><img alt="The MicroBlocks settings menu with the option update firmware on board highlighted" src="../../img/chapters/ch03/update-firmware-menu.png" width="270" /></p>
+</li>
 <li>
 <p>Select <strong>micro:bit</strong> and click <strong>OK</strong>. MicroBlocks tells you a file is coming.</p>
 <p><img alt="A MicroBlocks message titled Firmware Install that says: Save the firmware file when prompted" src="../../img/chapters/ch03/firmware-install-message.png" width="360" /></p>
@@ -1999,7 +2004,7 @@ In a little while, a tiny computer is going to look up at you and smile, because
 </video></p>
 </li>
 <li>
-<p>When the install finishes, MicroBlocks tells you.</p>
+<p>When the install finishes, the board is ready to be connected to MicroBlocks.</p>
 <p><img alt="A MicroBlocks message titled Firmware Installed that says: Reconnect to the board by clicking the Connect button" src="../../img/chapters/ch03/firmware-installed-message.png" width="360" /></p>
 </li>
 <li>
@@ -2008,32 +2013,32 @@ In a little while, a tiny computer is going to look up at you and smile, because
 </ol>
 <p>These steps work for both the micro:bit V1 and V2. Other boards, such as the Calliope mini, Raspberry Pi Pico and ESP32 boards, have their own steps, which are kept up to date in the Board Setup section of <a href="https://microblocks.fun/get-started">microblocks.fun/get-started</a>.</p>
 <h3 id="let-the-setup-test-your-equipment">Let the Setup Test Your Equipment<a class="headerlink" href="#let-the-setup-test-your-equipment" title="Permanent link">&para;</a></h3>
-<p>Here is the trick that saves day one: <strong>install the firmware using your classroom laptops, and use every laptop at least once.</strong> Grab a different cable and a different micro:bit as you go. You have to do the installs anyway, and by the time you finish, you will know that every laptop, USB port, cable and board works.</p>
-<p>The cables deserve special attention. A <strong>USB cable</strong> normally has wires for two jobs, carrying power and carrying data. Some cables, especially ones that came with a lamp, a fan or a phone charger, have only the power wires. A micro:bit on one of these <strong>charge-only cables</strong> lights up and looks fine, but the computer will never see it. They look exactly like the good ones.</p>
-<p>So when something won't connect during your prep, the pattern of what fails tells you what to do:</p>
+<p>Here's a trick that ensures your classroom is ready on day one: <strong>install the firmware using your classroom laptops, and use every laptop at least once.</strong> Grab a different cable and a different micro:bit as you go. You have to do the installs anyway, and by the time you finish, you will know that every laptop, USB port, cable and board works.</p>
+<p>The cables deserve special attention. A <strong>USB cable</strong> normally has wires for two jobs, carrying power and carrying data. Some cables, especially ones that came with a lamp, a fan or a phone charger, have only the power wires. A micro:bit on one of these <strong>charge-only cables</strong> lights up and looks fine, but the computer will never see it. They look exactly like the good ones. If you bought the micro:bit boards with USB cables, they will most likely be the good ones.</p>
+<p>If something won't connect during your prep, the pattern of what fails can be a hint on what to try next:</p>
 <table>
 <thead>
 <tr>
 <th>What you find</th>
-<th>Likely culprit</th>
+<th>Possible culprit</th>
 <th>What to do</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>One cable fails on a laptop where other cables work</td>
-<td>The cable, possibly charge-only</td>
+<td>The cable, possibly charge-only or defective</td>
 <td>Take it out of the classroom bin so it never reaches a student</td>
 </tr>
 <tr>
-<td>Good cables fail in one USB port but work in another</td>
-<td>The port is broken or disabled</td>
-<td>Put a sticky note on the laptop, and ask IT whether the port can be enabled</td>
+<td>Good cables fail in one USB port but work in others</td>
+<td>USB port is broken or disabled</td>
+<td>Put a sticky note on the laptop, and ask IT whether the port can be enabled (or test it with a standard USB memory stick)</td>
 </tr>
 <tr>
 <td>One micro:bit fails to connect, even on your own laptop</td>
 <td>The board</td>
-<td>Try the firmware install again. If a V2 board doesn't scroll its three-letter Bluetooth code when you power it, set the board aside</td>
+<td>Try the firmware install again. If the BLE ID doesn't scroll when the board is powered up, set the board aside</td>
 </tr>
 </tbody>
 </table>
@@ -2044,20 +2049,20 @@ In a little while, a tiny computer is going to look up at you and smile, because
 </span></code></pre></div>
 <p>Then log out and back in. <a href="https://microblocks.fun/get-started">Get Started</a> has more Linux fixes.</p>
 </div>
-<h3 id="if-you-might-use-bluetooth">If You Might Use Bluetooth<a class="headerlink" href="#if-you-might-use-bluetooth" title="Permanent link">&para;</a></h3>
+<h3 id="if-you-want-to-use-bluetooth">If You Want to Use Bluetooth<a class="headerlink" href="#if-you-want-to-use-bluetooth" title="Permanent link">&para;</a></h3>
 <p>When getting started, connecting by USB cable is a good choice. But if your students use tablets or if the board is connected to a battery-powered robot, connecting wirelessly over Bluetooth Low Energy (BLE) can be quite useful. If students need to connect wirelessly, add one small job to your prep: <strong>put a tiny sticker on each micro:bit V2 with its Bluetooth code (BLE ID).</strong></p>
-<p>Every board that can connect over Bluetooth has its own three-letter code, and that code is how students will pick their board out of a list of everyone else's. A micro:bit shows its code on the display when it powers up. If you miss it, connect the board to MicroBlocks using a USB cable, open the <strong>Input</strong> category, and click this block to see the code:</p>
+<p>Every board that can connect over Bluetooth has its own three-letter code, and that code is how students will pick their board out of a list of everyone else's. A micro:bit shows its code on the display when it powers up. If you miss it, power cycle it again. Alternatively, or for a board without a display, connect the board to MicroBlocks using a USB cable, open the <strong>Input</strong> category, and click this block to see the code:</p>
 <p><img alt="The BLE id block, which reports the board's three-letter Bluetooth code" src="../../img/examples/ch03/ble-id.png" /></p>
 <p><img alt="A micro:bit V2 with a small sticker in its top right corner that reads YRL, clear of the LEDs, buttons and connectors" src="../../img/chapters/ch03/microbit-ble-sticker.jpg" width="480" /></p>
 <p><em>A micro:bit with its Bluetooth code on a sticker. Keep the sticker clear of the lights, buttons and connectors.</em></p>
 <h3 id="try-it-yourself-first">Try It Yourself First<a class="headerlink" href="#try-it-yourself-first" title="Permanent link">&para;</a></h3>
-<p>Before day one, do the activity in Part 2 yourself. It takes five minutes, and you will walk into class having already made a micro:bit smile.</p>
-<p>You don't even need the micro:bit. <strong>Boardie</strong> is a virtual board that can be launched from MicroBlocks. Click <strong>Connect</strong>, choose <strong>open Boardie</strong>, and a little board appears on your screen that runs your blocks. Boardie is useful when real hardware isn't working or isn't available. The downside of Boardie is that it has limited capabilities and it can't interact with the outside world other than the features of the laptop it is running on (keyboard, mouse, sound, display, etc.).</p>
+<p>Before day one, do the activity in Part 2 yourself or ideally with a friend. It takes five minutes, and you will walk into class having already made a micro:bit (and yourself) smile.</p>
+<p>You can even "play" without the micro:bit. <strong>Boardie</strong> is a virtual board that can be launched from MicroBlocks. Click <strong>Connect</strong>, choose <strong>open Boardie</strong>, and a little board appears on your screen that runs your blocks. (Note that MicroBlocks scripts are portable -- a script that actuates different LED display images based on button A and B presses will run the same on Boardie as a micro:bit). Boardie is useful when real hardware isn't working or isn't available. The downside of Boardie is that it has limited capabilities and it can't interact with the outside world using external components other than the features of the laptop itself (e.g., keyboard, mouse, sound, mini display).</p>
 <h3 id="your-checklist">Your Checklist<a class="headerlink" href="#your-checklist" title="Permanent link">&para;</a></h3>
 <p>On each classroom laptop, you or your IT staff should:</p>
 <ul>
 <li>☐ Install MicroBlocks (run or install from the Chrome browser or download and run the installation package)</li>
-<li>☐ Check that there's a MicroBlocks icon students can click to open the application</li>
+<li>☐ Check that there's a MicroBlocks icon (Rosa bunny logo) students can click to open the application</li>
 <li>☐ Plug in a micro:bit and install the latest firmware on it</li>
 <li>☐ Connect the micro:bit to MicroBlocks and make it show a happy face, to prove that the laptop, port, cable and board all work</li>
 </ul>
@@ -2065,15 +2070,17 @@ In a little while, a tiny computer is going to look up at you and smile, because
 <ul>
 <li>☐ Remove any charge-only cables from the classroom bin</li>
 <li>☐ Mark any laptop with a bad USB port</li>
-<li>☐ If you might use Bluetooth: put a code sticker on each micro:bit V2, and have battery packs ready</li>
-<li>☐ Try the smiley face activity yourself, on a micro:bit or on Boardie</li>
+<li>☐ If you plan to use Bluetooth, write the BLE ID on a sticker on each micro:bit V2, and have battery packs ready</li>
+<li>☐ Try the smiley face activity yourself (and ideally showing a friend), on a micro:bit or on Boardie</li>
 </ul>
 <h2 id="part-2-day-one">Part 2: Day One<a class="headerlink" href="#part-2-day-one" title="Permanent link">&para;</a></h2>
 <p><em>This part is written for students.</em></p>
-<p>You have a laptop running MicroBlocks, a USB cable, and a micro:bit. In the next few minutes you are going to connect the hardware to the laptop using the USB cable, and connect the micro:bit to the MicroBlocks application so they can communicate. Then you will draw a face using the "display" block in MicroBlocks and have your micro:bit show the expression you made. You can test as many expressions as you want!</p>
+<p>You have a laptop running MicroBlocks, a USB cable, and a micro:bit. In the next few minutes you are going to connect the hardware to the laptop using the USB cable, connect the micro:bit to the MicroBlocks application so they can communicate, draw a face using the "display" block in MicroBlocks, then have your micro:bit show the expression you made. You can test as many expressions as you want!</p>
+<p><img alt="A display block whose red squares draw a silly face: one small eye, one wide eye, a wide mouth and a tongue sticking out" src="../../img/examples/ch03/silly-face.png" /></p>
+<p><a download="download" href="../../img/examples/ch03/silly-face.png">Download this silly face</a>, then drag the file into MicroBlocks to see it on your board. Yours can look completely different.</p>
 <h3 id="connect-your-board">Connect Your Board<a class="headerlink" href="#connect-your-board" title="Permanent link">&para;</a></h3>
 <p>A <strong>USB connection</strong> does two things at once. It lets your laptop and your micro:bit send messages to each other, and it gives the micro:bit the electricity it needs to run. <strong>Connecting a board</strong> means plugging it in and then telling MicroBlocks which board is yours.</p>
-<p>Look at the top right of the MicroBlocks window. You should see a plug icon next to the word <strong>Connect</strong>. That is the <strong>connection status icon</strong>, and it is how MicroBlocks tells you whether it can talk to a board.</p>
+<p>Look at the top right of the MicroBlocks window. You should see a plug icon next to the word <strong>Connect</strong>. That is the <strong>connection status icon</strong>, and its color is how MicroBlocks tells you whether it can talk to your board.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>What do you think will change on the screen when your micro:bit is fully connected?</p>
@@ -2086,15 +2093,20 @@ In a little while, a tiny computer is going to look up at you and smile, because
 </li>
 <li>
 <p>Establish communication. Click <strong>Connect</strong> and choose <strong>connect (USB)</strong>.</p>
+<p><img alt="The MicroBlocks Connect menu with connect (USB) highlighted, above connect (BLE) and open Boardie" src="../../img/chapters/ch03/connect-menu-usb.png" width="238" /></p>
 </li>
-<li>A window pops up with a list of <strong>serial ports</strong>. A serial port is one of the places a device can talk to your computer. Pick the one with your micro:bit's name on it, and click <strong>Connect</strong>.</li>
-<li>Look at the plug icon. Did it turn green? You're connected!</li>
-</ol>
-<p>Was your prediction right? Did you notice anything else change?</p>
+<li>
+<p>A window pops up with a list of <strong>serial ports</strong>. A serial port is one of the places a device can talk to your computer. Pick the one with your micro:bit's name on it, and click <strong>Connect</strong>.</p>
 <p>Here is the pop-up window on a Mac. Yours may look a little different, depending on your computer, so look for <strong>micro:bit</strong> in the list.</p>
 <p><img alt="A pop-up window saying microblocks.fun wants to connect to a serial port, with BBC micro:bit selected in the list and a Connect button at the bottom" src="../../img/chapters/ch03/choose-board.png" width="420" /></p>
-<p>And this is what you see at the top of MicroBlocks once you're connected:</p>
+</li>
+<li>
+<p>Look at the plug icon. Did it turn green? Green means go -- you're connected!</p>
+<p>This is what you'll see at the top of MicroBlocks once you're connected:</p>
 <p><img alt="A green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it" src="../../img/chapters/ch03/connected-icon.png" width="330" /></p>
+</li>
+</ol>
+<p>Was your prediction right? Did you notice anything else change?</p>
 <h3 id="dont-see-your-board-be-a-detective">Don't See Your Board? Be a Detective<a class="headerlink" href="#dont-see-your-board-be-a-detective" title="Permanent link">&para;</a></h3>
 <p>Sometimes the list pops up and your micro:bit isn't in it. This happens to everybody, including people who have been doing this for years. You have a mystery on your hands, and you can solve it by ruling out one suspect at a time.</p>
 <ol>
@@ -2111,32 +2123,32 @@ A board that won't connect can feel unfair when everyone else's is working. You 
 <h3 id="make-your-board-smile">Make Your Board Smile<a class="headerlink" href="#make-your-board-smile" title="Permanent link">&para;</a></h3>
 <p>Everything you can tell your micro:bit to do comes as a <strong>block</strong>. Each block is a simplified instruction, with a shape you can pick up and move with your mouse.</p>
 <p>Blocks wait for you on the left side of the window, in a list called the <strong>block palette</strong>. The big open space on the right is the <strong>scripting area</strong>, and that's your workbench. You drag a block from the palette and drop it in the scripting area to use it.</p>
-<p>The block you want is called <strong>display</strong> and the default setting is already a smiley face. It has 25 little squares on it, one for each LED on your micro:bit, and it looks like this:</p>
+<p>To make a face, look for a block called <strong>display</strong>. The default setting shows a smiley face. It has 25 little squares on it, one for each LED on your micro:bit, and it looks like this:</p>
 <p><img alt="The display block, with red squares that draw a smiling face: two eyes and a mouth" src="../../img/examples/ch03/display-smile.png" /></p>
 <p><a download="download" href="../../img/examples/ch03/display-smile.png">Download this block</a>, or better yet, find it yourself:</p>
 <ol>
 <li>On the left, click <strong>LED Display</strong>.</li>
 <li>Drag the <strong>display</strong> block into the scripting area.</li>
-<li>Click the little squares to draw your face. Click a square to turn it on, and click it again to turn it off. Happy, sleepy, silly, surprised: it's up to you.</li>
+<li>Toggle the little squares to draw your face. Click a square to turn it on (red), and click it again to turn it off (dark blue). Happy, sleepy, silly, surprised: it's up to you.</li>
 </ol>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
-<p>Your face is drawn on the screen, but it's not on the micro:bit. What do you think needs to happen for your micro:bit to show the face?</p>
+<p>While you edit the LED on/off state on the display block on the screen, your changes will not be reflected on the micro:bit. What do you think needs to happen for your micro:bit to show the face?</p>
 </div>
-<p>Now click the word <strong>display</strong>, or the border around the squares. Look at your micro:bit!</p>
+<p>On the screen, click the word <strong>display</strong>, or the border around the 25 LED squares. Now look at your micro:bit!</p>
 <p>Is that what you predicted? Notice that you didn't press a "send" or "download" button first. You clicked to execute the block, and the board did it.</p>
 <p><img alt="A micro:bit plugged in with a USB cable, its red lights showing a smiling face" src="../../img/chapters/ch03/microbit-smile.jpg" width="480" /></p>
 <div class="admonition mascot-warning">
 <p class="admonition-title">I did this wrong the first time</p>
 <p><img alt="Blocksie pointing out a common mistake" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
-I clicked my face to show it, and nothing happened, so I clicked it eleven more times. Now my face has three eyes and half a mustache! Clicking the squares changes your drawing, so if your face won't show up, click the top or the border of the block.</p>
+I clicked my face to show it, and nothing happened, so I clicked it eleven more times. Now my face has three eyes and half a mustache! Clicking the little LED squares changes your drawing, but doesn't execute the block. So if your face won't show up, make sure you are clicking the top or the outside border of the block.</p>
 </div>
 <p>Now hold up your micro:bit and show your face to the people around you. Look at theirs. Whose is the happiest? Whose is the strangest? Did anyone draw something that isn't a face at all?</p>
 <p><img alt="Students at a classroom table with Chromebooks and tutorial handouts. A micro:bit plugged into one Chromebook shows a smiling face in red lights" src="../../img/chapters/ch03/microbit-faces.jpg" width="500" /></p>
 <p><em>In a real classroom: a micro:bit smiles beside the Chromebook it's plugged into.</em></p>
 <div class="admonition tip">
 <p class="admonition-title">Finished early? Try this</p>
-<p>Can you make your face wink? You're allowed to use more than one display block and you'll likely find a "wait" block in the Control category to be useful. Make a guess about how you might do it, then try your idea and see.</p>
+<p>Can you make your face wink? You're allowed to use more than one display block and you'll likely want to use the "wait" block found in the Control category. Make a guess about how you might do it, then try your idea and see. The "hat" blocks in the Control category are also worth exploring as you'll need those to make your project work correctly when it's not attached to your laptop.</p>
 </div>
 <h3 id="find-your-way-around">Find Your Way Around<a class="headerlink" href="#find-your-way-around" title="Permanent link">&para;</a></h3>
 <p>You've already used most of the MicroBlocks window without anyone giving you a tour. Here are the names of the places you went.</p>
@@ -2172,17 +2184,18 @@ I clicked my face to show it, and nothing happened, so I clicked it eleven more 
 </tbody>
 </table>
 <p>There's also a magic shortcut to help you search for blocks. Press <strong>Ctrl+Space</strong> and a search bar pops up.</p>
+<p><img alt="The MicroBlocks block search bar with the word button typed in it, and the matching blocks listed below: button A, button B and when button A pressed" src="../../img/chapters/ch03/block-search.png" width="520" /></p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>Which category do you think will have a block that knows when you press button A? Take a guess, then go and see if you can find it.</p>
 </div>
-<p>Here is a map of the whole window. Find the block categories, the blocks palette and the scripting area. Then see how many of the other parts you have already used.</p>
+<p>Here is a map of the whole window. Explore the block categories, the blocks palette and the scripting area. Then see how many of the other parts you have already used.</p>
 <p><a href="../../img/chapters/ch03/microblocks-window-map.png"><img alt="The MicroBlocks window with its parts labeled. Block categories and the library list are on the left, the blocks palette is in the middle and the scripting area, holding a display block with a smiley face, is on the right. Along the top are the menu bar, project name, graph button, Connect button and start and stop buttons. The help area is along the bottom, with the undo and redo buttons and the block sizing controls just above it. A trash can icon in the blocks palette is labeled: drag scripts to this section to delete them. An arrow button under the libraries is labeled: minimize block navigation labels." src="../../img/chapters/ch03/microblocks-window-map.png" /></a></p>
 <p><em>Click the map to see it full size.</em></p>
 <div class="admonition mascot-thinking">
 <p class="admonition-title">Who's doing the thinking?</p>
 <p><img alt="Blocksie thinking" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
-When you click a block, it feels like the laptop is doing it. But the laptop is only passing a note, and it's the micro:bit that reads the note and lights up the LEDs or measures an input value. "Hat" blocks in the Control category are necessary to activate blocks when the micro:bit is not connected to your laptop. Instead of a "click" you'll need one or more "when ..." hat blocks to trigger your scripts. If you attach the "when started" hat to the top of your display block (of the face) what will the micro:bit do if you unplug it from the laptop and gave the micro:bit a battery?</p>
+When you click a block, it feels like the laptop is doing it. But the laptop is only passing a note, and it's the micro:bit that reads the note and lights up the LEDs or measures an input value. "Hat" blocks in the Control category are necessary to activate blocks when the micro:bit is not connected to your laptop. Instead of a "click" you'll need one or more "when ..." hat blocks to trigger your scripts. If you attach the "when started" hat to the top of your display block (of the face) what will the micro:bit do if you unplug it from the laptop and power it with a battery?</p>
 <p><img alt="A when started hat block on top of a display block that shows a smiling face" src="../../img/examples/ch03/when-started-display.png" /></p>
 <p><a download="download" href="../../img/examples/ch03/when-started-display.png">Download this script</a>, then drag the file into MicroBlocks to try it.</p>
 </div>
