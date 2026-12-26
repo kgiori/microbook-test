@@ -109,9 +109,12 @@ To build it yourself:
 !!! question "Predict"
     When you click this script, what will happen on your micro:bit? What will happen on your screen? Are they the same thing?
 
-Now click the script, on any block in the stack.
+Now run it. There are two ways, and you can try both:
 
-Was your prediction right? Your face appeared on the board, but the message appeared in the MicroBlocks window, next to the `say` block. The board did the drawing, and MicroBlocks on your computer did the talking.
+- Click the script, on any block in the stack.
+- Click the green **start button** at the top right of the MicroBlocks window. It runs every script that begins with a `when started` hat.
+
+Was your prediction right? Your face appeared on the board, but the message appeared in the MicroBlocks window, next to the `say` block. The board did the drawing, and MicroBlocks on your computer did the talking. Both ways of running the script gave the same result, because this script begins with `when started`. You'll meet the red stop button soon.
 
 !!! mascot-tip "Say is silent"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
@@ -131,7 +134,7 @@ A **hat block** starts a script. It has a round top, like a hat, and it sits at 
 
 ![A when started hat block](../../img/examples/ch04/shape-hat.png)
 ![A wait 500 millisecs command block](../../img/examples/ch04/shape-command.png)
-![A button A reporter block](../../img/examples/ch04/shape-reporter.png)
+![A button A reporter block, drawn as an oval](../../img/examples/ch04/shape-reporter.png)
 
 The three pictures show a hat, a command and a reporter, in that order. Here is the same information in one place:
 
@@ -141,9 +144,9 @@ The three pictures show a hat, a command and a reporter, in that order. Here is 
 | Command | Flat top and bottom, snaps into a stack | Does something | `wait 500 millisecs` |
 | Reporter | Rounded ends, plugs into an input slot | Hands back a value | `button A` |
 
-!!! mascot-thinking "Do, tell, wait"
+!!! mascot-thinking "Do, tell, trigger"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
-    Think of it like this: command blocks *do*, reporter blocks *tell*, and hat blocks *wait* for something to happen. When a program surprises you, ask which kind of block you're looking at.
+    Think of it like this: command blocks *do*, reporter blocks *tell*, and hat blocks *trigger* the stack below them when the thing they're watching for turns true. When a program surprises you, ask which kind of block you're looking at.
 
 ## Click and Compare: Which Blocks Talk Back?
 
@@ -209,7 +212,7 @@ Ten blocks, shown in this order, each drawn with its real shape and label:
 | 4 | timer | Reporter | Yes | A reporter hands back a value, here the number of seconds on the timer. |
 | 5 | reset timer | Command | No | It sets the timer to zero. Its flat top and bottom show it is a command. |
 | 6 | say (123) | Command | Yes | It is a command block, but showing a bubble is its job. |
-| 7 | when button A pressed | Hat | No | A hat block waits for its event and starts the script below it. |
+| 7 | when button A pressed | Hat | No | A hat block triggers the script below it when its event happens. |
 | 8 | wait 500 millisecs | Command | No | It pauses the script and reports nothing back. |
 | 9 | board type | Reporter | Yes | A reporter hands back a value, here the name of the board. |
 | 10 | plot x 3 y 3 | Command | No | It turns on one LED and reports nothing back. |
@@ -301,7 +304,7 @@ So far you have started scripts by clicking them, and that works as long as the 
 
 While the board is connected, the script glows and the LED blinks. Click it again and it stops. Once the board is on its own, nothing runs that script, because nothing is there to click it. A script with no hat block has no trigger of its own.
 
-That trigger has a name. An **event** is something that happens, such as the board starting up or someone pressing a button. A hat block is the block that says which event starts a script, and the blocks under it run when that event happens. So a hat block does exactly one job: it waits for its event and then starts its script.
+That trigger has a name. An **event** is something that happens, such as the board starting up or someone pressing a button. A hat block is the block that says which event starts a script, and the blocks under it run when that event happens. So a hat block does exactly one job: when the thing it is watching for turns true, it triggers the script below it.
 
 You have two hat blocks to try right now, and both are in the **Control** category:
 
@@ -332,7 +335,7 @@ Try it. Was your prediction right? The `when button A pressed` script sits quiet
 
 ![A when hat with a button A reporter, glowing yellow while it waits for button A to be pressed](../../img/chapters/ch04/when-condition-glow.png)
 
-The glow is a handy clue. A script that waits for an event glows only while it is doing something. A script that watches a condition glows all the time, because watching is its job.
+The glow is a handy clue. A script that is triggered by an event glows only while it is running. A script that watches a condition glows all the time, because watching is its job.
 
 ## Two Scripts at Once
 
@@ -373,7 +376,7 @@ You've built scripts, run them, watched them, stopped them and predicted what ea
 |-------------|-----|----------|
 | Do something on the board | A command block | It has a flat top and bottom |
 | Get a value | A reporter block, plugged into an input slot | It has rounded ends |
-| Start a script by itself | A hat block | It waits for an event |
+| Start a script by itself | A hat block | It triggers the stack below it when its event happens |
 | Test one block | Click it | Reporters show a bubble |
 | See a changing value | `say` or `graph` with a reporter inside | They help you, but do nothing on the board |
 | Stop everything | The red stop button | Or click a running script to stop only that one |
