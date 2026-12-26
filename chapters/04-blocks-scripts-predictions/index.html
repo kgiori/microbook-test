@@ -1786,8 +1786,12 @@ By the end of this chapter you will have two LEDs blinking at different speeds a
 <p class="admonition-title">Predict</p>
 <p>When you click this script, what will happen on your micro:bit? What will happen on your screen? Are they the same thing?</p>
 </div>
-<p>Now click the script, on any block in the stack.</p>
-<p>Was your prediction right? Your face appeared on the board, but the message appeared in the MicroBlocks window, next to the <code>say</code> block. The board did the drawing, and MicroBlocks on your computer did the talking.</p>
+<p>Now run it. There are two ways, and you can try both:</p>
+<ul>
+<li>Click the script, on any block in the stack.</li>
+<li>Click the green <strong>start button</strong> at the top right of the MicroBlocks window. It runs every script that begins with a <code>when started</code> hat.</li>
+</ul>
+<p>Was your prediction right? Your face appeared on the board, but the message appeared in the MicroBlocks window, next to the <code>say</code> block. The board did the drawing, and MicroBlocks on your computer did the talking. Both ways of running the script gave the same result, because this script begins with <code>when started</code>. You'll meet the red stop button soon.</p>
 <div class="admonition mascot-tip">
 <p class="admonition-title">Say is silent</p>
 <p><img alt="Blocksie sharing a tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
@@ -1801,7 +1805,7 @@ The <strong>say</strong> block doesn't make a sound. It only shows a text bubble
 <p>A <strong>hat block</strong> starts a script. It has a round top, like a hat, and it sits at the very top of a stack. Nothing snaps on above it. You have met one already: <code>when started</code>.</p>
 <p><img alt="A when started hat block" src="../../img/examples/ch04/shape-hat.png" />
 <img alt="A wait 500 millisecs command block" src="../../img/examples/ch04/shape-command.png" />
-<img alt="A button A reporter block" src="../../img/examples/ch04/shape-reporter.png" /></p>
+<img alt="A button A reporter block, drawn as an oval" src="../../img/examples/ch04/shape-reporter.png" /></p>
 <p>The three pictures show a hat, a command and a reporter, in that order. Here is the same information in one place:</p>
 <table>
 <thead>
@@ -1834,9 +1838,9 @@ The <strong>say</strong> block doesn't make a sound. It only shows a text bubble
 </tbody>
 </table>
 <div class="admonition mascot-thinking">
-<p class="admonition-title">Do, tell, wait</p>
+<p class="admonition-title">Do, tell, trigger</p>
 <p><img alt="Blocksie thinking" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
-Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>, and hat blocks <em>wait</em> for something to happen. When a program surprises you, ask which kind of block you're looking at.</p>
+Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>, and hat blocks <em>trigger</em> the stack below them when the thing they're watching for turns true. When a program surprises you, ask which kind of block you're looking at.</p>
 </div>
 <h2 id="click-and-compare-which-blocks-talk-back">Click and Compare: Which Blocks Talk Back?<a class="headerlink" href="#click-and-compare-which-blocks-talk-back" title="Permanent link">&para;</a></h2>
 <p>You can click any block in MicroBlocks, not only a whole script, and the board runs just that block. This is called <strong>clicking a block to test</strong>, and it is the fastest way to find out what a block does. It also reveals a block's shape in a second way: reporters answer when you click them.</p>
@@ -1971,7 +1975,7 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <td>when button A pressed</td>
 <td>Hat</td>
 <td>No</td>
-<td>A hat block waits for its event and starts the script below it.</td>
+<td>A hat block triggers the script below it when its event happens.</td>
 </tr>
 <tr>
 <td>8</td>
@@ -2062,7 +2066,7 @@ I ran my graph script and nothing happened, because I forgot to open the graph w
 <p>You build a <code>forever</code> loop that blinks an LED, but you don't put a hat block on top of it. With the board connected, you click the script. What do you expect to see? Now you unplug the board and power it from a battery. Will the LED blink?</p>
 </div>
 <p>While the board is connected, the script glows and the LED blinks. Click it again and it stops. Once the board is on its own, nothing runs that script, because nothing is there to click it. A script with no hat block has no trigger of its own.</p>
-<p>That trigger has a name. An <strong>event</strong> is something that happens, such as the board starting up or someone pressing a button. A hat block is the block that says which event starts a script, and the blocks under it run when that event happens. So a hat block does exactly one job: it waits for its event and then starts its script.</p>
+<p>That trigger has a name. An <strong>event</strong> is something that happens, such as the board starting up or someone pressing a button. A hat block is the block that says which event starts a script, and the blocks under it run when that event happens. So a hat block does exactly one job: when the thing it is watching for turns true, it triggers the script below it.</p>
 <p>You have two hat blocks to try right now, and both are in the <strong>Control</strong> category:</p>
 <ul>
 <li><strong>when started</strong> runs its script when you click the green start button or when the board powers up.</li>
@@ -2085,7 +2089,7 @@ I ran my graph script and nothing happened, because I forgot to open the graph w
 </div>
 <p>Try it. Was your prediction right? The <code>when button A pressed</code> script sits quietly until you press the button. The <code>when (button A)</code> script glows the whole time, because it has to keep checking the reporter over and over: is the button pressed yet? Every time the answer is true, the script below it runs.</p>
 <p><img alt="A when hat with a button A reporter, glowing yellow while it waits for button A to be pressed" src="../../img/chapters/ch04/when-condition-glow.png" /></p>
-<p>The glow is a handy clue. A script that waits for an event glows only while it is doing something. A script that watches a condition glows all the time, because watching is its job.</p>
+<p>The glow is a handy clue. A script that is triggered by an event glows only while it is running. A script that watches a condition glows all the time, because watching is its job.</p>
 <h2 id="two-scripts-at-once">Two Scripts at Once<a class="headerlink" href="#two-scripts-at-once" title="Permanent link">&para;</a></h2>
 <p>Here is where hat blocks become powerful. Each hat block starts its own script, and MicroBlocks can run many scripts at the same time. You can think of it like having two kitchen timers: each one counts down on its own, and neither waits for the other.</p>
 <p>Let's use that to blink two LEDs at different speeds at the same time. One blinks every half second, and the other blinks every third of a second.</p>
@@ -2136,7 +2140,7 @@ The right-click menu has two choices. <strong>duplicate</strong> copies only the
 <tr>
 <td>Start a script by itself</td>
 <td>A hat block</td>
-<td>It waits for an event</td>
+<td>It triggers the stack below it when its event happens</td>
 </tr>
 <tr>
 <td>Test one block</td>
