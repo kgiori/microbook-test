@@ -1,0 +1,42 @@
+{
+  "title": "Block Shape Sorter",
+  "creator": "Kathy Giori",
+  "subject": "Learning MicroBlocks",
+  "description": "Classify 10 MicroBlocks blocks as hat, command or reporter blocks, and predict whether clicking each one shows a bubble, with feedback and a reason after every block.",
+  "date": "2026-12-26",
+  "educational": {
+    "gradeLevel": ["5-8"],
+    "subjectArea": "Computer Science",
+    "topic": "Block Shape Sorter",
+    "learningObjectives": [
+      "Classify each of 10 MicroBlocks blocks as a hat, command or reporter block, and predict whether clicking it shows a bubble, with 8 of 10 correct on both questions."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "duration": "10 minutes",
+    "prerequisites": [],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": { "width": "responsive", "height": 454 },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": { "hasAltText": true, "keyboardNavigable": true }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict, commit, then get feedback",
+    "keyQuestions": [
+      "Which block surprised you? Why?",
+      "The say block is a command, so why does clicking it show a bubble?",
+      "How can you tell a hat block from a command block by its shape?"
+    ],
+    "commonMisconceptions": [
+      "Only reporters show a bubble when clicked. The say block is a command that shows one.",
+      "A hat block does something visible when clicked. It starts its script and shows no value.",
+      "A block with a visible value on it, such as a number, must be a reporter."
+    ],
+    "assessmentOpportunities": []
+  },
+  "chapter": "04-blocks-scripts-predictions"
+}

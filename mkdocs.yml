@@ -73,6 +73,7 @@ nav:
       - Learning Graph Viewer: sims/graph-viewer/index.md
       - "micro:bit V2 Parts Explorer": sims/microbit-v2-parts-explorer/index.md
       - Sensor or Actuator Sorter: sims/sensor-actuator-sorter/index.md
+      - Block Shape Sorter: sims/block-shape-sorter/index.md
       - Syntax Error Hunt: sims/syntax-error-hunt/index.md
 
   - License: license.md
