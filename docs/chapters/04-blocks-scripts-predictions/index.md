@@ -2,6 +2,7 @@
 title: "Blocks, Scripts and Predictions"
 description: "Learn the three block shapes, run and stop scripts, run two scripts at once with hat blocks, and build the predict-try-compare habit."
 generated_by: claude skill chapter-content-generator
+updated_manually_by: Kathy Giori
 date: "2026-12-25 20:36:54"
 version: 1.11
 ---
@@ -50,21 +51,21 @@ This chapter builds on concepts from:
 
 !!! mascot-welcome "Let's run an experiment"
     ![Blocksie waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
-    By the end of this chapter you will have two LEDs blinking at different speeds at the same time, and you'll know exactly why they do. Before every step I'm going to ask you one question. What do you think will happen?
+    By the end of this chapter you will have two LEDs blinking at different speeds at the same time, and you'll see how simple it was to do. Before every step I'm going to ask you one question. What do you think will happen?
 
-Chapter 3 ended with a smiling micro:bit. This chapter turns that one click into real programs. It has one habit and two big ideas:
+Chapter 3 ended with a smiling micro:bit. You learned that you could click to run just one block. This chapter demonstrates how to create real programs that run anytime the board is powered up. You will practice one healthy programming habit and learn two big ideas. Programming with MicroBlocks will soon feel like magic. Here is the plan:
 
 - **The habit:** guess what a block or script will do *before* you run it, then compare.
 - **Big idea 1:** some blocks, called hat blocks, start scripts all by themselves, and several scripts can run at the same time.
-- **Big idea 2:** blocks come in different shapes for different jobs. Some do something, and some hand you back a value.
+- **Big idea 2:** blocks have different shapes for different jobs. Command blocks do something, and reporter blocks hand you back a value.
 
 Everything here is hands-on and written so your students can do it with you. Keep a micro:bit (or Boardie, the virtual board from Chapter 3) connected to MicroBlocks, and follow along.
 
 ## The Habit: Predict, Try, Compare
 
-You already used this habit in Chapter 3 without a name for it. You guessed what the `display` block would do, clicked it and looked. Now let's name the pieces, because every project in this book repeats them.
+You already used this habit in Chapter 3 without a name for it. You guessed what the `display` block would do, clicked it and looked at the board. Now let's name the pieces, because every project in this book repeats them.
 
-A **scientific experiment** is a test of an idea. It has a question, a guess about the answer, a test and a result you can compare with the guess. Programming with a board in your hand fits this shape well, because the board answers in a second.
+A **scientific experiment** is a test of an idea. It has a question, a guess about the answer, a test, and a result you can compare with the guess. Programming is similar. You want to try out an idea and the board is your instrument. A sensor on the micro:bit can read the temperature and you can scroll the result across the LED display. Such a script could use as few as 3 blocks and the board can run it in less than a second.
 
 **Predicting program behavior** means saying what a block or script will do before you run it. A **prediction prompt** is the question that asks for that guess, such as "What do you think will happen when you click this block?" In this book prediction prompts appear in boxes labeled **Predict**. The **predict-try-compare cycle** is the three-beat routine that goes with them:
 
@@ -116,6 +117,8 @@ Now run it. There are two ways, and you can try both:
 
 Was your prediction right? Your face appeared on the board, but the message appeared in the MicroBlocks window, next to the `say` block. The board did the drawing, and MicroBlocks on your computer did the talking. Both ways of running the script gave the same result, because this script begins with `when started`. You'll meet the red stop button soon.
 
+Finished early? Create another script that scrolls the temperature across the LED display whenever you press button A. Hint: look in the **Control** category for a hat block. You can predict and test each individual block you'll need before you fit them together into a single script.
+
 !!! mascot-tip "Say is silent"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
     The **say** block doesn't make a sound. It only shows a text bubble in the editor, and only while the board is connected. It works like a `print` statement in text-based programming languages: a way to see what your program is doing.
@@ -124,13 +127,17 @@ Was your prediction right? Your face appeared on the board, but the message appe
 
 Every block in MicroBlocks has one of three shapes, and the shape tells you its job before you read a word on it.
 
-A **command block** does something, such as drawing on the display, waiting or making a sound. It has a flat top and a flat bottom, so it snaps into a stack above or below other command blocks. `display` and `wait` are command blocks.
+A **hat block** starts a script. It has a round top, like a hat, and it sits at the very top of a stack. Nothing snaps on above it. You have met one already: `when started`.
+
+A **command block** does something, such as drawing on the display, waiting, or making a sound. It has a flat top and a flat bottom, so it snaps into a stack above or below other command blocks. `display` and `wait` are command blocks.
 
 A **reporter block** hands back a value, such as a number, a word, or true or false. It has rounded ends and it doesn't snap into a stack. Instead it plugs into an input slot on another block. A reporter answers a question: `button A` answers "is button A being pressed right now?"
 
-An **input slot** is the oval or square space on a block where a value goes. You can type a number or a word into it, or drop a reporter block into it so that the value is worked out at the moment the block runs. In your first win, `board type` is a reporter sitting in the input slot of `say`.
+An **input slot** is the space on a block where a value goes. Blocks of any of the three shapes can have one. Some slots take numbers, some take words, some take true or false, and some, like the one on `say`, take any of those.
 
-A **hat block** starts a script. It has a round top, like a hat, and it sits at the very top of a stack. Nothing snaps on above it. You have met one already: `when started`.
+A slot shows either an oval or square space for a number or a word, or a small switch for true or false. If a slot shows a number or a word, click it and type to change it. If it shows a switch, click it to flip between true and false.
+
+Usually, instead of typing a fixed value, you will drop a reporter block into the slot, so the value is worked out at the moment the block runs. Only reporter blocks can be dropped into input slots. In your first win, `board type` is a reporter sitting in the input slot of `say`.
 
 ![A when started hat block](../../img/examples/ch04/shape-hat.png)
 ![A wait 500 millisecs command block](../../img/examples/ch04/shape-command.png)
@@ -157,28 +164,32 @@ Let's use it to explore.
 !!! question "Predict"
     Open the **Input** category. There are about a dozen blocks. When you click each one, which do you think will show a value in a little bubble? Is there one that won't?
 
-Click each block in the **Input** category, one at a time. Hold your hand over the micro:bit's buttons and try clicking `button A` while you press it.
+Click each block in the **Input** category, one at a time. Press the micro:bit's A button and click `button A` while you are pressing it. Then release the button and click it again. Did the response differ? (On Boardie you have only one mouse, so ask a partner to hold the on-screen A button.)
 
-Was your prediction right? Every block with rounded ends showed a value in a bubble. One block, `reset timer`, did not. Look at its shape. It has a flat top and bottom, so it is a command block. It does something (it sets the timer back to zero) instead of reporting something.
+Was your prediction right? Every block with rounded ends showed a value in a bubble. `button A` showed true while the button was pressed and false when it was released. One block, `reset timer`, did not. Look at its shape. It has a flat top and bottom, so it is a command block. It does something (it sets the timer back to zero) instead of reporting something.
 
 Now try a second category.
 
 !!! question "Predict"
     Open the **Output** category and click each block. Do you think any of them will show a bubble?
 
-Most of the blocks in **Output** are command blocks, so they do their job and stay quiet. But there is a surprise. Click `say` and a bubble appears with the number 123. It is a command block, and it still shows a bubble, because that bubble is the whole point of the block. The `say` block and the `graph` block do nothing on the board. They exist for you, the programmer, to look inside a running program.
+All blocks in **Output** are command blocks, which normally do their job and stay quiet in the editor. But there is a surprise: `say` and `graph` show their result in the MicroBlocks editor instead of on the board. Click `say` and a bubble appears with the number 123. If you drop a reporter block from the **Input** category into the `say` block and click, you'll see a bubble showing the value that was retrieved from the board. That bubble is the whole point of the block. The `say` and `graph` blocks exist for you, the programmer, to look inside a running program. They offer extremely powerful live **debugging**, which means finding and fixing mistakes. Use them whenever your prediction of what should be occurring in your script doesn't match reality.
 
 Now you can go exploring on your own. Browse the other categories and fill in this table. For each category, which blocks are mostly reporters, which are mostly commands, and which are a mix?
 
 | Category | Mostly reporters | Mostly commands | A mix |
 |----------|:----------------:|:---------------:|:-----:|
-| Input | ✓ (one exception) | | |
 | Output | | ✓ | |
-| Operators | | | |
+| Input | ✓ (one exception) | | |
+| Pins | | | |
 | Control | | | |
+| Operators | | | |
 | Variables | | | |
+| Data | | | |
 
-The Input and Output rows are filled in from what you just found. The rest are yours to discover, and different classes may disagree about a few. That is a good moment for a conversation.
+The Output and Input rows are filled in from what you just found. The rest are yours to discover.
+
+Finished early? Open the **Basic Sensors** and **LED Display** libraries in the palette and explore their blocks. Do they contain reporters or commands? Why?
 
 #### Diagram: Block Shape Sorter
 
@@ -271,12 +282,12 @@ This script has no hat block, so it doesn't start by itself. You started it by c
 
 The two big buttons at the top of the MicroBlocks window do the same job for every script at once. The green **start button** runs all the scripts that begin with a hat block, as soon as their hat's condition is true. The red **stop button** stops all running scripts, and every yellow glow disappears. If a glow is still there, that script is still running.
 
+![The top of the MicroBlocks window showing a green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it](../../img/chapters/ch03/connected-icon.png){ width="330" }
+
 ![Two scripts glowing yellow while their LEDs blink on Boardie](../../img/chapters/ch04/running-glow.png)
 
 !!! note "Teacher note: stopping a noisy room"
     Once students explore music and sound, the red stop button is the quickest way to bring a room back to quiet. Unplugging the board works too. Agree on a signal before the fun starts, such as "when I say freeze, everyone presses stop."
-
-![The top of the MicroBlocks window showing a green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it](../../img/chapters/ch03/connected-icon.png){ width="330" }
 
 The `graph` block shows the same value as a picture over time. It needs a place to draw, so before you run it, open the graph window by clicking the small pulse icon at the top of the editor. Nothing appears in the graph if the window is closed.
 
