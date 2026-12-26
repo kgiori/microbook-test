@@ -339,7 +339,7 @@ Here is a map of the whole window. Explore the block categories, the blocks pale
 
 ### Libraries: More Blocks When You Need Them
 
-The **display** block didn't come from one of the colored categories. It came from a **library**: a set of extra blocks for a particular part of the board, another component you connect to your board, or a particular kind of project. MicroBlocks has libraries for sound, motors, radio and much more, and it keeps them put away until you want them so the palette doesn't get too crowded.
+The **display** block didn't come from one of the core colored categories. It came from a **library**: a set of extra blocks for a particular part of the board, another component you connect to your board, or a particular kind of project. MicroBlocks has libraries for sound, motors, radio and much more, and it keeps them put away until you want them so the palette doesn't get too crowded.
 
 When you plug in a micro:bit and connect it, MicroBlocks opens two libraries for you by default: **LED Display** and **Basic Sensors**.
 
