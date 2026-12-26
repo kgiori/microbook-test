@@ -112,13 +112,13 @@ To build it yourself:
 Now run it. There are two ways, and you can try both:
 
 - Click the script, on any block in the stack.
-- Click the green **start button** at the top right of the MicroBlocks window. It runs every script that begins with a `when started` hat.
+- Click the green **start button** at the top right of the MicroBlocks window. It triggers every `when ...` hat, so each `when started` hat triggers immediately.
 
 Was your prediction right? Your face appeared on the board, but the message appeared in the MicroBlocks window, next to the `say` block. The board did the drawing, and MicroBlocks on your computer did the talking. Both ways of running the script gave the same result, because this script begins with `when started`. You'll meet the red stop button soon.
 
 !!! mascot-tip "Say is silent"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
-    The **say** block doesn't make a sound. It only shows a text bubble in the editor, so students sitting on the far side of a quiet classroom won't hear anything. Hold up the screen when you want to share what it says.
+    The **say** block doesn't make a sound. It only shows a text bubble in the editor, and only while the board is connected. It works like a `print` statement in text-based programming languages: a way to see what your program is doing.
 
 ## Blocks Come in Three Shapes
 
