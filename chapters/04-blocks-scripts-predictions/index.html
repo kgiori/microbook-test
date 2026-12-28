@@ -2050,10 +2050,9 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <p>The <code>button A</code> block checks the A button on the microcontroller board, or the on-screen A button on Boardie. The <strong>A</strong> key on your laptop keyboard is not the same thing, so tapping it doesn't affect button A on the board.</p>
 </div>
 <p>Notice the small triangle on the right of the <code>say</code> block. It is a <strong>block expansion arrow</strong>, and it means the block can take more inputs. Click it and another input slot appears. Click it again and another one does. Click the left-pointing arrow that appears to take one away.</p>
-<div class="admonition question">
-<p class="admonition-title">Predict</p>
-<p>What will <code>say</code> show if you click the arrow once, put <code>button B</code> in the new slot, and click the block while holding both buttons?</p>
-</div>
+<p>Here is the <code>say</code> block after clicking the arrow once and dropping <code>button B</code> into the new slot. One block can now show two values at the same time.</p>
+<p><img alt="A say block with button A in its first input slot and button B in its second, with left and right expansion arrows at the end" src="../../img/examples/ch04/say-button-a-b.png" /></p>
+<p><a download="download" href="../../img/examples/ch04/say-button-a-b.png">Download this script</a>, then drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
 <p>Now let's watch the value change over time. A single click shows one moment. To see the value as it changes, put the <code>say</code> block inside a <code>forever</code> loop. A <strong>forever loop</strong> repeats the blocks inside it again and again until you stop it. Add a <code>wait</code> block inside the loop so the bubble doesn't flicker faster than you can read it.</p>
 <p><img alt="A forever loop containing a say block with button A in its slot, and a wait 200 millisecs block" src="../../img/examples/ch04/say-button-a-loop.png" /></p>
 <p><a download="download" href="../../img/examples/ch04/say-button-a-loop.png">Download this script</a>, then drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
