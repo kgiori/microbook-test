@@ -19,7 +19,7 @@
   "technical": {
     "framework": "p5.js",
     "version": "2.3.4",
-    "canvasDimensions": { "width": "responsive", "height": 454 },
+    "canvasDimensions": { "width": "responsive", "height": 494 },
     "responsive": true,
     "dependencies": [],
     "accessibility": { "hasAltText": true, "keyboardNavigable": true }

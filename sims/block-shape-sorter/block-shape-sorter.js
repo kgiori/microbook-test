@@ -1,5 +1,5 @@
 // Block Shape Sorter - p5.js MicroSim for Learning MicroBlocks, Chapter 4
-// CANVAS_HEIGHT: 454
+// CANVAS_HEIGHT: 494
 // The learner sees 10 MicroBlocks blocks, one at a time, in a fixed order.
 // For each block they answer two questions before any feedback:
 //   1. What shape is it: hat, command or reporter?
@@ -11,37 +11,35 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;          // replaced by the container width
-let drawHeight = 330;           // drawing region, no controls in here
+let drawHeight = 370;           // drawing region, no controls in here
 let controlHeight = 124;        // three rows of controls
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let defaultTextSize = 16;
 
-// ---- Block colors, close to the MicroBlocks palette ----
-const COLORS = { Control: '#C8861C', Input: '#9B3FA3', Output: '#4A55A8' };
-
 // ---- Content (from the chapter's specification) ----
-// tokens: plain strings are block text, {slot: 'x'} is an input slot holding x
+// label: plain-text name for the results list. img: the block picture saved from the
+// MicroBlocks editor (shown at natural size, never scaled).
 const BLOCKS = [
-  { tokens: ['when started'], shape: 'Hat', bubble: false, color: 'Control',
+  { label: 'when started', img: '01-when-started.png', shape: 'Hat', bubble: false,
     why: "A hat block starts the script below it and doesn't report a value." },
-  { tokens: ['button A'], shape: 'Reporter', bubble: true, color: 'Input',
+  { label: 'button A', img: '02-button-a.png', shape: 'Reporter', bubble: true,
     why: 'A reporter hands back a value, here true or false.' },
-  { tokens: ['display', { smiley: true }], shape: 'Command', bubble: false, color: 'Output',
+  { label: 'display (smiley face)', img: '03-display-smiley.png', shape: 'Command', bubble: false,
     why: "It draws on the board's LEDs and reports nothing back." },
-  { tokens: ['timer'], shape: 'Reporter', bubble: true, color: 'Input',
+  { label: 'timer', img: '04-timer.png', shape: 'Reporter', bubble: true,
     why: 'A reporter hands back a value, here the number of seconds on the timer.' },
-  { tokens: ['reset timer'], shape: 'Command', bubble: false, color: 'Input',
+  { label: 'reset timer', img: '05-reset-timer.png', shape: 'Command', bubble: false,
     why: 'It sets the timer to zero. Its flat top and bottom show it is a command.' },
-  { tokens: ['say', { slot: '123' }], shape: 'Command', bubble: true, color: 'Output',
+  { label: 'say 123', img: '06-say-123.png', shape: 'Command', bubble: true,
     why: 'It is a command block, but showing a bubble is its job.' },
-  { tokens: ['when button A pressed'], shape: 'Hat', bubble: false, color: 'Control',
+  { label: 'when button A pressed', img: '07-when-button-a-pressed.png', shape: 'Hat', bubble: false,
     why: 'A hat block triggers the script below it when its event happens.' },
-  { tokens: ['wait', { slot: '500' }, 'millisecs'], shape: 'Command', bubble: false, color: 'Control',
+  { label: 'wait 500 millisecs', img: '08-wait-500.png', shape: 'Command', bubble: false,
     why: 'It pauses the script and reports nothing back.' },
-  { tokens: ['board type'], shape: 'Reporter', bubble: true, color: 'Input',
+  { label: 'board type', img: '09-board-type.png', shape: 'Reporter', bubble: true,
     why: 'A reporter hands back a value, here the name of the board.' },
-  { tokens: ['plot x', { slot: '3' }, 'y', { slot: '3' }], shape: 'Command', bubble: false, color: 'Output',
+  { label: 'plot x 3 y 3', img: '10-plot-x3-y3.png', shape: 'Command', bubble: false,
     why: 'It turns on one LED and reports nothing back.' }
 ];
 
@@ -54,6 +52,8 @@ let shapeResults = [];       // shapeResults[i] = true/false once block i is che
 let bubbleResults = [];
 let stage = 'quiz';          // 'quiz' | 'score'
 
+let blockImages = [];        // loaded p5.Image for each block, same order as BLOCKS
+
 // ---- Controls ----
 let shapeButtons = {};       // keyed by shape name
 let bubbleButtons = {};      // keyed by 'Yes' / 'No'
@@ -63,8 +63,10 @@ const SHAPES = ['Hat', 'Command', 'Reporter'];
 const ROW1 = 8, ROW2 = 46, ROW3 = 84;     // y offsets inside the control region
 const LABEL_W = 190;                     // room for the row labels
 
-function setup() {
+async function setup() {
   updateCanvasSize();
+  // p5.js 2.x loads images with await, not preload()
+  blockImages = await Promise.all(BLOCKS.map(b => loadImage('blocks/' + b.img)));
   const canvas = createCanvas(canvasWidth, canvasHeight);
   canvas.parent(document.querySelector('main'));
   textSize(defaultTextSize);
@@ -243,18 +245,19 @@ function drawQuiz() {
   // Card holding the block
   stroke('silver');
   fill('white');
-  rect(margin, 76, w, 88, 10);
-  drawBlock(b, canvasWidth / 2, 120);
+  rect(margin, 76, w, 160, 10);
+  const img = blockImages[position];
+  if (img) image(img, Math.round(canvasWidth / 2 - img.width / 2), Math.round(156 - img.height / 2));
 
   // Feedback area
-  const boxY = 176, boxH = 146;
+  const boxY = 246, boxH = 114;
   noStroke();
   fill('dimgray');
   textAlign(CENTER, TOP);
   textSize(defaultTextSize);
   if (!locked) {
     text('Choose a shape and a Yes or No below, then press Check.\nKeyboard: H, C, R for shape. Y, N for bubble. Enter to check.',
-      margin, boxY + 22, w);
+      margin, boxY + 30, w);
     return;
   }
 
@@ -279,7 +282,7 @@ function drawQuiz() {
   textStyle(BOLD);
   text(shapeLine + '\n' + bubbleLine, margin + 14, boxY + 12, w - 28);
   textStyle(NORMAL);
-  text(b.why, margin + 14, boxY + 72, w - 28, boxH - 78);
+  text(b.why, margin + 14, boxY + 62, w - 28, boxH - 66);
 }
 
 function drawScore() {
@@ -318,94 +321,7 @@ function drawScore() {
 }
 
 function blockLabel(b) {
-  return b.tokens.map(t => (typeof t === 'string' ? t : (t.slot !== undefined ? t.slot : 'smiley face'))).join(' ');
-}
-
-// ---- Drawing a block with its real shape ----
-const PAD_X = 16, BLOCK_H = 44, SLOT_PAD = 9, FACE_W = 60;
-
-function tokenWidth(t) {
-  textStyle(BOLD);
-  textSize(18);
-  if (typeof t === 'string') return textWidth(t);
-  if (t.smiley) return FACE_W;
-  return textWidth(t.slot) + 2 * SLOT_PAD;
-}
-
-function drawBlock(b, cx, cy) {
-  const widths = b.tokens.map(tokenWidth);
-  const gap = 8;
-  const inner = widths.reduce((a, v) => a + v, 0) + gap * (widths.length - 1);
-  let bw = inner + 2 * PAD_X;
-  let bh = b.tokens.some(t => t.smiley) ? 64 : BLOCK_H;
-  const x = cx - bw / 2, y = cy - bh / 2;
-  const col = color(COLORS[b.color]);
-
-  noStroke();
-  fill(col);
-  if (b.shape === 'Hat') {
-    // Rounded hump on top-left, flat bottom with a tab below
-    rect(x, y, bw, bh, 4);
-    arc(x + 40, y + 2, 80, 36, PI, TWO_PI, CHORD);
-    rect(x + 10, y + bh, 18, 5, 0, 0, 4, 4);
-  } else if (b.shape === 'Command') {
-    // Flat top with a notch, flat bottom with a matching tab
-    rect(x, y, bw, bh, 4);
-    rect(x + 10, y + bh, 18, 5, 0, 0, 4, 4);
-    fill('white');
-    rect(x + 10, y, 18, 4);        // the notch the tab above would fit into
-    fill(col);
-  } else {
-    // Reporter: fully rounded ends, no notch, no tab
-    rect(x, y, bw, bh, bh / 2);
-  }
-
-  // Block contents
-  let tx = x + PAD_X;
-  textAlign(LEFT, CENTER);
-  for (let i = 0; i < b.tokens.length; i++) {
-    const t = b.tokens[i];
-    const w = widths[i];
-    textStyle(BOLD);
-    textSize(18);
-    if (typeof t === 'string') {
-      fill('white');
-      noStroke();
-      text(t, tx, cy);
-    } else if (t.smiley) {
-      drawSmiley(tx, cy - 26, w);
-    } else {
-      fill('white');
-      noStroke();
-      rect(tx, cy - 14, w, 28, 14);
-      fill('black');
-      textAlign(CENTER, CENTER);
-      text(t.slot, tx + w / 2, cy);
-      textAlign(LEFT, CENTER);
-    }
-    tx += w + gap;
-  }
-  textStyle(NORMAL);
-}
-
-// A small 5x5 LED grid showing a smiling face
-function drawSmiley(x, y, w) {
-  const faces = [
-    [0, 1, 0, 1, 0],
-    [0, 1, 0, 1, 0],
-    [0, 0, 0, 0, 0],
-    [1, 0, 0, 0, 1],
-    [0, 1, 1, 1, 0]
-  ];
-  const cell = w / 5;
-  const top = y + 0;
-  noStroke();
-  for (let r = 0; r < 5; r++) {
-    for (let c = 0; c < 5; c++) {
-      fill(faces[r][c] ? 'red' : '#2B3068');
-      rect(x + c * cell + 1, top + r * 10.4 + 1, cell - 2, 8.4, 2);
-    }
-  }
+  return b.label;
 }
 
 // Keyboard path for every button
