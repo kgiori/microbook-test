@@ -271,8 +271,11 @@ MicroBlocks draws true and false as a little switch inside the bubble. A dark re
 
 Notice the small triangle on the right of the `say` block. It is a **block expansion arrow**, and it means the block can take more inputs. Click it and another input slot appears. Click it again and another one does. Click the left-pointing arrow that appears to take one away.
 
-!!! question "Predict"
-    What will `say` show if you click the arrow once, put `button B` in the new slot, and click the block while holding both buttons?
+Here is the `say` block after clicking the arrow once and dropping `button B` into the new slot. One block can now show two values at the same time.
+
+![A say block with button A in its first input slot and button B in its second, with left and right expansion arrows at the end](../../img/examples/ch04/say-button-a-b.png)
+
+[Download this script](../../img/examples/ch04/say-button-a-b.png){ download }, then drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
 
 Now let's watch the value change over time. A single click shows one moment. To see the value as it changes, put the `say` block inside a `forever` loop. A **forever loop** repeats the blocks inside it again and again until you stop it. Add a `wait` block inside the loop so the bubble doesn't flicker faster than you can read it.
 
