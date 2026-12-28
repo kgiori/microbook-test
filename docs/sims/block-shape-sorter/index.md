@@ -8,7 +8,7 @@ status: built
 
 # Block Shape Sorter
 
-<iframe src="main.html" height="458px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="498px" width="100%" scrolling="no"></iframe>
 
 [Run the Block Shape Sorter MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -32,7 +32,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/block-shape-sorter/main.html"
-        height="458px"
+        height="498px"
         width="100%"
         scrolling="no"></iframe>
 ```

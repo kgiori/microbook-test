@@ -193,7 +193,7 @@ Finished early? Open the **Basic Sensors** and **LED Display** libraries in the 
 
 #### Diagram: Block Shape Sorter
 
-<iframe src="../../sims/block-shape-sorter/main.html" height="458px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/block-shape-sorter/main.html" height="498px" width="100%" scrolling="no"></iframe>
 
 [Run the Block Shape Sorter MicroSim Fullscreen](../../sims/block-shape-sorter/main.html){ .md-button .md-button--primary }
 
@@ -259,15 +259,15 @@ The `say` block becomes a lot more interesting when you put a reporter in it. Yo
 !!! question "Predict"
     If you click this block once, what will the bubble say? What do you think it will say if you hold down button A on the board while you click?
 
-On a micro:bit, hold button A with one hand and click the block with the other. On Boardie you have only one mouse, so ask a partner to hold the on-screen A button while you click the block, or skip ahead to the looping version below, which needs no helper. Was your prediction right?
+On a micro:bit, hold button A with one hand and click the block with the other. On Boardie you have only one mouse, so skip ahead to the looping version below. Was your prediction right?
 
-MicroBlocks draws true and false as a little switch inside the bubble. A dark switch means `false` (button up). A green switch means `true` (button pressed).
+MicroBlocks draws true and false as a little switch inside the bubble. A dark red switch means `false` (button up). A green switch means `true` (button pressed).
 
 ![A say block with button A, and a bubble showing a dark switch for false](../../img/chapters/ch04/say-bubble-false.png)
 ![The same say block, now with a green switch in the bubble for true](../../img/chapters/ch04/say-bubble-true.png)
 
 !!! tip "Button A is on the board"
-    The `button A` block checks the A button on the microcontroller board, or the on-screen A button on Boardie. The **A** key on your laptop keyboard is not the same thing, so tapping it doesn't press button A on the board.
+    The `button A` block checks the A button on the microcontroller board, or the on-screen A button on Boardie. The **A** key on your laptop keyboard is not the same thing, so tapping it doesn't affect button A on the board.
 
 Notice the small triangle on the right of the `say` block. It is a **block expansion arrow**, and it means the block can take more inputs. Click it and another input slot appears. Click it again and another one does. Click the left-pointing arrow that appears to take one away.
 
