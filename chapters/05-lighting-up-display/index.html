@@ -1683,16 +1683,8 @@ You don't need a hat block to try out a small stack. Click anywhere on the stack
 </table>
 <p>Here is one example of a finished plan. Yours can be completely different. Button A shows <code>happy</code> and button B shows <code>sad</code>, both from the menu. Buttons A+B show a winking face that the student drew by hand, because no menu face winks. Under the drawing, the student added a <code>wait 400 millisecs</code> block and a <code>display image happy</code> block. The eye closes for a moment and then opens again, which looks more like a real wink than an eye that stays shut.</p>
 <div class="script-figure">
-<p><img alt="When button A is pressed, display image happy" src="../../img/examples/ch05/robot-face-a.png" /></p>
-<p class="script-hint"><a download="download" href="../../img/examples/ch05/robot-face-a.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
-</div>
-<div class="script-figure">
-<p><img alt="When button B is pressed, display image sad" src="../../img/examples/ch05/robot-face-b.png" /></p>
-<p class="script-hint"><a download="download" href="../../img/examples/ch05/robot-face-b.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
-</div>
-<div class="script-figure">
-<p><img alt="When buttons A+B are pressed, a display block with red squares draws a winking smile with one eye. Then wait 400 millisecs, then display image happy" src="../../img/examples/ch05/robot-face-wink.png" /></p>
-<p class="script-hint"><a download="download" href="../../img/examples/ch05/robot-face-wink.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
+<p><img alt="Three scripts. When button A is pressed, display image happy. When button B is pressed, display image sad. When buttons A+B are pressed, a display block with red squares draws a winking smile with one eye, then wait 400 millisecs, then display image happy." src="../../img/examples/ch05/robot-faces.png" /></p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch05/robot-faces.png">Download the three scripts</a> and drag the file into MicroBlocks to run them.</p>
 </div>
 <p>To build your own, repeat these steps for each button choice in your plan:</p>
 <ol>
@@ -1733,7 +1725,12 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 <tr>
 <td>An extension board with its own battery holder</td>
 <td>The batteries power the micro:bit through the board</td>
-<td>An example is the Elecfreaks ring:bit, which holds three AAA batteries</td>
+<td>Examples are the Elecfreaks ring:bit, which holds three AAA batteries, and boards that hold four</td>
+</tr>
+<tr>
+<td>A rechargeable LiPo pack</td>
+<td>White JST plug into the battery connector</td>
+<td>You can recharge it, but its thin wires break easily, so handle it gently</td>
 </tr>
 <tr>
 <td>Other AA or AAA battery holders</td>
@@ -1769,9 +1766,20 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 <figcaption>Back: the plug in the BATTERY socket, with the pack held on by the cardboard</figcaption>
 </figure>
 </div>
-<!-- PICTURE NEEDED (optional, author): a micro:bit on a 3xAAA extension board such as the Elecfreaks ring:bit. -->
-
 <p>The pictured board is not plugged into a computer at all. Its robot face comes from the battery alone.</p>
+<p>A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. The photos below put three boards side by side, each running the same happy face: the Elecfreaks <strong>ring:bit 2</strong>, which holds three AAA batteries, on the left in the front view; the 2xAAA pack from above in the middle; and an extension board that holds four AAA batteries, with connectors for servo motors and RGB lights, on the right. The captions give the order of each view.</p>
+<figure class="photo-wide">
+<p><img alt="Three micro:bit boards standing side by side, each showing a happy face. One is screwed onto a white ring:bit 2 board with two blue lights, one has a 2xAAA pack on a red and black cable, and one is screwed onto a black extension board with a row of RGB lights." src="../../img/chapters/ch05/three-boards-front.jpg" /></p>
+<figcaption>Front, left to right: ring:bit 2 (3xAAA), the 2xAAA pack, and a four-battery extension board</figcaption>
+</figure>
+<figure class="photo-wide">
+<p><img alt="The backs of the same three boards. On the left a black holder with four AAA batteries, in the middle a green cardboard holder with the 2xAAA pack, and on the right a ring:bit 2 holder with three orange AAA batteries." src="../../img/chapters/ch05/three-boards-back.jpg" /></p>
+<figcaption>Back, left to right: four AAA batteries, the 2xAAA pack, and three AAA batteries on the ring:bit 2</figcaption>
+</figure>
+<div class="admonition note">
+<p class="admonition-title">More batteries, more power for motors</p>
+<p>All three boards give the micro:bit the right voltage, so your face scripts work the same on each one. The difference is how much <strong>current</strong> (the flow of electricity) they can supply. A few LEDs need very little. Servo motors, DC motors and long strands of NeoPixel RGB LEDs draw much more, and they pull extra when they start up. Boards with three or four AAA batteries can supply that, which is why robots with motors often use them.</p>
+</div>
 <div class="admonition mascot-warning">
 <p class="admonition-title">Not a phone power bank</p>
 <p><img alt="Blocksie warning" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
