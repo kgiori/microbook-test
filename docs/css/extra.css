@@ -182,3 +182,71 @@
   font-size: 0.72rem;
   color: var(--md-default-fg-color--light);
 }
+
+/* Scrapbook photo wall: photos tilted slightly, with a white border, a shadow and
+   a strip of tape, tiled in columns that reflow to the page width. Use as:
+     <div class="scrapbook" markdown="1">
+
+     ![alt text](photo.jpg)
+
+     ![alt text](photo2.jpg)
+
+     </div>
+   Each image sits in its own paragraph. Hover or keyboard focus straightens a photo. */
+.md-typeset .scrapbook {
+  columns: 3 10rem;
+  column-gap: 1.4rem;
+  margin: 1.5em 0;
+  padding: 0.6rem 0.2rem;
+}
+
+.md-typeset .scrapbook > p {
+  position: relative;
+  display: inline-block;   /* keeps each photo whole instead of splitting across columns */
+  width: 100%;
+  box-sizing: border-box;
+  break-inside: avoid;
+  margin: 0.8rem 0 1.2rem;
+  padding: 0.5rem 0.5rem 0.9rem;
+  background: #fff;
+  border-radius: 2px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.2s ease;
+}
+
+.md-typeset .scrapbook > p::before {
+  content: "";
+  position: absolute;
+  top: -0.65rem;
+  left: 50%;
+  width: 4rem;
+  height: 1.3rem;
+  margin-left: -2rem;
+  background: rgba(255, 224, 130, 0.75);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  transform: rotate(-3deg);
+}
+
+.md-typeset .scrapbook > p:nth-child(7n+1) { --tilt: -2deg; }
+.md-typeset .scrapbook > p:nth-child(7n+2) { --tilt: 1.5deg; }
+.md-typeset .scrapbook > p:nth-child(7n+3) { --tilt: -1deg; }
+.md-typeset .scrapbook > p:nth-child(7n+4) { --tilt: 2.2deg; }
+.md-typeset .scrapbook > p:nth-child(7n+5) { --tilt: -1.6deg; }
+.md-typeset .scrapbook > p:nth-child(7n+6) { --tilt: 1deg; }
+.md-typeset .scrapbook > p:nth-child(7n)   { --tilt: -2.4deg; }
+
+.md-typeset .scrapbook > p:hover {
+  transform: rotate(0deg) scale(1.03);
+  z-index: 1;
+}
+
+.md-typeset .scrapbook img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .scrapbook > p { transition: none; }
+}
