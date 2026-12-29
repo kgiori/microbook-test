@@ -244,7 +244,7 @@ All categories are under the 30% threshold. Good balance!
 
 **Concepts**:
 
-- 269. Mood Badge Project
+- 269. Robot Face Emotions Project
 - 270. Scrolling Billboard Project
 - 271. Heartbeat Project
 - 272. Falling Sand Project

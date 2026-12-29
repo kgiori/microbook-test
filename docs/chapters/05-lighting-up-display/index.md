@@ -2,7 +2,7 @@
 
 ## Summary
 
-Draws images on the 5x5 LED display, responds to buttons, and powers the board from batteries to build the Mood Badge, the first wearable project. It delivers the first quick visible win students can wear and show off. After this chapter, students can draw on the display, react to buttons and run a program away from the computer.
+Draws images on the 5x5 LED display, responds to buttons, and powers the board from batteries to give a robot face emotions. It delivers the first quick visible win: students attach the micro:bit and a battery pack to a robot they build from cardboard and craft materials. After this chapter, students can draw emotions on the display, change them with buttons and run a program away from the computer.
 
 ## Concepts Covered
 
@@ -23,8 +23,8 @@ This chapter covers the following 15 concepts from the learning graph:
 | Battery | 18 |
 | Battery Pack Power | 13 |
 | Unplugged Operation | 6 |
-| Mood Badge Project | 1 |
-| Wearable Project | 4 |
+| Robot Face Emotions Project | 1 |
+| Craft Robot Project | 4 |
 
 ## Prerequisites
 

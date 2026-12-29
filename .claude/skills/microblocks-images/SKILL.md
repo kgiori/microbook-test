@@ -18,7 +18,7 @@ Use the **pilot** editor, `https://microblocks.fun/run-pilot/`.
 ## Where pictures go
 
 ```
-docs/img/examples/ch05/mood-badge.png     one folder per chapter
+docs/img/examples/ch05/robot-face-happy.png     one folder per chapter
 ```
 
 Names are lowercase with hyphens and say what the script does. One script per

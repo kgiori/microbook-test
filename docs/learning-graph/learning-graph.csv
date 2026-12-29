@@ -267,7 +267,7 @@ ConceptID,ConceptLabel,Dependencies,TaxonomyID
 266,Place Value,259,NUM
 267,Converting Between Bases,266|106|260,NUM
 268,Binary Numbers,259,NUM
-269,Mood Badge Project,69|64|47,PROJ
+269,Robot Face Emotions Project,69|64|47,PROJ
 270,Scrolling Billboard Project,72|71|64,PROJ
 271,Heartbeat Project,79|87|88|63,PROJ
 272,Falling Sand Project,153|116|76|77|65|177,PROJ
@@ -284,7 +284,7 @@ ConceptID,ConceptLabel,Dependencies,TaxonomyID
 283,Maya Numerals Project,264|265|201|198|78|267,PROJ
 284,Game Design,98|115,PROJ
 285,Game Score,284|131,PROJ
-286,Wearable Project,47|69,PROJ
+286,Craft Robot Project,47|69,PROJ
 287,Capstone Project,283|280|318,PROJ
 288,Engagement,,TEACH
 289,Curiosity,,TEACH

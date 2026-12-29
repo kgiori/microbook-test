@@ -272,7 +272,7 @@ ID in the learning graph.
 266. Place Value
 267. Converting Between Bases
 268. Binary Numbers
-269. Mood Badge Project
+269. Robot Face Emotions Project
 270. Scrolling Billboard Project
 271. Heartbeat Project
 272. Falling Sand Project
@@ -289,7 +289,7 @@ ID in the learning graph.
 283. Maya Numerals Project
 284. Game Design
 285. Game Score
-286. Wearable Project
+286. Craft Robot Project
 287. Capstone Project
 288. Engagement
 289. Curiosity

@@ -113,7 +113,7 @@ point curious students toward their next STEM adventure.
 - **Running a session:** preparing boards and computers, fixing common
   connection and firmware problems, pacing a 45–60 minute session, managing
   a room full of beeping boards
-- **Projects:** mood badge, scrolling billboard, heartbeat, falling sand,
+- **Projects:** robot face emotions, scrolling billboard, heartbeat, falling sand,
   bubble level, free fall, magnet finder, battery tester, rock-paper-scissors,
   haunted board, mumble speech, treasure hunt, tambourine, tilt tone, Maya
   numerals
