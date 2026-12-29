@@ -263,8 +263,8 @@ On a micro:bit, hold button A with one hand and click the block with the other. 
 
 MicroBlocks draws true and false as a little switch inside the bubble. A dark red switch means `false` (button not pressed). A green switch means `true` (button pressed).
 
-![A say block with button A, and a bubble showing a dark switch for false](../../img/chapters/ch04/say-bubble-false.png)
-![The same say block, now with a green switch in the bubble for true](../../img/chapters/ch04/say-bubble-true.png)
+![A say block with button A, and a bubble showing a dark switch for false](../../img/chapters/ch04/say-bubble-false.png){ width="281" }
+![The same say block, now with a green switch in the bubble for true](../../img/chapters/ch04/say-bubble-true.png){ width="269" }
 
 !!! tip "Button A is on the board"
     The `button A` block checks the A button on the microcontroller board, or the on-screen A button on Boardie. The **A** key on your laptop keyboard is not the same thing, so tapping it doesn't affect button A on the board.
