@@ -370,7 +370,7 @@ Try it. Was your prediction right? Here is what you should have seen:
 
 Notice that pressing button A or B doesn't stop the blinking. Each hat starts its own script, so they all run side by side. This is also why pressing button B scrolls "GO!" even though the B script never touches the display: it sends a message, and the `go!` hat starts a different script.
 
-The glow tells you which kind of script you are looking at. A script that is triggered by an event glows only while it is running, and these scripts are so short that the glow ends almost at once. Want to see it last? Add a `wait 5000 millisecs` block under `when button A pressed` and press button A. The script now glows for five seconds. The blinking script is different. A script that watches a condition glows all the time, because watching is its job. Flip its switch to red (`false`) and the blinking stops, but the glow stays, because the `when` hat is still checking.
+The glow tells you which kind of script you are looking at. A script that is triggered by an event glows only while it is running, and these scripts are so short that the glow ends almost at once. Want to see it last longer? Add a `wait 5000 millisecs` block at the end of the `when button A pressed` script and press button A. The script now glows for five seconds. The blinking script is different. A script that watches a condition glows all the time, because watching is its job. Flip its switch to red (`false`) and the blinking stops, but the glow stays, because the `when` hat is still checking.
 
 The red stop button stops every running script and every glow disappears. But a hat can start its script again. Press button A and the A script glows once more.
 
@@ -400,17 +400,17 @@ In each script, `plot` turns an LED on, `wait` holds it lit, `unplot` turns it o
 
 !!! mascot-tip "Duplicate or duplicate all?"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
-    The right-click menu has two choices. **duplicate** copies only the block you clicked. **duplicate all** copies that block and everything below it, so choose it on a hat block to copy the whole script.
+    The right-click menu has two choices at the top. **duplicate** copies only the block you clicked. **duplicate all** copies that block and everything below it, so choose it on a hat block to copy the whole script.
 
 !!! question "Predict"
     Both scripts start together when you click the start button. The first LED blinks once a second, and the second blinks a little faster. After that first blink, will the two LEDs ever turn on again at the same moment?
 
-Click the green start button. Both scripts glow, and both LEDs blink. Watch for a while. The LEDs start together, but quickly drift apart, and they don't seem to line up again. (They would match up only about every five and a half minutes.) Was your prediction right? Two scripts, each with its own timing, run at once without waiting for each other.
+Click the green start button. Both scripts glow, and both LEDs blink. Watch for a while. The LEDs start together, but quickly drift apart, and they don't seem to line up again. (They would match up only about every five and a half minutes.) Was your prediction right? Two scripts, each with its own timing, run independently, without waiting for each other.
 
 ![Two scripts glowing yellow while their LEDs blink on Boardie](../../img/chapters/ch04/running-glow.png)
 
 !!! note "If you have seen Arduino"
-    Some other software platforms for boards, such as Arduino, give you one section for code that runs once (`setup`) and a second section for code that repeats (`loop`). Blinking two LEDs at rates that are not multiples of each other is awkward there, because you have to do the timing math for both LEDs yourself inside a single loop. In MicroBlocks each hat block starts its own independent script, so the two blinkers don't need to know about each other.
+    Some other software platforms for boards, such as Arduino, give you one section for code that runs once (`setup {}`) and a second section for code that repeats (`loop {}`). Blinking two LEDs at rates that are not multiples of each other is awkward there, because you have to do the timing math for both LEDs yourself inside a single loop. In MicroBlocks each hat block starts its own independent script, so the two blinkers don't need to know about each other.
 
 How many scripts can you run? MicroBlocks can run up to 10 scripts at the same time, which is more than enough for anything in this book.
 
