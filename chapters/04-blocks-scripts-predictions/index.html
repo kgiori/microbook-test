@@ -1684,17 +1684,17 @@ By the end of this chapter you will have two LEDs blinking at different speeds a
 <h2 id="the-habit-predict-try-compare">The Habit: Predict, Try, Compare<a class="headerlink" href="#the-habit-predict-try-compare" title="Permanent link">&para;</a></h2>
 <p>You already used this habit in Chapter 3 without a name for it. You guessed what the <code>display</code> block would do, clicked it and looked at the board. Now let's name the pieces, because every project in this book repeats them.</p>
 <p>A <strong>scientific experiment</strong> is a test of an idea. It has a question, a guess about the answer, a test, and a result you can compare with the guess. Programming is similar. You want to try out an idea and the board is your instrument. A sensor on the micro:bit can read the temperature and you can scroll the result across the LED display. Such a script could use as few as 3 blocks and the board can run it in less than a second.</p>
-<p><strong>Predicting program behavior</strong> means saying what a block or script will do before you run it. A <strong>prediction prompt</strong> is the question that asks for that guess, such as "What do you think will happen when you click this block?" In this book prediction prompts appear in boxes labeled <strong>Predict</strong>. The <strong>predict-try-compare cycle</strong> is the three-beat routine that goes with them:</p>
+<p><strong>Predicting program behavior</strong> means saying what a block or script will do before you run it. A <strong>prediction prompt</strong> is the question that asks for that guess, such as "What do you think will happen when you click this block?" In this book prediction prompts appear in boxes labeled <strong>Predict</strong>. The <strong>predict-try-compare cycle</strong> is the three-step routine that goes with them:</p>
 <ol>
 <li><strong>Predict.</strong> Say or write your guess.</li>
 <li><strong>Try.</strong> Run the block or script and watch the board and the screen.</li>
 <li><strong>Compare.</strong> Was it what you expected? If not, what surprised you?</li>
 </ol>
-<p>A wrong guess is the most useful result, because it shows you something you didn't know yet. Nobody gets graded on predictions.</p>
+<p>A wrong guess is the most useful result, because it shows you something you didn't know yet. Nobody gets graded on predictions, but the habit of predicting is a powerful way to learn.</p>
 <table>
 <thead>
 <tr>
-<th>Beat</th>
+<th>Step</th>
 <th>What students do</th>
 <th>What you can say</th>
 </tr>
@@ -1739,8 +1739,8 @@ By the end of this chapter you will have two LEDs blinking at different speeds a
 </div>
 <h2 id="your-quick-first-win">Your Quick First Win<a class="headerlink" href="#your-quick-first-win" title="Permanent link">&para;</a></h2>
 <p>A <strong>quick first win</strong> is a result students can see within a couple of minutes of starting, and it matters more than it sounds. A student who has made something work in the first five minutes is far more willing to tinker for the next forty-five.</p>
-<p>Here is the first win for this chapter. You will build a three-block program. The first block waits for a signal to begin, the second draws a face on the board and the third shows a message on your screen.</p>
-<p>Before you build it, two terms. A <strong>script</strong> is a stack of blocks that snap together and run from top to bottom. <strong>Running a script</strong> means telling MicroBlocks to carry out the blocks in it. The <strong>say block</strong> is a block that shows a bubble of text next to itself in the MicroBlocks window. It is a helper for the person writing the program, and it doesn't do anything on the board.</p>
+<p>Here is the first win for this chapter. You will build a four-block program. The first block waits for a signal to begin, the second draws a face on the board, and the third and fourth blocks show a message on your screen.</p>
+<p>Before you build it, two terms. A <strong>script</strong> is a stack of blocks that snap together and run from top to bottom. <strong>Running a script</strong> means telling MicroBlocks to carry out the blocks in it. The <strong>say block</strong> is a block that shows a bubble of text next to itself in the MicroBlocks window. It is a helper for the person writing the program, and it doesn't change anything on the board.</p>
 <p><img alt="A script made of a when started hat block, a display block that draws a smiling face and a say block holding a board type block" src="../../img/examples/ch04/first-win.png" /></p>
 <p><a download="download" href="../../img/examples/ch04/first-win.png">Download this script</a>, then drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
 <p>To build it yourself:</p>
@@ -1768,16 +1768,16 @@ The <strong>say</strong> block doesn't make a sound. It only shows a text bubble
 </div>
 <h2 id="blocks-come-in-three-shapes">Blocks Come in Three Shapes<a class="headerlink" href="#blocks-come-in-three-shapes" title="Permanent link">&para;</a></h2>
 <p>Every block in MicroBlocks has one of three shapes, and the shape tells you its job before you read a word on it.</p>
-<p>A <strong>hat block</strong> starts a script. It has a round top, like a hat, and it sits at the very top of a stack. Nothing snaps on above it. You have met one already: <code>when started</code>.</p>
-<p>A <strong>command block</strong> does something, such as drawing on the display, waiting, or making a sound. It has a flat top and a flat bottom, so it snaps into a stack above or below other command blocks. <code>display</code> and <code>wait</code> are command blocks.</p>
-<p>A <strong>reporter block</strong> hands back a value, such as a number, a word, or true or false. It has rounded ends and it doesn't snap into a stack. Instead it plugs into an input slot on another block. A reporter answers a question: <code>button A</code> answers "is button A being pressed right now?"</p>
-<p>An <strong>input slot</strong> is the space on a block where a value goes. Blocks of any of the three shapes can have one. Some slots take numbers, some take words, some take true or false, and some, like the one on <code>say</code>, take any of those.</p>
-<p>A slot shows either an oval or square space for a number or a word, or a small switch for true or false. If a slot shows a number or a word, click it and type to change it. If it shows a switch, click it to flip between true and false.</p>
-<p>Usually, instead of typing a fixed value, you will drop a reporter block into the slot, so the value is worked out at the moment the block runs. Only reporter blocks can be dropped into input slots. In your first win, <code>board type</code> is a reporter sitting in the input slot of <code>say</code>.</p>
 <p><img alt="A when started hat block" src="../../img/examples/ch04/shape-hat.png" />
 <img alt="A wait 500 millisecs command block" src="../../img/examples/ch04/shape-command.png" />
 <img alt="A button A reporter block, drawn as an oval" src="../../img/examples/ch04/shape-reporter.png" /></p>
-<p>The three pictures show a hat, a command and a reporter, in that order. Here is the same information in one place:</p>
+<p>A <strong>hat block</strong> starts a script. It has a round top, like a hat, and it sits at the very top of a stack. Nothing snaps on above it. You have met one already: <code>when started</code>.</p>
+<p>A <strong>command block</strong> does something, such as drawing on the display, waiting, or making a sound. It has a flat top and a flat bottom, so it snaps into a stack above or below other command blocks. <code>display</code> and <code>wait</code> are command blocks.</p>
+<p>A <strong>reporter block</strong> hands back a value, such as a number, a word, or true or false. It has rounded ends and it doesn't snap into a stack. Instead it plugs into an input slot on another block. A reporter answers a question: <code>button A</code> answers "is button A being pressed right now?"</p>
+<p>An <strong>input slot</strong> is the space on a block where a value goes. Blocks of any of the three shapes can have one. Some slots take numbers, some take words, some take true or false, and some, like the one on <code>say</code>, take any of those. If a slot shows a number or a word, click it and type to change it. If it shows a switch, click it to toggle between true and false.</p>
+<p>The <code>wait</code> block takes only a number. If you try typing a letter, it won't accept it. If you drop a true-or-false reporter such as <code>button A</code> into its slot, you will see an error message when the script runs. Run your scripts while the board is connected to check for errors before you unplug it.</p>
+<p>Usually, instead of typing a fixed value, you will drop a reporter block into the slot, so the value is worked out at the moment the block runs. Only reporter blocks can be dropped into input slots. In your first win, <code>board type</code> is a reporter sitting in the input slot of <code>say</code>.</p>
+<p>The three pictures at the start of this section show a hat, a command and a reporter, in that order. Here is the same information in one place:</p>
 <table>
 <thead>
 <tr>
@@ -1811,16 +1811,16 @@ The <strong>say</strong> block doesn't make a sound. It only shows a text bubble
 <div class="admonition mascot-thinking">
 <p class="admonition-title">Do, tell, trigger</p>
 <p><img alt="Blocksie thinking" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
-Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>, and hat blocks <em>trigger</em> the stack below them when the thing they're watching for turns true. When a program surprises you, ask which kind of block you're looking at.</p>
+Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>, and hat blocks <em>trigger</em> the stack below them when the thing they're watching for turns true. When a program surprises you, break the script apart and run the blocks one at a time, in order. Ask which kind of block you're looking at, and predict what will happen before each click.</p>
 </div>
 <h2 id="click-and-compare-which-blocks-talk-back">Click and Compare: Which Blocks Talk Back?<a class="headerlink" href="#click-and-compare-which-blocks-talk-back" title="Permanent link">&para;</a></h2>
 <p>You can click any block in MicroBlocks, not only a whole script, and the board runs just that block. This is called <strong>clicking a block to test</strong>, and it is the fastest way to find out what a block does. It also reveals a block's shape in a second way: reporters answer when you click them.</p>
-<p>Let's use it to explore.</p>
+<p>Let's use the click technique to explore.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>Open the <strong>Input</strong> category. There are about a dozen blocks. When you click each one, which do you think will show a value in a little bubble? Is there one that won't?</p>
 </div>
-<p>Click each block in the <strong>Input</strong> category, one at a time. Press the micro:bit's A button and click <code>button A</code> while you are pressing it. Then release the button and click it again. Did the response differ? (On Boardie you have only one mouse, so ask a partner to hold the on-screen A button.)</p>
+<p>Click each block in the <strong>Input</strong> category, one at a time. Press the micro:bit's A button and click <code>button A</code> while you are pressing it. Then release the button and click it again. Did the response differ? (On Boardie you have only one mouse, so you can't hold the on-screen A button and click at the same time. The <code>say</code> and <code>graph</code> blocks later in this chapter solve that problem.)</p>
 <p>Was your prediction right? Every block with rounded ends showed a value in a bubble. <code>button A</code> showed true while the button was pressed and false when it was released. One block, <code>reset timer</code>, did not. Look at its shape. It has a flat top and bottom, so it is a command block. It does something (it sets the timer back to zero) instead of reporting something.</p>
 <p>Now try a second category.</p>
 <div class="admonition question">
@@ -1828,7 +1828,7 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <p>Open the <strong>Output</strong> category and click each block. Do you think any of them will show a bubble?</p>
 </div>
 <p>All blocks in <strong>Output</strong> are command blocks, which normally do their job and stay quiet in the editor. But there is a surprise: <code>say</code> and <code>graph</code> show their result in the MicroBlocks editor instead of on the board. Click <code>say</code> and a bubble appears with the number 123. If you drop a reporter block from the <strong>Input</strong> category into the <code>say</code> block and click, you'll see a bubble showing the value that was retrieved from the board. That bubble is the whole point of the block. The <code>say</code> and <code>graph</code> blocks exist for you, the programmer, to look inside a running program. They offer extremely powerful live <strong>debugging</strong>, which means finding and fixing mistakes. Use them whenever your prediction of what should be occurring in your script doesn't match reality.</p>
-<p>Now you can go exploring on your own. Browse the other categories and fill in this table. For each category, which blocks are mostly reporters, which are mostly commands, and which are a mix?</p>
+<p>Now you can go exploring on your own. Browse the other categories and fill in this table. For each category, which blocks are mostly reporters, which are mostly commands, and which are a mix? Tick <strong>Hats too!</strong> if the category also has hat blocks.</p>
 <table>
 <thead>
 <tr>
@@ -1836,6 +1836,7 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <th style="text-align: center;">Mostly reporters</th>
 <th style="text-align: center;">Mostly commands</th>
 <th style="text-align: center;">A mix</th>
+<th style="text-align: center;">Hats too!</th>
 </tr>
 </thead>
 <tbody>
@@ -1844,15 +1845,18 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">✓</td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>Input</td>
 <td style="text-align: center;">✓ (one exception)</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>Pins</td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -1862,9 +1866,11 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>Operators</td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -1874,9 +1880,11 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr>
 <td>Data</td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2007,8 +2015,8 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <p class="admonition-title">Predict</p>
 <p>If you click this block once, what will the bubble say? What do you think it will say if you hold down button A on the board while you click?</p>
 </div>
-<p>On a micro:bit, hold button A with one hand and click the block with the other. On Boardie you have only one mouse, so skip ahead to the looping version below. Was your prediction right?</p>
-<p>MicroBlocks draws true and false as a little switch inside the bubble. A dark red switch means <code>false</code> (button up). A green switch means <code>true</code> (button pressed).</p>
+<p>On a micro:bit, hold button A with one hand and click the block with the other. On Boardie you have only one mouse, so skip ahead to the looping version below, or snap a <code>when button A pressed</code> hat on top of the block and click the on-screen A button. Was your prediction right?</p>
+<p>MicroBlocks draws true and false as a little switch inside the bubble. A dark red switch means <code>false</code> (button not pressed). A green switch means <code>true</code> (button pressed).</p>
 <p><img alt="A say block with button A, and a bubble showing a dark switch for false" src="../../img/chapters/ch04/say-bubble-false.png" />
 <img alt="The same say block, now with a green switch in the bubble for true" src="../../img/chapters/ch04/say-bubble-true.png" /></p>
 <div class="admonition tip">
@@ -2017,11 +2025,15 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 </div>
 <p>Notice the small triangle on the right of the <code>say</code> block. It is a <strong>block expansion arrow</strong>, and it means the block can take more inputs. Click it and another input slot appears. Click it again and another one does. Click the left-pointing arrow that appears to take one away.</p>
 <p>Here is the <code>say</code> block after clicking the arrow once and dropping <code>button B</code> into the new slot. One block can now show two values at the same time.</p>
+<div class="script-figure">
 <p><img alt="A say block with button A in its first input slot and button B in its second, with left and right expansion arrows at the end" src="../../img/examples/ch04/say-button-a-b.png" /></p>
-<p><a download="download" href="../../img/examples/ch04/say-button-a-b.png">Download this script</a>, then drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch04/say-button-a-b.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
+</div>
 <p>Now let's watch the value change over time. A single click shows one moment. To see the value as it changes, put the <code>say</code> block inside a <code>forever</code> loop. A <strong>forever loop</strong> repeats the blocks inside it again and again until you stop it. Add a <code>wait</code> block inside the loop so the bubble doesn't flicker faster than you can read it.</p>
+<div class="script-figure">
 <p><img alt="A forever loop containing a say block with button A in its slot, and a wait 200 millisecs block" src="../../img/examples/ch04/say-button-a-loop.png" /></p>
-<p><a download="download" href="../../img/examples/ch04/say-button-a-loop.png">Download this script</a>, then drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch04/say-button-a-loop.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
+</div>
 <p>Click the script. A yellow glow appears around the whole stack and stays there. That glow is <strong>script highlighting</strong>, and it means the script is running right now. Press and release button A a few times and watch the bubble.</p>
 <p>This script has no hat block, so it doesn't start by itself. You started it by clicking, and <strong>stopping a script</strong> works the same way: click it again and the glow goes away.</p>
 <p>The two big buttons at the top of the MicroBlocks window work on every script at once. You already used the green <strong>start button</strong> in your first win. The red <strong>stop button</strong> stops all running scripts, and every yellow glow disappears. If a glow is still there, that script is still running.</p>
@@ -2032,8 +2044,10 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <p>Once students explore music and sound, the red stop button is the quickest way to bring a room back to quiet. Unplugging the board works too. Agree on a signal before the fun starts, such as "when I say freeze, everyone presses stop."</p>
 </div>
 <p>The <code>graph</code> block shows a value as a picture over time. When you are creating or debugging your scripts, the ability to graph an input (any reporter block) as your code runs is extremely valuable. The graph block needs a place to draw, so before you run it, open the "Data Graph" window by clicking the small pulse icon <img alt="A yellow circle with a small pulse line, the data graph icon" src="../../img/chapters/ch04/data-graph-icon.png" width="28" /> at the top of the editor. Right-click on the data graph window to see display format options. You can also resize it.</p>
+<div class="script-figure">
 <p><img alt="A forever loop containing a graph block with button A in its slot, and a wait 100 millisecs block" src="../../img/examples/ch04/graph-button-a-loop.png" /></p>
-<p><a download="download" href="../../img/examples/ch04/graph-button-a-loop.png">Download this script</a>, then drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch04/graph-button-a-loop.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
+</div>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>The graph can only draw numbers. When button A is not pressed the value is <code>false</code>, and when it is pressed the value is <code>true</code>. What do you think the line will look like when you press and release the button a few times?</p>
@@ -2061,8 +2075,10 @@ If the graph is empty, check that the data graph window is open (its icon turns 
 <li><strong>when go! received</strong> runs its script when the board receives a broadcast message named <code>go!</code>. A <strong>broadcast</strong> is a message that one script sends to every other script, using the <code>broadcast</code> block. You can choose any name for the message, not only <code>go!</code>.</li>
 </ul>
 <p>The picture below has five small scripts that use all four hats. The <code>when button B pressed</code> script has no display block at all. It only sends the <code>go!</code> message.</p>
+<div class="script-figure">
 <p><img alt="Five scripts. When started says &quot;started&quot; and displays a happy face. When a green switch is true, it says &quot;blink&quot;, plots an LED at x 3 y 3, waits 500 millisecs, unplots it and waits 500 millisecs. When button A is pressed, it says &quot;A pressed&quot; and displays the character A. When go! is received, it says &quot;go!&quot; and scrolls the text GO!. When button B is pressed, it broadcasts go!." src="../../img/examples/ch04/explore-hat-blocks.png" /></p>
-<p><a download="download" href="../../img/examples/ch04/explore-hat-blocks.png">Download these scripts</a>, then drag the file into MicroBlocks to try them. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch04/explore-hat-blocks.png">Download scripts</a> and drag the file into MicroBlocks to run them.</p>
+</div>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>You click the start button. Which scripts will run? What will happen when you press button A? Then B?</p>
@@ -2121,8 +2137,10 @@ If the graph is empty, check that the data graph window is open (its icon turns 
 <h2 id="two-scripts-at-once">Two Scripts at Once<a class="headerlink" href="#two-scripts-at-once" title="Permanent link">&para;</a></h2>
 <p>You have already seen scripts run side by side: in the last experiment the LED kept blinking while you pressed A and B. Now let's make that the whole point. Each hat block starts its own script, and MicroBlocks can run many scripts at the same time. You can think of it like having two kitchen timers: each one counts down on its own, and neither waits for the other.</p>
 <p>Let's use that to blink two LEDs at different speeds at the same time. One blinks every half second, and the other blinks every third of a second.</p>
+<div class="script-figure">
 <p><img alt="Two scripts. Each starts with when started and has a forever loop that plots an LED, waits, unplots it and waits again. The first script uses x 1 y 1 and waits 500 millisecs. The second uses x 5 y 5 and waits 333 millisecs." src="../../img/examples/ch04/two-blinkers.png" /></p>
-<p><a download="download" href="../../img/examples/ch04/two-blinkers.png">Download these scripts</a>, then drag the file into MicroBlocks to try them. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch04/two-blinkers.png">Download scripts</a> and drag the file into MicroBlocks to run them.</p>
+</div>
 <p>In each script, <code>plot</code> turns an LED on, <code>wait</code> holds it there, <code>unplot</code> turns it off and the second <code>wait</code> holds it dark. The forever loop repeats that for as long as the script runs. Notice that the two scripts are almost the same. You don't have to build the second one from scratch. Right-click the top block of the first script (on Mac, hold Control and click), and choose <strong>duplicate all</strong>. That copies the block you clicked and every block below it. Drop the copy somewhere else, then change the numbers.</p>
 <p><img alt="The right-click menu on a block, with duplicate and duplicate all near the top" src="../../img/chapters/ch04/duplicate-menu.png" /></p>
 <div class="admonition mascot-tip">
