@@ -287,7 +287,7 @@ Click the script. A yellow glow appears around the whole stack and stays there. 
 
 This script has no hat block, so it doesn't start by itself. You started it by clicking, and **stopping a script** works the same way: click it again and the glow goes away.
 
-The two big buttons at the top of the MicroBlocks window do the same job for every script at once. The green **start button** runs all the scripts that begin with a hat block, as soon as their hat's condition is true. The red **stop button** stops all running scripts, and every yellow glow disappears. If a glow is still there, that script is still running.
+The two big buttons at the top of the MicroBlocks window work on every script at once. You already used the green **start button** in your first win. The red **stop button** stops all running scripts, and every yellow glow disappears. If a glow is still there, that script is still running.
 
 ![The top of the MicroBlocks window showing a green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it](../../img/chapters/ch03/connected-icon.png){ width="330" }
 
@@ -296,22 +296,22 @@ The two big buttons at the top of the MicroBlocks window do the same job for eve
 !!! note "Teacher note: stopping a noisy room"
     Once students explore music and sound, the red stop button is the quickest way to bring a room back to quiet. Unplugging the board works too. Agree on a signal before the fun starts, such as "when I say freeze, everyone presses stop."
 
-The `graph` block shows the same value as a picture over time. It needs a place to draw, so before you run it, open the graph window by clicking the small pulse icon at the top of the editor. Nothing appears in the graph if the window is closed.
+The `graph` block shows a value as a picture over time. When you are creating or debugging your scripts, the ability to graph an input (any reporter block) as your code runs is extremely valuable. The graph block needs a place to draw, so before you run it, open the "Data Graph" window by clicking the small pulse icon ![A yellow circle with a small pulse line, the data graph icon](../../img/chapters/ch04/data-graph-icon.png){ width="28" } at the top of the editor. Right-click on the data graph window to see display format options. You can also resize it.
 
 ![A forever loop containing a graph block with button A in its slot, and a wait 100 millisecs block](../../img/examples/ch04/graph-button-a-loop.png)
 
 [Download this script](../../img/examples/ch04/graph-button-a-loop.png){ download }, then drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
 
 !!! question "Predict"
-    The graph can only draw numbers. When button A is up the value is `false`, and when it is down the value is `true`. What do you think the line will look like when you press and release the button a few times?
+    The graph can only draw numbers. When button A is not pressed the value is `false`, and when it is pressed the value is `true`. What do you think the line will look like when you press and release the button a few times?
 
-Open the graph window, click the script and press and release button A. The graph draws `false` as 0 and `true` as 100, so you see a line that jumps up when you press and drops down when you let go. Was your prediction right?
+Open the data graph window, click the script and press and release button A. The graph plots `false` as 0 and `true` as 100, so you see a line that jumps up when you press and drops down when you let go. Was your prediction right?
 
 ![The Data Graph window showing a red line that jumps between 0 and 100 as button A is pressed and released](../../img/chapters/ch04/graph-window.png){ width="430" }
 
-!!! mascot-warning "Where did my graph go?"
+!!! mascot-warning "Where is the data I'm trying to see?"
     ![Blocksie pointing out a common mistake](../../img/mascot/warning.png){ class="mascot-admonition-img" }
-    I ran my graph script and nothing happened, because I forgot to open the graph window. The script was running the whole time. Click the pulse icon at the top first, then run your script, and your graph will be there.
+    If the graph is empty, check that the data graph window is open (its icon turns yellow) and that the script with your graph block is running (it glows yellow, so click it if not). If your values are large, they may be off the top of the chart, so click the minus magnifier icon a few times to zoom out.
 
 ## Hats Start Scripts by Themselves
 
@@ -320,44 +320,50 @@ So far you have started scripts by clicking them, and that works as long as the 
 !!! question "Predict"
     You build a `forever` loop that blinks an LED, but you don't put a hat block on top of it. With the board connected, you click the script. What do you expect to see? Now you unplug the board and power it from a battery. Will the LED blink?
 
-While the board is connected, the script glows and the LED blinks. Click it again and it stops. Once the board is on its own, nothing runs that script, because nothing is there to click it. A script with no hat block has no trigger of its own.
+While the board is connected, the script glows and the LED blinks. Click it again and it stops. Once the board is on its own, nothing triggers that script to run, because nothing is there to click it. A script with no hat block has no trigger of its own.
 
-That trigger has a name. An **event** is something that happens, such as the board starting up or someone pressing a button. A hat block is the block that says which event starts a script, and the blocks under it run when that event happens. So a hat block does exactly one job: when the thing it is watching for turns true, it triggers the script below it.
+That trigger has a name. An **event** is something that happens, such as the board starting up, or someone pressing a button, or the board receiving a message. A hat block names the event a script is waiting for, and the blocks under it run when that event happens. So a hat block does exactly one job: when the thing it is watching for occurs or "turns true", it triggers the script below it.
 
-You have two hat blocks to try right now, and both are in the **Control** category:
+There are four hat blocks in the **Control** category:
 
 - **when started** runs its script when you click the green start button or when the board powers up.
-- **when button A pressed** runs its script each time you press button A. You can change A to B or to A+B with the menu on the block. It works on any board that has A and B buttons.
+- **when button A pressed** runs its script each time you press button A. You can change A to B or to A+B with the drop-down menu on the block. It works on any board that has A and/or B buttons.
+- **when** (with a true/false slot) runs its script whenever the value in its slot is true. You can flip the slot's switch to true by hand, or drop in a reporter such as `button A`. The board keeps checking the slot over and over, so blocks under a `when true` hat run the same as if they were placed inside a `forever` block under a `when started` hat.
+- **when go! received** runs its script when the board receives a broadcast message named `go!`. A **broadcast** is a message that one script sends to every other script, using the `broadcast` block. You can choose any name for the message, not only `go!`.
 
-![A when button A pressed hat block above a display block that draws a smiling face](../../img/examples/ch04/when-button-a-display.png)
+The picture below has five small scripts that use all four hats. The `when button B pressed` script has no display block at all. It only sends the `go!` message.
 
-[Download this script](../../img/examples/ch04/when-button-a-display.png){ download }, then drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
+![Five scripts. When started says "started" and displays a happy face. When a green switch is true, it says "blink", plots an LED at x 3 y 3, waits 500 millisecs, unplots it and waits 500 millisecs. When button A is pressed, it says "A pressed" and displays the character A. When go! is received, it says "go!" and scrolls the text GO!. When button B is pressed, it broadcasts go!.](../../img/examples/ch04/explore-hat-blocks.png)
 
-!!! question "Predict"
-    You click the start button. Does the face appear? Then you press button A. Now what happens?
-
-Try it. Was your prediction right? The start button does nothing here, because no script begins with `when started`. The face appears only when the event happens, which is a press of button A. The yellow glow shows up around this script only for the moment the button is pressed, because the script is short and ends right away. Only scripts that keep running keep glowing. This script also works with the board unplugged from the laptop, because the hat block lets the board start the script by itself.
-
-### A Second Kind of Button Hat
-
-There is another way to start a script from a button, and the difference is worth seeing. The **when** hat, also in the **Control** category, has a white oval where you can plug in any reporter that gives true or false. Drop the `button A` reporter into it and the script runs whenever that value is true.
-
-![A when hat block with a button A reporter plugged into it, above a display block that draws a smiling face](../../img/examples/ch04/when-condition-button-a.png)
-
-[Download this script](../../img/examples/ch04/when-condition-button-a.png){ download }, then drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
+[Download these scripts](../../img/examples/ch04/explore-hat-blocks.png){ download }, then drag the file into MicroBlocks to try them. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
 
 !!! question "Predict"
-    Build this script next to your `when button A pressed` script and click the start button. Both show the same face when you press button A. Which one will have a yellow glow around it before you press anything?
+    You click the start button. Which scripts will run? What will happen when you press button A? Then B?
 
-Try it. Was your prediction right? The `when button A pressed` script sits quietly until you press the button. The `when (button A)` script glows the whole time, because it has to keep checking the reporter over and over: is the button pressed yet? Every time the answer is true, the script below it runs.
+Try it. Was your prediction right? Here is what you should have seen:
 
-![A when hat with a button A reporter, glowing yellow while it waits for button A to be pressed](../../img/chapters/ch04/when-condition-glow.png)
+| Script | What starts it | What you see | Yellow glow |
+|--------|----------------|--------------|-------------|
+| `when started` | The start button | A smile on the display | Only for a moment |
+| `when` (green switch) | The switch being true | The nose of the face blinks | All the time |
+| `when button A pressed` | Pressing button A | The display shows the letter A | Only for a moment |
+| `when button B pressed` | Pressing button B | Sends the `go!` message | Only for a moment |
+| `when go! received` | The `go!` message | **GO!** scrolls across the display | Only for a moment |
 
-The glow is a handy clue. A script that is triggered by an event glows only while it is running. A script that watches a condition glows all the time, because watching is its job.
+Notice that pressing button A or B doesn't stop the blinking. Each hat starts its own script, so they all run side by side. This is also why pressing button B scrolls "GO!" even though the B script never touches the display: it sends a message, and the `go!` hat starts a different script.
+
+The glow tells you which kind of script you are looking at. A script that is triggered by an event glows only while it is running, and these scripts are so short that the glow ends almost at once. Want to see it last? Add a `wait 5000 millisecs` block under `when button A pressed` and press button A. The script now glows for five seconds. The blinking script is different. A script that watches a condition glows all the time, because watching is its job. Flip its switch to red (`false`) and the blinking stops, but the glow stays, because the `when` hat is still checking.
+
+The red stop button stops every running script and every glow disappears. But a hat can start its script again. Press button A and the A script glows once more.
+
+These scripts also work with the board unplugged from the laptop, because the hat blocks let the board start them by itself when their events happen.
+
+!!! tip "Finished early? Try this"
+    Change the scripts any way you like and try again. Or build a second version of the button script by dropping the `button A` reporter into a `when` hat. Put it next to `when button A pressed`. Predict first: which one glows before you press anything?
 
 ## Two Scripts at Once
 
-Here is where hat blocks become powerful. Each hat block starts its own script, and MicroBlocks can run many scripts at the same time. You can think of it like having two kitchen timers: each one counts down on its own, and neither waits for the other.
+You have already seen scripts run side by side: in the last experiment the LED kept blinking while you pressed A and B. Now let's make that the whole point. Each hat block starts its own script, and MicroBlocks can run many scripts at the same time. You can think of it like having two kitchen timers: each one counts down on its own, and neither waits for the other.
 
 Let's use that to blink two LEDs at different speeds at the same time. One blinks every half second, and the other blinks every third of a second.
 
