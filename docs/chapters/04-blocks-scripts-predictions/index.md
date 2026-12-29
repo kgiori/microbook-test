@@ -301,8 +301,6 @@ The two big buttons at the top of the MicroBlocks window work on every script at
 
 ![The top of the MicroBlocks window showing a green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it](../../img/chapters/ch03/connected-icon.png){ width="330" }
 
-![Two scripts glowing yellow while their LEDs blink on Boardie](../../img/chapters/ch04/running-glow.png)
-
 !!! note "Teacher note: stopping a noisy room"
     Once students explore music and sound, the red stop button is the quickest way to bring a room back to quiet. Unplugging the board works too. Agree on a signal before the fun starts, such as "when I say freeze, everyone presses stop."
 
@@ -396,9 +394,9 @@ Let's use that to blink two LEDs at different speeds at the same time. One blink
 
 </div>
 
-In each script, `plot` turns an LED on, `wait` holds it there, `unplot` turns it off and the second `wait` holds it dark. The forever loop repeats that for as long as the script runs. Notice that the two scripts are almost the same. You don't have to build the second one from scratch. Right-click the top block of the first script (on Mac, hold Control and click), and choose **duplicate all**. That copies the block you clicked and every block below it. Drop the copy somewhere else, then change the numbers.
+In each script, `plot` turns an LED on, `wait` holds it there, `unplot` turns it off and the second `wait` holds it dark. The forever loop repeats that for as long as the script runs. Notice that the two scripts are almost the same. You don't have to build the second one from scratch. Right-click the top block of the first script (on Mac, hold Control and click), and choose **duplicate all**. That copies the block you clicked and every block below it. Drop the copy somewhere else, then change the plot/unplot to some other pixel and the wait time to some other value. Run again to see the result.
 
-![The right-click menu on a block, with duplicate and duplicate all near the top](../../img/chapters/ch04/duplicate-menu.png)
+![The right-click menu on the top block of a script, with duplicate at the top and duplicate all highlighted just below it](../../img/chapters/ch04/duplicate-menu.png){ width="331" }
 
 !!! mascot-tip "Duplicate or duplicate all?"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
@@ -408,6 +406,8 @@ In each script, `plot` turns an LED on, `wait` holds it there, `unplot` turns it
     Both scripts start together when you click the start button. The first LED blinks once a second, and the second blinks a little faster. After a minute, will the two LEDs still blink at the same moments?
 
 Click the green start button. Both scripts glow, and both LEDs blink. Watch for a while. The LEDs start together, then slowly drift apart, and almost never line up again. (They would match up only about every five and a half minutes.) Was your prediction right? Two scripts, each with its own timing, run at once without waiting for each other.
+
+![Two scripts glowing yellow while their LEDs blink on Boardie](../../img/chapters/ch04/running-glow.png)
 
 !!! note "If you have seen Arduino"
     Some other platforms for boards, such as Arduino, give you one place for code that runs once (`setup`) and one place for code that repeats (`loop`). Blinking two LEDs at rates that are not multiples of each other is awkward there, because you have to do the timing math for both LEDs yourself inside a single loop. In MicroBlocks each hat block starts its own independent script, so the two blinkers don't need to know about each other.
