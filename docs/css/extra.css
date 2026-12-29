@@ -153,3 +153,32 @@
   -webkit-mask-image: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V5h14m0-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-5.04 9.29-2.75 3.54-1.96-2.36L6.5 17h11z"/></svg>');
           mask-image: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V5h14m0-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-5.04 9.29-2.75 3.54-1.96-2.36L6.5 17h11z"/></svg>');
 }
+
+/* Downloadable script picture with a quiet hint beside it (or under it when the
+   page is too narrow). Use as:
+     <div class="script-figure" markdown="1">
+
+     ![alt text](x.png)
+
+     [Download script](x.png){ download } and drag the file into MicroBlocks to run it.
+     { .script-hint }
+
+     </div>
+   Flex-wrap puts the hint to the right when there is room, and below otherwise. */
+.md-typeset .script-figure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.4rem;
+  margin: 1em 0;
+}
+
+.md-typeset .script-figure > p {
+  margin: 0;
+}
+
+.md-typeset .script-figure > p.script-hint {
+  flex: 1 1 11rem;
+  font-size: 0.72rem;
+  color: var(--md-default-fg-color--light);
+}

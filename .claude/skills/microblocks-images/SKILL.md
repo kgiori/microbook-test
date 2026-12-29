@@ -111,16 +111,35 @@ picture.
 Show pictures at their natural size, with no `width`: that puts the block text
 at about the size of the body text, which students can read. Every example gets
 alt text that says what the script does, and a download link, because the
-download is what students drag into MicroBlocks. Follow the link with the
-Boardie sentence, so readers without hardware know they can run the example.
-Leave that sentence out only if the script needs something Boardie can't do.
+download is what students drag into MicroBlocks. The first picture in a
+chapter gets the full help sentence, including the Boardie sentence, so readers
+without hardware know they can run the example. Every later picture gets a short
+hint in a `script-figure` box, which puts the hint beside the picture on a wide
+page and below it on a narrow one. Leave Boardie out only if the script needs
+something Boardie can't do.
 
 For a picture in `docs/chapters/08-.../index.md`:
+
+The first picture in a chapter:
 
 ```markdown
 ![When button A is pressed, pick a number from 1 to 6. If it is 6, show a heart. Otherwise clear the display.](../../img/examples/ch08/dice-six.png)
 
 [Download this script](../../img/examples/ch08/dice-six.png){ download }, then drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
+```
+
+Every later picture (use "scripts" and "them" when the picture holds several
+scripts):
+
+```markdown
+<div class="script-figure" markdown="1">
+
+![When button A is pressed, pick a number from 1 to 6. If it is 6, show a heart. Otherwise clear the display.](../../img/examples/ch08/dice-six.png)
+
+[Download script](../../img/examples/ch08/dice-six.png){ download } and drag the file into MicroBlocks to run it.
+{ .script-hint }
+
+</div>
 ```
 
 The book's *Predict Before You Try* rule applies: put a `!!! question "Predict"`
