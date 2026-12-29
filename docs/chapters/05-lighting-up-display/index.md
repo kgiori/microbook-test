@@ -89,14 +89,14 @@ The menu holds hearts, a house, a duck and more, and it includes nine faces: `ha
 
 Click the block and compare the board with your guess. Then try the other faces on the menu. Which one would your robot use when something goes wrong?
 
-Now let's customize a ready-made face. You used `plot` to add a nose to the smiley. Its opposite is the **unplot** block, which turns one LED off. You can put either block *under* a `display image` block, so the face is drawn first and then changed.
+Now let's customize a ready-made face. You used `plot` to add a nose to the smiley. Its opposite is the **unplot** block, which turns one LED off. Put it *under* a `display image` block, so the face is drawn first and then changed.
 
 Here is a hint. In the `happy` face the eyes are at (2, 2) and (4, 2), so turning off one of those makes it wink. Pick any face you like, though.
 
 !!! question "Predict"
-    Pick a face from the menu. Where would you put a nose on it? Which LED would you turn off to make the face wink?
+    Pick a face from the menu. Which LED would you turn off to make the face wink?
 
-Stack a `plot` or `unplot` block under your `display image` block and type in the x and y numbers. Click the stack to run it from the top. Did the face end up the way you pictured it? If it didn't, the number you chose may have been one off. Check which way x and y count, and try again. What happens if you swap the two blocks so the `plot` or `unplot` is first?
+Stack an `unplot` block under your `display image` block and type in the x and y numbers. Click the stack to run it from the top. Did the face end up the way you pictured it? If it didn't, the number you chose may have been one off. Check which way x and y count, and try again. What happens if you swap the two blocks so the `unplot` is first?
 
 To wipe the display completely, use the **clear display** block, which turns all 25 LEDs off. Click it while your face is showing and the board goes dark. A blank display makes a robot look switched off.
 
