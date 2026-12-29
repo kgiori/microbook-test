@@ -31,7 +31,7 @@ This chapter builds on concepts from:
 - [Chapter 2: Teaching for Curiosity and Confidence](../02-teaching-curiosity-confidence/index.md)
 - [Chapter 3: Getting Set Up](../03-getting-set-up/index.md)
 - [Chapter 4: Blocks, Scripts and Predictions](../04-blocks-scripts-predictions/index.md)
-- [Chapter 5: Lighting Up the Display](../05-lighting-up-display/index.md)
+- [Chapter 5: Make a Robot Show Emotions](../05-lighting-up-display/index.md)
 - [Chapter 6: Text, Timing and Loops](../06-text-timing-loops/index.md)
 - [Chapter 7: Sensing Tilt and Graphing Data](../07-sensing-tilt-graphing/index.md)
 - [Chapter 8: Decisions and Randomness](../08-decisions-randomness/index.md)

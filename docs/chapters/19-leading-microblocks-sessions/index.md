@@ -32,7 +32,7 @@ This chapter builds on concepts from:
 - [Chapter 2: Teaching for Curiosity and Confidence](../02-teaching-curiosity-confidence/index.md)
 - [Chapter 3: Getting Set Up](../03-getting-set-up/index.md)
 - [Chapter 4: Blocks, Scripts and Predictions](../04-blocks-scripts-predictions/index.md)
-- [Chapter 5: Lighting Up the Display](../05-lighting-up-display/index.md)
+- [Chapter 5: Make a Robot Show Emotions](../05-lighting-up-display/index.md)
 - [Chapter 9: Mapping Values](../09-mapping-values/index.md)
 - [Chapter 11: Making Sounds](../11-making-sounds/index.md)
 - [Chapter 14: Lists, Messages and Radio](../14-lists-messages-radio/index.md)
