@@ -18,5 +18,5 @@ The TaxonomyID is the short code used in `learning-graph.csv`.
 | Science Connections | SCI | 17 | Gravity, free fall, magnetism, voltage and batteries explored with the board's sensors. |
 | Sound and Synthesis | SOUND | 28 | Speakers, notes, pitch, MIDI, noise, waveforms, frequency and amplitude. |
 | Number Systems | NUM | 12 | Digits, number bases, place value and base-20 Maya numerals. |
-| Projects | PROJ | 19 | The 15 book projects plus game design, craft robots and capstone projects that combine many concepts. |
+| Projects | PROJ | 19 | The 15 book projects plus game design, make-a-robot projects and capstone projects that combine many concepts. |
 | Teaching Practice | TEACH | 31 | How educators build engagement, curiosity and confidence: predict-try-compare, tinkering, pacing, showcases and STEM connections. |

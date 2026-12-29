@@ -289,7 +289,7 @@ ID in the learning graph.
 283. Maya Numerals Project
 284. Game Design
 285. Game Score
-286. Craft Robot Project
+286. Make a Robot Project
 287. Capstone Project
 288. Engagement
 289. Curiosity

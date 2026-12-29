@@ -130,6 +130,8 @@ point curious students toward their next STEM adventure.
 - Internet of Things, Wi-Fi networking and cloud services
 - Writing MicroBlocks firmware or extending the virtual machine
 - Formal physics or music theory beyond what each project needs
+- Building the non-electronic parts of a project, such as a cardboard-and-craft robot
+  body (photos show how fun it is, but the book does not teach the crafting)
 
 ## Learning Outcomes
 

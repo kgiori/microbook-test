@@ -2,7 +2,7 @@
 
 ## Summary
 
-Draws images on the 5x5 LED display, responds to buttons, and powers the board from batteries to give a robot face emotions. It delivers the first quick visible win: students attach the micro:bit and a battery pack to a robot they build from cardboard and craft materials. After this chapter, students can draw emotions on the display, change them with buttons and run a program away from the computer.
+Draws images on the 5x5 LED display, responds to buttons, and powers the board from batteries to give a robot face emotions, one part of a Make a Robot project. It delivers the first quick visible win: students attach the micro:bit and a battery pack to a robot they build from cardboard and craft materials. Building the robot body is outside this book, but workshop photos show how fun it is. After this chapter, students can draw emotions on the display, change them with buttons and run a program away from the computer.
 
 ## Concepts Covered
 
@@ -24,7 +24,7 @@ This chapter covers the following 15 concepts from the learning graph:
 | Battery Pack Power | 13 |
 | Unplugged Operation | 6 |
 | Robot Face Emotions Project | 1 |
-| Craft Robot Project | 4 |
+| Make a Robot Project | 4 |
 
 ## Prerequisites
 
