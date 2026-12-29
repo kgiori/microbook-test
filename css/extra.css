@@ -250,3 +250,40 @@
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .scrapbook > p { transition: none; }
 }
+
+/* Photo row: a few photos side by side with captions, for example the battery photos in Chapter 5.
+   Use:
+     <div class="photo-row" markdown="1">
+     <figure markdown="1">
+     ![alt text](photo.jpg)
+     <figcaption>Caption</figcaption>
+     </figure>
+     </div>
+   The photos wrap onto separate lines on a narrow screen. */
+.md-typeset .photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  justify-content: center;
+  margin: 1.2em 0;
+}
+
+.md-typeset .photo-row figure {
+  flex: 1 1 9rem;
+  max-width: 14rem;
+  margin: 0;
+  text-align: center;
+}
+
+.md-typeset .photo-row img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.md-typeset .photo-row figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
