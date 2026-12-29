@@ -195,20 +195,24 @@ Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Pus
 
 The pictured board is not plugged into a computer at all. Its robot face comes from the battery alone.
 
-A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. The photos below put three boards side by side, each running the same happy face: the Elecfreaks **ring:bit 2**, which holds three AAA batteries, on the left in the front view; the 2xAAA pack from above in the middle; and an extension board that holds four AAA batteries, with connectors for servo motors and RGB lights, on the right. The captions give the order of each view.
+A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. Some boards hold three AAA batteries, like the [Elecfreaks **ring:bit 2**](https://shop.elecfreaks.com/products/elecfreaks-micro-bit-ring-bit-v2) or the [Keyestudio mini servo shield](https://www.keyestudio.com/products/keyestudio-micro-bit-mini-servo-shield-with-battery-holder-for-microbit-robot-carno-micro-bit-board), and some hold four, like the [Keyestudio FoxBit mini servo expansion board](https://www.keyestudio.com/products/ks4042-foxbit-mini-3-channel-servo-expansion-board-compatible-with-microbit) in the photos. Many add connectors for servo motors and RGB lights. Makers change their products often, so if you can't find the exact board in the photos, look for a similar micro:bit shield with a battery holder.
+
+A third option is a **LiPo** (lithium polymer) pack, which you can recharge instead of replacing the batteries. Some LiPo packs come with the same white plug, so they connect to the battery socket just like the AAA pack. The pack in the photos is marked 3.7V 500mAh. Its thin wires are the weak spot: they can snap off where they leave the pack, so handle the pack gently and don't tug on the cable.
+
+The photos below show all four options together. Each one powers a micro:bit that shows the same happy face.
 
 <figure class="photo-wide" markdown="1">
-![Three micro:bit boards standing side by side, each showing a happy face. One is screwed onto a white ring:bit 2 board with two blue lights, one has a 2xAAA pack on a red and black cable, and one is screwed onto a black extension board with a row of RGB lights.](../../img/chapters/ch05/three-boards-front.jpg)
-<figcaption>Front, left to right: ring:bit 2 (3xAAA), the 2xAAA pack, and a four-battery extension board</figcaption>
+![Four micro:bit boards, each showing a happy face. In the back row are a black four-battery extension board, a micro:bit with a 2xAAA pack on a red and black cable, and a micro:bit on a white ring:bit 2 board with two blue lights. In front is a micro:bit connected to a flat yellow LiPo pack.](../../img/chapters/ch05/four-options-front.jpg)
+<figcaption>Front. Back row, left to right: four-battery extension board, 2xAAA pack, ring:bit 2 (3xAAA). In front: a LiPo pack with its micro:bit</figcaption>
 </figure>
 
 <figure class="photo-wide" markdown="1">
-![The backs of the same three boards. On the left a black holder with four AAA batteries, in the middle a green cardboard holder with the 2xAAA pack, and on the right a ring:bit 2 holder with three orange AAA batteries.](../../img/chapters/ch05/three-boards-back.jpg)
-<figcaption>Back, left to right: four AAA batteries, the 2xAAA pack, and three AAA batteries on the ring:bit 2</figcaption>
+![The backs of the same four power options. In the back row are a ring:bit 2 holder with three orange AAA batteries, a green cardboard holder with the 2xAAA pack, and a black holder with four AAA batteries. In front is the back of a micro:bit connected by a white plug to a flat yellow LiPo pack.](../../img/chapters/ch05/four-options-back.jpg)
+<figcaption>Back. Back row, left to right: ring:bit 2 (3xAAA), 2xAAA pack, four-battery extension board. In front: the back of a micro:bit and its LiPo pack</figcaption>
 </figure>
 
 !!! note "More batteries, more power for motors"
-    All three boards give the micro:bit the right voltage, so your face scripts work the same on each one. The difference is how much **current** (the flow of electricity) they can supply. A few LEDs need very little. Servo motors, DC motors and long strands of NeoPixel RGB LEDs draw much more, and they pull extra when they start up. Boards with three or four AAA batteries can supply that, which is why robots with motors often use them.
+    All four options give the micro:bit the right voltage, so your face scripts work the same on each one. The difference is how much **current** (the flow of electricity) they can supply. A few LEDs need very little. Servo motors, DC motors and long strands of NeoPixel RGB LEDs draw much more, and they pull extra when they start up. Boards with three or four AAA batteries can supply that, which is why robots with motors often use them.
 
 !!! mascot-warning "Not a phone power bank"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
