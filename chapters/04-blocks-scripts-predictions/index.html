@@ -2038,7 +2038,6 @@ Think of it like this: command blocks <em>do</em>, reporter blocks <em>tell</em>
 <p>This script has no hat block, so it doesn't start by itself. You started it by clicking, and <strong>stopping a script</strong> works the same way: click it again and the glow goes away.</p>
 <p>The two big buttons at the top of the MicroBlocks window work on every script at once. You already used the green <strong>start button</strong> in your first win. The red <strong>stop button</strong> stops all running scripts, and every yellow glow disappears. If a glow is still there, that script is still running.</p>
 <p><img alt="The top of the MicroBlocks window showing a green plug icon next to the words micro:bit v2, with a green start button and a red stop button beside it" src="../../img/chapters/ch03/connected-icon.png" width="330" /></p>
-<p><img alt="Two scripts glowing yellow while their LEDs blink on Boardie" src="../../img/chapters/ch04/running-glow.png" /></p>
 <div class="admonition note">
 <p class="admonition-title">Teacher note: stopping a noisy room</p>
 <p>Once students explore music and sound, the red stop button is the quickest way to bring a room back to quiet. Unplugging the board works too. Agree on a signal before the fun starts, such as "when I say freeze, everyone presses stop."</p>
@@ -2141,8 +2140,8 @@ If the graph is empty, check that the data graph window is open (its icon turns 
 <p><img alt="Two scripts. Each starts with when started and has a forever loop that plots an LED, waits, unplots it and waits again. The first script uses x 1 y 1 and waits 500 millisecs. The second uses x 5 y 5 and waits 333 millisecs." src="../../img/examples/ch04/two-blinkers.png" /></p>
 <p class="script-hint"><a download="download" href="../../img/examples/ch04/two-blinkers.png">Download scripts</a> and drag the file into MicroBlocks to run them.</p>
 </div>
-<p>In each script, <code>plot</code> turns an LED on, <code>wait</code> holds it there, <code>unplot</code> turns it off and the second <code>wait</code> holds it dark. The forever loop repeats that for as long as the script runs. Notice that the two scripts are almost the same. You don't have to build the second one from scratch. Right-click the top block of the first script (on Mac, hold Control and click), and choose <strong>duplicate all</strong>. That copies the block you clicked and every block below it. Drop the copy somewhere else, then change the numbers.</p>
-<p><img alt="The right-click menu on a block, with duplicate and duplicate all near the top" src="../../img/chapters/ch04/duplicate-menu.png" /></p>
+<p>In each script, <code>plot</code> turns an LED on, <code>wait</code> holds it there, <code>unplot</code> turns it off and the second <code>wait</code> holds it dark. The forever loop repeats that for as long as the script runs. Notice that the two scripts are almost the same. You don't have to build the second one from scratch. Right-click the top block of the first script (on Mac, hold Control and click), and choose <strong>duplicate all</strong>. That copies the block you clicked and every block below it. Drop the copy somewhere else, then change the plot/unplot to some other pixel and the wait time to some other value. Run again to see the result.</p>
+<p><img alt="The right-click menu on the top block of a script, with duplicate at the top and duplicate all highlighted just below it" src="../../img/chapters/ch04/duplicate-menu.png" width="331" /></p>
 <div class="admonition mascot-tip">
 <p class="admonition-title">Duplicate or duplicate all?</p>
 <p><img alt="Blocksie sharing a tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
@@ -2153,6 +2152,7 @@ The right-click menu has two choices. <strong>duplicate</strong> copies only the
 <p>Both scripts start together when you click the start button. The first LED blinks once a second, and the second blinks a little faster. After a minute, will the two LEDs still blink at the same moments?</p>
 </div>
 <p>Click the green start button. Both scripts glow, and both LEDs blink. Watch for a while. The LEDs start together, then slowly drift apart, and almost never line up again. (They would match up only about every five and a half minutes.) Was your prediction right? Two scripts, each with its own timing, run at once without waiting for each other.</p>
+<p><img alt="Two scripts glowing yellow while their LEDs blink on Boardie" src="../../img/chapters/ch04/running-glow.png" /></p>
 <div class="admonition note">
 <p class="admonition-title">If you have seen Arduino</p>
 <p>Some other platforms for boards, such as Arduino, give you one place for code that runs once (<code>setup</code>) and one place for code that repeats (<code>loop</code>). Blinking two LEDs at rates that are not multiples of each other is awkward there, because you have to do the timing math for both LEDs yourself inside a single loop. In MicroBlocks each hat block starts its own independent script, so the two blinkers don't need to know about each other.</p>
