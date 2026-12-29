@@ -125,27 +125,9 @@ Here is one example of a finished plan. Yours can be completely different. Butto
 
 <div class="script-figure" markdown="1">
 
-![When button A is pressed, display image happy](../../img/examples/ch05/robot-face-a.png)
+![Three scripts. When button A is pressed, display image happy. When button B is pressed, display image sad. When buttons A+B are pressed, a display block with red squares draws a winking smile with one eye, then wait 400 millisecs, then display image happy.](../../img/examples/ch05/robot-faces.png)
 
-[Download script](../../img/examples/ch05/robot-face-a.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-<div class="script-figure" markdown="1">
-
-![When button B is pressed, display image sad](../../img/examples/ch05/robot-face-b.png)
-
-[Download script](../../img/examples/ch05/robot-face-b.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-<div class="script-figure" markdown="1">
-
-![When buttons A+B are pressed, a display block with red squares draws a winking smile with one eye. Then wait 400 millisecs, then display image happy](../../img/examples/ch05/robot-face-wink.png)
-
-[Download script](../../img/examples/ch05/robot-face-wink.png){ download } and drag the file into MicroBlocks to run it.
+[Download the three scripts](../../img/examples/ch05/robot-faces.png){ download } and drag the file into MicroBlocks to run them.
 { .script-hint }
 
 </div>
@@ -180,7 +162,8 @@ You can power the board in several ways, and your scripts work the same way with
 | Power source | How it connects | Notes |
 |--------------|-----------------|-------|
 | Two AAA batteries in a holder | White JST plug into the battery connector | The most common choice for a robot |
-| An extension board with its own battery holder | The batteries power the micro:bit through the board | An example is the Elecfreaks ring:bit, which holds three AAA batteries |
+| An extension board with its own battery holder | The batteries power the micro:bit through the board | Examples are the Elecfreaks ring:bit, which holds three AAA batteries, and boards that hold four |
+| A rechargeable LiPo pack | White JST plug into the battery connector | You can recharge it, but its thin wires break easily, so handle it gently |
 | Other AA or AAA battery holders | White JST plug into the battery connector | Several sizes exist |
 | USB cable to a laptop | USB port on the board | Works even if MicroBlocks isn't open |
 | USB cable to a wall power adapter | USB port on the board | A USB wall adapter works |
@@ -210,9 +193,22 @@ Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Pus
 
 </div>
 
-<!-- PICTURE NEEDED (optional, author): a micro:bit on a 3xAAA extension board such as the Elecfreaks ring:bit. -->
-
 The pictured board is not plugged into a computer at all. Its robot face comes from the battery alone.
+
+A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. The photos below put three boards side by side, each running the same happy face: the Elecfreaks **ring:bit 2**, which holds three AAA batteries, on the left in the front view; the 2xAAA pack from above in the middle; and an extension board that holds four AAA batteries, with connectors for servo motors and RGB lights, on the right. The captions give the order of each view.
+
+<figure class="photo-wide" markdown="1">
+![Three micro:bit boards standing side by side, each showing a happy face. One is screwed onto a white ring:bit 2 board with two blue lights, one has a 2xAAA pack on a red and black cable, and one is screwed onto a black extension board with a row of RGB lights.](../../img/chapters/ch05/three-boards-front.jpg)
+<figcaption>Front, left to right: ring:bit 2 (3xAAA), the 2xAAA pack, and a four-battery extension board</figcaption>
+</figure>
+
+<figure class="photo-wide" markdown="1">
+![The backs of the same three boards. On the left a black holder with four AAA batteries, in the middle a green cardboard holder with the 2xAAA pack, and on the right a ring:bit 2 holder with three orange AAA batteries.](../../img/chapters/ch05/three-boards-back.jpg)
+<figcaption>Back, left to right: four AAA batteries, the 2xAAA pack, and three AAA batteries on the ring:bit 2</figcaption>
+</figure>
+
+!!! note "More batteries, more power for motors"
+    All three boards give the micro:bit the right voltage, so your face scripts work the same on each one. The difference is how much **current** (the flow of electricity) they can supply. A few LEDs need very little. Servo motors, DC motors and long strands of NeoPixel RGB LEDs draw much more, and they pull extra when they start up. Boards with three or four AAA batteries can supply that, which is why robots with motors often use them.
 
 !!! mascot-warning "Not a phone power bank"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
