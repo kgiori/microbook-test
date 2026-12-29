@@ -189,7 +189,30 @@ You don't need more about voltage than this: the board is designed to run on 3.3
 
 More advanced makers sometimes connect a 3-volt battery holder straight to the pins marked **3V** and **GND**. That works too, but the white plug is easier to get right, so use the plug when you can.
 
-<!-- PICTURE NEEDED (author): a photo of a 2xAAA battery pack with its white plug connected to a micro:bit. A second photo of a micro:bit on a 3xAAA extension board such as the Elecfreaks ring:bit would also help. -->
+Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Push the white plug into the white socket marked **BATTERY** on the board. A cardboard holder like the one in the photos can keep the pack attached to the back of the board, with the buttons poking through the holes.
+
+<div class="photo-row" markdown="1">
+
+<figure markdown="1">
+![A black battery pack for two AAA batteries with a red wire and a black wire ending in a small white plug.](../../img/chapters/ch05/battery-pack-2xaaa.jpg)
+<figcaption>A 2xAAA battery pack with its white plug</figcaption>
+</figure>
+
+<figure markdown="1">
+![The front of a micro:bit held in a green cardboard holder, with the battery plug at the top and the LED display showing a happy face.](../../img/chapters/ch05/microbit-with-battery-front.jpg)
+<figcaption>Front: the board runs on batteries and shows a happy face</figcaption>
+</figure>
+
+<figure markdown="1">
+![The back of the same board with the white plug pushed into the battery socket and the battery pack wrapped in green cardboard behind it.](../../img/chapters/ch05/microbit-with-battery-back.jpg)
+<figcaption>Back: the plug in the BATTERY socket, with the pack held on by the cardboard</figcaption>
+</figure>
+
+</div>
+
+<!-- PICTURE NEEDED (optional, author): a micro:bit on a 3xAAA extension board such as the Elecfreaks ring:bit. -->
+
+The pictured board is not plugged into a computer at all. Its robot face comes from the battery alone.
 
 !!! mascot-warning "Not a phone power bank"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
