@@ -245,7 +245,7 @@ All categories are under the 30% threshold. Good balance!
 **Concepts**:
 
 - 269. Robot Face Emotions Project
-- 270. Scrolling Billboard Project
+- 270. Digital Message Board Project
 - 271. Heartbeat Project
 - 272. Falling Sand Project
 - 273. Bubble Level Project

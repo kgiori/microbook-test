@@ -273,7 +273,7 @@ ID in the learning graph.
 267. Converting Between Bases
 268. Binary Numbers
 269. Robot Face Emotions Project
-270. Scrolling Billboard Project
+270. Digital Message Board Project
 271. Heartbeat Project
 272. Falling Sand Project
 273. Bubble Level Project
