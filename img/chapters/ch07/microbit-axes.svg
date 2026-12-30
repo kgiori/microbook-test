@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+  <title id="t">The three axes of the micro:bit</title>
+  <desc id="d">A micro:bit lying flat with its display facing up. A red arrow labeled x points to the right, a green arrow labeled y points toward you, and a blue arrow labeled z points straight up out of the board.</desc>
+  <defs>
+    <marker id="hx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828" stroke="#fff" stroke-width="1"/></marker>
+    <marker id="hy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32" stroke="#fff" stroke-width="1"/></marker>
+    <marker id="hz" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0" stroke="#fff" stroke-width="1"/></marker>
+  </defs>
+  <rect width="640" height="420" rx="10" fill="#f4f7ff"/>
+  <text x="20" y="28" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#333">The board lies flat on the table, display facing up.</text>
+
+  <!-- board: side, top face, USB socket, edge connector -->
+  <polygon points="100,300 540,300 540,314 100,314" fill="#0d1440"/>
+  <polygon points="285,130 355,130 353,112 287,112" fill="#b0b6c3" stroke="#6b7280" stroke-width="1"/>
+  <polygon points="180,130 460,130 540,300 100,300" fill="#1a237e" stroke="#0d1440" stroke-width="2"/>
+  <polygon points="112,291 528,291 536,300 104,300" fill="#d4af37"/>
+  <text x="320" y="125" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#e8eaf6">USB end</text>
+  <g>
+    <rect x="274.0" y="181" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="294.0" y="181" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="314.0" y="181" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="334.0" y="181" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="354.0" y="181" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="272.8" y="197" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="293.4" y="197" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="314.0" y="197" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="334.6" y="197" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="355.2" y="197" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="271.6" y="213" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="292.8" y="213" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="314.0" y="213" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="335.2" y="213" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="356.4" y="213" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="270.4" y="229" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="292.2" y="229" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="314.0" y="229" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="335.8" y="229" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="357.6" y="229" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="269.2" y="245" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="291.6" y="245" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="314.0" y="245" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="336.4" y="245" width="12" height="9" rx="2" fill="#3f51b5"/>
+    <rect x="358.8" y="245" width="12" height="9" rx="2" fill="#3f51b5"/>
+  </g>
+  <circle cx="190" cy="215" r="14" fill="#cfd2dc" stroke="#555" stroke-width="1.5"/>
+  <text x="190" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#222">A</text>
+  <circle cx="450" cy="215" r="14" fill="#cfd2dc" stroke="#555" stroke-width="1.5"/>
+  <text x="450" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#222">B</text>
+
+  <!-- axes: white halo first, then colored arrows -->
+  <g stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none">
+    <line x1="150" y1="265" x2="585" y2="265"/>
+    <line x1="150" y1="265" x2="116" y2="362"/>
+    <line x1="150" y1="265" x2="150" y2="48"/>
+  </g>
+  <line x1="150" y1="265" x2="585" y2="265" stroke="#c62828" stroke-width="5" marker-end="url(#hx)"/>
+  <line x1="150" y1="265" x2="116" y2="362" stroke="#2e7d32" stroke-width="5" marker-end="url(#hy)"/>
+  <line x1="150" y1="265" x2="150" y2="48" stroke="#1565c0" stroke-width="5" marker-end="url(#hz)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="590" y="258" font-size="24" font-weight="bold" fill="#c62828">x</text>
+    <text x="632" y="288" font-size="13" fill="#333" text-anchor="end">left and right</text>
+    <text x="128" y="384" font-size="24" font-weight="bold" fill="#2e7d32">y</text>
+    <text x="152" y="384" font-size="13" fill="#333">toward and away from you</text>
+    <text x="166" y="62" font-size="24" font-weight="bold" fill="#1565c0">z</text>
+    <text x="192" y="62" font-size="13" fill="#333">up and down through the board</text>
+  </g>
+</svg>
