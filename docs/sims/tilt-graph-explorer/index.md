@@ -59,7 +59,7 @@ Students aged 10 to 14, led by an educator. About 15 minutes.
 
 ### Prerequisites
 
-The sections "Tilt X and Tilt Y", "Value Range", "Graphing Live Sensors" and "Reading a Graph" in [Chapter 7](../../chapters/07-sensing-tilt-graphing/index.md).
+The sections "Tilt and Acceleration", "Value Range", "Graphing Live Sensors" and "Reading a Graph" in [Chapter 7](../../chapters/07-sensing-tilt-graphing/index.md).
 
 ### Predict First
 
@@ -86,4 +86,4 @@ A learner has met the objective when all four graphs are matched within two atte
 
 ## References
 
-1. [Chapter 7: Sensing Tilt and Graphing Data](../../chapters/07-sensing-tilt-graphing/index.md), the sections "Tilt X and Tilt Y" and "Reading a Graph".
+1. [Chapter 7: Sensing Tilt and Graphing Data](../../chapters/07-sensing-tilt-graphing/index.md), the sections "Tilt and Acceleration" and "Reading a Graph".

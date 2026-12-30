@@ -106,9 +106,9 @@ Gravity never switches off, so even a board that sits perfectly still feels a st
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
     Picture a marble resting in a flat tray. Tip the tray and the marble rolls to the lowest edge. The accelerometer is like a very tiny marble: it leans toward whichever edge of the board is lowest, and the chip turns how far it leans into a number.
 
-The library also has an `acceleration` block. It adds up the pull along all three directions into a single number, in units where about 100 is the pull of gravity itself. A board held still reads about 100 however you tip it, and a quick shake pushes the number higher. Chapter 10 uses that block to catch shakes and to measure free fall. In this chapter we use the three blocks that tell you *which way* the board leans. They are the three pieces that `acceleration` puts together.
+The accelerometer reports what it feels through four blocks in the Basic Sensors library. The next section shows how to read them.
 
-## Tilt X and Tilt Y
+## Tilt and Acceleration
 
 An **axis** is a straight line along which something is measured. The micro:bit has three. Hold the board with the buttons facing you and the edge with the USB socket pointing away from you. Then:
 
@@ -116,32 +116,41 @@ An **axis** is a straight line along which something is measured. The micro:bit 
 - The **y axis** runs toward you and away from you.
 - The **z axis** runs up out of the board and down through it.
 
-**Tilt** is how far the board leans away from lying flat. The `tilt x` block reports the lean along the x axis, so it tells you how far the board is tipped to the left or to the right. The `tilt y` block reports the lean along the y axis, so it tells you how far the board is tipped toward you or away from you. A board lying flat on a table reads 0 for both.
+![A micro:bit lying flat with its display facing up. A red arrow labeled x points to the right, a green arrow labeled y points toward you, and a blue arrow labeled z points straight up out of the board.](../../img/chapters/ch07/microbit-axes.svg)
 
-Each number has a sign. The sign tells you *which way* you tipped, and the size tells you *how far*. The rule is that the number is positive when the low edge is on the right (for `tilt x`) or nearest you (for `tilt y`), and negative when it is on the other side.
+The picture shows the three axes on a board lying flat with its display facing up. Red is x, green is y and blue is z, the same order and colors that the graph lines will use later in this chapter.
 
-| Block | Tip the board so that... | The number is... |
-|-------|--------------------------|------------------|
-| `tilt x` | the right edge goes down | positive |
-| `tilt x` | the left edge goes down | negative |
-| `tilt y` | the edge nearest you goes down | positive |
-| `tilt y` | the edge farthest from you goes down | negative |
-| `tilt x` and `tilt y` | the board lies flat | about 0 |
-| `tilt z` | the board lies flat, face up | positive, about 100 |
-| `tilt z` | the board is flipped over, face down | negative, about -100 |
-| `tilt z` | the board stands on its edge | about 0 |
+**Tilt** is how far the board leans away from lying flat, and the accelerometer reports it with one block for each axis. The `tilt x` block reports the lean along the x axis, so it tells you how far the board is tipped to the left or to the right. The `tilt y` block reports the lean along the y axis, so it tells you how far the board is tipped toward you or away from you. A board lying flat on a table reads 0 for both.
+
+Each of those numbers has a sign. The sign tells you *which way* you tipped, and the size tells you *how far*. The number is positive when the low edge is on the right (for `tilt x`) or nearest you (for `tilt y`), and negative when it is on the other side. A gentle lean, about a third of the way to standing the board on its edge, gives a number near 50. Standing it on its edge gives a number near 100.
+
+The `tilt z` block reads the lean along the z axis, which points straight up out of the face of the board. It follows the same idea with one surprise. Lay the board flat on the table with the display facing up, and the z axis points straight up, so `tilt z` is a large positive number, about 100. Flip the board over so the display faces the table, and `tilt z` is a large negative number, about -100. Stand the board on its edge and the z axis points sideways, so `tilt z` is near 0. That makes `tilt z` different from `tilt x` and `tilt y`: a flat board reads 0 on those two, but not on `tilt z`.
+
+The fourth block, `acceleration`, does not belong to one axis. It combines the pull along all three into a single number: how hard the whole board is being pulled or pushed, in units where about 100 is the pull of gravity itself. Tip the board and gravity's pull moves from one axis to another, so one tilt number grows while another shrinks, but the combined total stays near 100. A quick shake adds a push of its own, and that pushes the number higher. Chapter 10 uses `acceleration` to catch shakes and to measure free fall.
+
+Here are the four blocks side by side.
+
+| Block | What it reports | Flat on the table, face up | What changes it |
+|-------|-----------------|----------------------------|-----------------|
+| `tilt x` | The lean left or right, along the x axis | About 0 | Positive when the right edge goes down, negative when the left edge goes down |
+| `tilt y` | The lean toward or away from you, along the y axis | About 0 | Positive when the edge nearest you goes down, negative when the farthest edge goes down |
+| `tilt z` | The lean up or down through the board, along the z axis | About 100 | Positive face up, negative face down, about 0 on its edge |
+| `acceleration` | The whole pull on the board, all three axes combined | About 100 | Stays near 100 however you tip the board, and goes higher when you shake it |
 
 !!! question "Predict"
     Hold the board flat and run the `say` script from the last section. Now lift the left edge so the right edge is lower. Will `tilt x` become positive or negative? Which number changes if you lift the edge nearest you instead?
 
-Try all four directions, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer. A gentle lean, about a third of the way to standing the board on its edge, gives a number near 50. Standing it on its edge gives a number near 100.
-
-The third block, `tilt z`, reads the lean along the z axis, which points straight up out of the face of the board. It follows the same idea with one surprise. Lay the board flat on the table with the display facing up, and the z axis points straight up, so `tilt z` is a large positive number, about 100. Flip the board over so the display faces the table, and `tilt z` is a large negative number, about -100. Stand the board on its edge and the z axis points sideways, so `tilt z` is near 0. That makes `tilt z` different from `tilt x` and `tilt y`: a flat board reads 0 on those two, but not on `tilt z`.
+Try all four directions, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer.
 
 !!! question "Predict"
     You lay the board face up on the desk, and then flip it over so the display faces the desk. What will `tilt z` do? What will `tilt x` and `tilt y` do?
 
-Try it with the `say` script: drag `tilt z` into a third slot, using the expansion arrow. Was your guess right? Gravity pulls along one direction, and the three blocks share that pull between them. Tip the board and the pull moves from one axis to another: one number gets smaller while another gets bigger. The `acceleration` block combines all three numbers into one, and that is why it stays near 100 however you turn the board.
+Drag `tilt z` into a third slot of the `say` block, using the expansion arrow, and try it. Was your guess right?
+
+!!! question "Predict"
+    You slowly tip the board from lying flat to standing on its edge. What will `acceleration` do? What will it do when you shake the board?
+
+Put `acceleration` into the `say` block and test your guess. Watch `tilt z` fall while `tilt x` or `tilt y` rises, and notice that `acceleration` hardly moves until you shake the board.
 
 !!! mascot-warning "The numbers wobble"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
@@ -151,23 +160,14 @@ Try it with the `say` script: drag `tilt z` into a third slot, using the expansi
 
 The tilt numbers share their names with something you have used since Chapter 5: the display. A **pixel** is one dot of the picture, and on the micro:bit it is one LED. The display is a grid of 5 columns and 5 rows, which makes 25 pixels. Every pixel has an address made of two numbers, called its **x and y coordinates**. The x coordinate counts columns, from 1 at the left to 5 at the right. The y coordinate counts rows, from 1 at the top to 5 at the bottom.
 
-You can light one pixel with the `plot x _ y _` block from the LED Display library, which turns on the LED at the coordinates you type. The block `clear display` turns every pixel off again.
+You can light one pixel with the `plot x _ y _` block from the LED Display library, which turns on the LED at the coordinates in its two slots. You don't need a script for this: type two numbers into the block and click it, and it runs once. The block `clear display` turns every pixel off again.
 
 !!! question "Predict"
-    Look at the script below. Draw a 5 by 5 grid on paper and shade the pixels you think it will light. What shape do you get?
+    You type 5 in the x slot and 1 in the y slot of `plot x _ y _`, and then click the block. Which pixel do you think will light: top left, top right, bottom left or bottom right?
 
-<div class="script-figure" markdown="1">
+Try it. Was your guess right? Click `clear display`, and then try `plot x 1 y 5` and `plot x 3 y 3`. Keep changing the numbers until you can light any pixel you choose on the first try. If the pixel is in the wrong place, you probably swapped x and y: x comes first.
 
-![When button A is pressed: clear display, then plot x 2 y 2, plot x 4 y 2, plot x 1 y 4, plot x 2 y 5, plot x 3 y 5, plot x 4 y 5 and plot x 5 y 4](../../img/examples/ch07/plot-face.png)
-
-[Download script](../../img/examples/ch07/plot-face.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-Press A and compare the board with your drawing. The first two `plot` blocks make the eyes, in column 2 and column 4 of row 2. The other five make a smile that curves up at both ends. If your face is on its side, you probably swapped x and y: x comes first.
-
-Here is a puzzle. Swap the two numbers in every `plot` block, so that `plot x 2 y 5` becomes `plot x 5 y 2`, and so on. Before you run it, predict what the face will look like. The face turns onto its side, because every column becomes a row and every row becomes a column.
+Here is a puzzle. Light `plot x 2 y 4`, then `clear display`, and then light `plot x 4 y 2`. The two pixels are in different places, because swapping x and y moves a pixel. Can you find a pixel that stays put when you swap its x and y? Predict first, and then check with the display: such pixels all lie along one line from corner to corner.
 
 The y numbers on the display grow as you move *down*, and on the board `tilt y` grows when the edge nearest you goes *down*. That is no accident. A pixel at the bottom of the display and a board tipped toward the bottom use the same direction, so x and y mean the same thing in both places. Chapters 8 and 9 use this to make a dot roll around the display as you tip the board.
 
@@ -285,7 +285,7 @@ Type: microsim
 **Bloom Verb:** distinguish<br/>
 **Learning Objective:** The learner will distinguish which of four described motions of the board drew each of four graphs of tilt x and tilt y, by reading which line moved, which way it went and how long it stayed there, in 4 of 4 graphs.
 
-**Prerequisites:** tilt, tilt x, tilt y, axis, value range, live sensor graph, reading a graph (all defined in the sections "Tilt X and Tilt Y", "Value Range", "Graphing Live Sensors" and "Reading a Graph" above this block).
+**Prerequisites:** tilt, tilt x, tilt y, axis, value range, live sensor graph, reading a graph (all defined in the sections "Tilt and Acceleration", "Value Range", "Graphing Live Sensors" and "Reading a Graph" above this block).
 
 **Evidence of Mastery:** In the Match the Graph activity the learner picks one of four motions for each of four graphs and presses Check. A pick is correct when it equals the Correct motion in the table below. Mastery is 4 of 4 graphs correct, each within 2 attempts. The two prediction questions and tipping the virtual board in Explore are exploration, not part of the mastery score.
 
@@ -331,7 +331,7 @@ The four graphs, in this order, each with its answer and the feedback for a wron
 | 3 | Motion D | D | Both lines move here. Do they move at the same time, or one after the other? | Both lines rise and fall in a wave, a quarter of a turn apart, because the low edge moves around the board in a circle. |
 | 4 | Motion B | B | Check which line moves. Remember that tilt y is the second line. | Only tilt y moves, and it goes positive, stays there while the board is held, then returns to 0. |
 
-**Provenance:** The sensor rules (range -100 to 100, flat is 0, right edge down is positive for tilt x, nearest edge down is positive for tilt y) are from the sections "Tilt X and Tilt Y" and "Value Range" in this chapter. The motions and graphs are illustrative, computed by the sim and not recorded from a real board. The sim labels them "illustrative".
+**Provenance:** The sensor rules (range -100 to 100, flat is 0, right edge down is positive for tilt x, nearest edge down is positive for tilt y) are from the sections "Tilt and Acceleration" and "Value Range" in this chapter. The motions and graphs are illustrative, computed by the sim and not recorded from a real board. The sim labels them "illustrative".
 
 **Rules:** Each sensor reading is the whole number nearest to 100 × sin(angle), for an angle in degrees, limited to the range -100 to 100. A board lying flat reads 0 on both. A 30 degree tip reads 50 and a 90 degree tip reads 100. In Match the Graph only, a small amount of noise is added to every sample: a whole number from -2 to 2, drawn from a fixed pseudo-random sequence with seed 7, so every learner sees the same four graphs. The graph takes one sample every 100 ms and shows the last 10 seconds, which is 100 samples. In Explore the graph records only while it is running. The Start and Pause control starts and stops it. Moving either angle while it is paused also starts it.
 
@@ -422,6 +422,7 @@ Your robot can feel which way is down, and you can see what it feels. Here is th
 | Read one sensor once | Click a block from Basic Sensors | A reading is one moment in time |
 | Watch a sensor change | `say` inside a `forever` loop | Add a `wait` so the bubble stays readable |
 | Know which way the board leans | `tilt x`, `tilt y` and `tilt z` | Right edge down and nearest edge down are positive, and face up is positive for z |
+| Know how hard the whole board is pushed | `acceleration` | About 100 when still, however you tip it, and higher when shaken |
 | Name a pixel | x (column 1 to 5) and y (row 1 to 5) | x comes first, and y grows downward |
 | Know how big a sensor's numbers can get | Find its value range | Tilt runs from -100 to 100 and light from 0 to about 255 |
 | Draw a sensor as a line | `graph` inside a `forever` loop | The first value is red, the second is green and the third is blue |
