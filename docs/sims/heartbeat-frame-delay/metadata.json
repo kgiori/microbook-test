@@ -1,0 +1,53 @@
+{
+  "title": "Heartbeat Frame-Delay Explorer",
+  "creator": "Kathy Giori",
+  "subject": "Learning MicroBlocks",
+  "description": "Guess how fast a three-frame heart animation beats, then set the three wait times to hit a target of 60, 100 and 150 beats per minute.",
+  "date": "2026-12-29",
+  "educational": {
+    "gradeLevel": [
+      "5-8"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Heartbeat Frame-Delay Explorer",
+    "learningObjectives": [
+      "Use the relationship between three wait times and beats per minute to set the waits so the heartbeat beats at a target rate, within 5 beats per minute."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Chapter 6, Making Pictures Move: frames, wait blocks and the heartbeat script"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 506
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict, explore with sliders, then solve targeted challenges with feedback",
+    "keyQuestions": [
+      "Which wait did you change first to slow the heart down? Does it matter which one?",
+      "Is there a smallest total time the sliders allow? What rate does it give?"
+    ],
+    "commonMisconceptions": [
+      "Only the blank pause matters; all three waits add to the beat.",
+      "A bigger wait number means a faster heart; a longer wait slows the beat.",
+      "Doubling one wait doubles the beats per minute; it does not."
+    ],
+    "assessmentOpportunities": [
+      "Challenges solved: 3 of 3, with up to three attempts each."
+    ]
+  },
+  "chapter": "06-text-timing-loops"
+}

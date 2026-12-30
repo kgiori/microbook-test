@@ -28,7 +28,7 @@ This chapter covers the following 13 concepts from the learning graph:
 
 This chapter builds on concepts from:
 
-- [Chapter 6: Text, Timing and Loops](../06-text-timing-loops/index.md)
+- [Chapter 6: Digital Messaging and Animation (Text, Timing, and Loops)](../06-text-timing-loops/index.md)
 - [Chapter 9: Mapping Values](../09-mapping-values/index.md)
 - [Chapter 13: Counting Loops and Custom Blocks](../13-counting-loops-custom-blocks/index.md)
 

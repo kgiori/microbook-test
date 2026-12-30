@@ -1,12 +1,12 @@
 ---
-title: "Text, Timing and Loops"
+title: "Digital Messaging and Animation (Text, Timing, and Loops)"
 description: "Show letters and scrolling messages on the LED display, time animations with waits, and use repeat and forever loops to build a digital message board and a heartbeat."
 generated_by: claude skill chapter-content-generator
 date: "2026-12-29 19:23:03"
 version: 1.11
 ---
 
-# Text, Timing and Loops
+# Digital Messaging and Animation (Text, Timing, and Loops)
 
 ## Summary
 
@@ -216,7 +216,11 @@ One beat takes 250 + 250 + 300 = 800 ms. A heart's speed is measured in **beats 
 | Jogging | 100, 100, 300 | 500 ms | 120 |
 | Sleeping | 300, 300, 600 | 1200 ms | 50 |
 
-Before you test those numbers, try the explorer below. Move the three sliders and watch the rate change. Then try the three challenges, where it gives you a target rate and you choose the waits.
+Before you test those numbers, try the explorer below. First guess the rate for the heart that is already there, then move the three sliders and watch the rate change. Then try the three challenges, where it gives you a target rate and you choose the waits.
+
+<iframe src="../../sims/heartbeat-frame-delay/main.html" height="510px" width="100%" scrolling="no"></iframe>
+
+[Run the Heartbeat Frame-Delay Explorer MicroSim Fullscreen](../../sims/heartbeat-frame-delay/main.html){ .md-button .md-button--primary }
 
 #### Diagram: Heartbeat Frame-Delay Explorer
 
