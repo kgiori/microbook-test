@@ -1,12 +1,12 @@
 ---
-title: "Sensing Tilt and Graphing Data"
+title: "Your Robot Has Senses"
 description: "Read the micro:bit's sensors, learn how the accelerometer feels gravity, use x and y coordinates on the display and on the board, and graph live sensor values to find their range and read their shape."
 generated_by: claude skill chapter-content-generator
 date: "2026-12-29 21:50:00"
 version: 1.11
 ---
 
-# Sensing Tilt and Graphing Data
+# Your Robot Has Senses
 
 ## Summary
 
@@ -53,7 +53,7 @@ This chapter builds on concepts from:
 
 You have been using a sensor since Chapter 4: every time you pressed button A or B, the board sensed your press. A **sensor** is a part that measures something about the world and reports it to your script. A button can report only two answers, pressed or not pressed. In this chapter your robot senses things that come in many sizes, and each one reports a number. Your micro:bit has several of these sensors built right in, and a few lines of blocks are enough to read them. Here is the plan:
 
-- **Read sensors:** ask the board for its tilt, light level and temperature.
+- **Read sensors:** ask the board for its tilt, acceleration, light level, temperature and magnetic field.
 - **Feel gravity:** find out how a tiny chip knows which way is down.
 - **Use coordinates:** name every pixel on the display, and every direction on the board, with an x and a y.
 - **Find ranges:** discover the lowest and highest number each sensor can report.
@@ -66,17 +66,27 @@ Keep a micro:bit connected to MicroBlocks, and follow along. Boardie can run the
 
 A **sensor reading** is the number a sensor reports at one moment. A reading is like a photograph: it shows how things are right now, and a moment later it may be different. When you click a sensor block, you take one reading. When you put the block in a loop, you take a new one again and again.
 
-The sensor blocks live in the **Basic Sensors library**, a set of blocks that read the sensors built into the board. You met it in Chapter 3: when you connect a micro:bit, MicroBlocks opens Basic Sensors and LED Display for you. If the Basic Sensors blocks are missing, click the **Libraries** button, find **Basic Sensors** and add it, just as you would add any library. The blocks are all reporters, so each one has a rounded shape and hands back a value. The ones this chapter uses are:
+The sensor blocks live in the **Basic Sensors library**, a set of blocks that read the sensors built into the board. You met it in Chapter 3: when you connect a micro:bit, MicroBlocks opens Basic Sensors and LED Display for you. If the Basic Sensors blocks are missing, click the **Libraries** button, find **Basic Sensors** and add it, just as you would add any library. The blocks are all reporters, so each one has a rounded shape and hands back a value. The library has seven reporter blocks, and this chapter explores every one of them:
 
 - `tilt x`, `tilt y` and `tilt z`, which tell you how the board is leaning in three directions
 - `acceleration`, which tells you how hard the whole board is being pushed or pulled
 - `light level`, which tells you how bright it is
 - `temperature (°C)`, which tells you how warm it is, in degrees Celsius
+- `magnetic field`, which tells you how strong a magnetic field is near the board
 
 !!! question "Predict"
     You click `light level` while the board lies on the desk in a bright room. Then you cover the LED display with your hand and click it again. What do you think will happen to the number?
 
 Try it. The display's own LEDs also work as a light sensor, so a hand over the display makes the reading drop. Was your guess right? Now click `temperature (°C)`. The number is close to the temperature of the room, but it comes from inside the chip, so it can be a few degrees off.
+
+The last reporter in the library is `magnetic field`. A **magnetic field** is the invisible region around a magnet where it can push or pull on iron. The block reports how strong that field is where the board sits, with all directions added together, so turning the board does not change it.
+
+Notice what makes this sensor special. Most of the others copy something your own body can do: your skin feels warmth, your eyes see light, and your inner ear feels which way is down. People have no sense for magnetic fields. You can't feel a magnet through your hand, and you can't see the field around it. A sensor lets you detect what your body can't, which is why scientists build instruments. Here your micro:bit becomes an extra sense.
+
+!!! question "Predict"
+    You click `magnetic field` on a desk with no magnet nearby. Do you think the number will be 0? Then you bring a small magnet close to the board. What do you think will happen to the number?
+
+Try it, and bring the magnet in slowly from different sides. Was your guess right? The number is not 0 without a magnet, because the Earth is a giant magnet with a weak field of its own. On the test board it rested near 500. A magnet nearby changes the number, and a strong one held close makes it climb a long way. The numbers differ from board to board, so compare a board with itself. Chapters 10 and 11 come back to this block and use it to build a magnet detector.
 
 Clicking gives one reading at a time. To watch a reading change, use the `say` block in a `forever` loop, as you did with `button A` in Chapter 4. Remember the expansion arrow on `say`: it lets one block show two values at once.
 
@@ -175,7 +185,7 @@ The y numbers on the display grow as you move *down*, and on the board `tilt y` 
 
 Every sensor has a lowest number and a highest number that it can report. The span between them is its **value range**. Knowing the range matters because a number only means something when you know where it sits between the two ends. A tilt of 50 is a strong lean if the range ends at 100, and a tiny lean if the range ends at 1000.
 
-The tilt blocks report numbers from -100 to 100 when you tip the board gently. For `tilt x` and `tilt y`, flat is 0, the far end on the right (or nearest you) is 100, and the far end on the other side is -100. For `tilt z`, face up is 100 and face down is -100. A hard shake can push the numbers past those ends for a moment. The `light level` block covers a different set of numbers, from 0 in complete darkness up to about 255 in bright light, and it never goes below zero. `temperature (°C)` has no fixed ends that matter to you, because it just follows the room: indoors it usually sits between about 15 and 30.
+The tilt blocks report numbers from -100 to 100 when you tip the board gently. For `tilt x` and `tilt y`, flat is 0, the far end on the right (or nearest you) is 100, and the far end on the other side is -100. For `tilt z`, face up is 100 and face down is -100. A hard shake can push the numbers past those ends for a moment. The `light level` block covers a different set of numbers, from 0 in complete darkness up to about 255 in bright light, and it never goes below zero. `temperature (°C)` has no fixed ends that matter to you, because it just follows the room: indoors it usually sits between about 15 and 30. `magnetic field` rests at a number that depends on your board and your room, near 500 on the test board, and it changes when a magnet comes near, so find the highest number you can make with the magnet you have.
 
 !!! question "Predict"
     Which of these three do you think will report the biggest numbers in a normal room: `tilt x`, `light level` or `temperature (°C)`? Which will report the smallest?
@@ -189,6 +199,7 @@ Find out with your own board. Copy this table onto paper and fill it in with the
 | `tilt z` | | | | |
 | `light level` | | | | |
 | `temperature (°C)` | | | | |
+| `magnetic field` | | | | |
 
 !!! mascot-thinking "Range is the ruler"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
@@ -397,21 +408,75 @@ Add a third script yourself: when button B is pressed, use the `clear step count
 
 Was your count close? The `set step threshold` block changes how much movement counts as a step. A smaller number notices smaller movements, so use a smaller number if you are lighter or take smaller steps. Find the number that gives the best count for you.
 
-**Log data.** Scientists collect numbers and study them later. This script graphs `temperature (°C)` and `light level` once a second whenever you press A. Stop it with the red stop button.
+**Log data.** Scientists collect numbers and study them later. Your body can't feel a magnetic field, so this is a job for the board. This script graphs `magnetic field` again and again, with a wait of only 20 milliseconds between readings, so the line comes out smooth. Click the script to start it, and stop it with the red stop button.
 
 <div class="script-figure" markdown="1">
 
-![When button A is pressed, forever: graph temperature and light level, then wait 1000 millisecs](../../img/examples/ch07/log-data.png)
+![A forever loop containing a graph block with magnetic field in its input slot, and a wait 20 millisecs block](../../img/examples/ch07/log-magnetic-field.png)
 
-[Download script](../../img/examples/ch07/log-data.png){ download } and drag the file into MicroBlocks to run it.
+[Download script](../../img/examples/ch07/log-magnetic-field.png){ download } and drag the file into MicroBlocks to run it.
 { .script-hint }
 
 </div>
 
-Place the micro:bit near a window and leave it connected to the computer for a few hours, or overnight. The graph is drawn by the MicroBlocks editor on the computer, so the computer must stay awake and the cable must stay plugged in. Then right-click the Data Graph window and choose **export data to CSV file** to save the numbers so you can study them in a spreadsheet. What were the highest and lowest values? Can you explain every rise and fall?
+!!! question "Predict"
+    You start the script, and then you slowly wave the board over different parts of a laptop. Do you think the line will stay steady, or will it change? Where do you think it will change the most?
+
+Open the Data Graph window and try it. Was your guess right? A run of a few seconds is plenty. You are using the board to find out where a laptop hides magnets and electric parts that you can't see or feel.
+
+Now save the numbers. Right-click the Data Graph window and choose **export data to CSV file**. A **CSV file** is a plain table of numbers, with a comma between the columns, and any spreadsheet can open it. Yours will have one column, because the graph has one line, with one reading on each row.
+
+Here is a sample recorded by the book's author, who waved a micro:bit over different parts of a laptop with this same script. It has 303 readings. You can [download the sample CSV file](../../data/ch07/magnetic-field-laptop.csv){ download } and open it in a spreadsheet to make a chart of your own.
+
+![A line graph of 303 magnetic field readings. The line rests near 500, dips to about 210, climbs to a peak of about 2300, dips slightly, climbs to a tall peak of 4000 near reading 213, and then falls back to about 235.](../../img/chapters/ch07/magnetic-field-laptop.svg)
+
+Read it with the three questions from the Reading a Graph section. The line rests near 500 at first, then wanders down to about 210 before it rises. Then it climbs to about 2300, dips a little, and climbs again to a tall peak of 4000. By the end it has settled near 235.
+
+- When was the board closest to something with a strong magnetic field?
+- The line starts near 500 and ends near 235. What might make the resting number different at the end? Talk it over with a partner.
+- Why might a laptop have magnets inside it? Make a guess, and then look it up.
+
+Now collect your own samples, and go hunting for strong magnetic fields. Waving the board with one hand while you click the script with the other is awkward, so use this script instead. It records for a set time when you press button A, and then it stops by itself.
+
+<div class="script-figure" markdown="1">
+
+![When button A is pressed, repeat 250 times: graph magnetic field, then wait 20 millisecs](../../img/examples/ch07/record-magnetic-field.png)
+
+[Download script](../../img/examples/ch07/record-magnetic-field.png){ download } and drag the file into MicroBlocks to run it.
+{ .script-hint }
+
+</div>
+
+The `repeat` block runs the two blocks inside it 250 times, and each trip takes about 20 milliseconds, so one press records about 5 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
+
+!!! question "Predict"
+    You will test four places: next to a small magnet, close to your laptop, close to a phone speaker, and out in the middle of the room. Put them in order, from the biggest `magnetic field` number to the smallest. Which one are you least sure about?
+
+Press A, hold the board in the first place, and move it slowly while it records. Look at the graph to find the highest number, and write it down in a table like this one.
+
+| Place | Highest `magnetic field` number |
+|-------|---------------------------------|
+| Next to a small magnet | |
+| Close to my laptop | |
+| Close to a phone speaker | |
+| Out in the middle of the room | |
+
+Was your order right? Try other places too, such as a fridge door, a pair of headphones or a toy motor. Which place gave the biggest number of all? Some places only give a big number when the board is in just the right spot, so move the board around slowly and keep the highest number you see.
+
+To log for hours, such as the temperature near a window overnight, put `temperature (°C)` in the `graph` block and raise the wait to 1000 milliseconds. The graph is drawn by the MicroBlocks editor on the computer, so the computer must stay awake and the cable must stay plugged in.
 
 !!! note "Teacher note: where sensors go next"
     Students often ask for a turn signal that lights up when the board tilts left or right, or a night light that switches on in the dark. Both need a decision, so they arrive in Chapter 8 with the `when` condition hat and comparison blocks. Chapter 9 uses the value range to turn a tilt into a position on the display, which gives the Bubble Level. Chapter 10 uses `acceleration` to detect shakes and free fall. Chapter 14 sends sensor readings over radio, which lets a second micro:bit log the data and graph it for the whole class. Chapter 16 adds variables and timers to the step counter, which lets students race each other for the most steps in a minute.
+
+## More Senses Are Coming
+
+The Basic Sensors library is only part of what the board can sense. The micro:bit V2 has more senses of its own, and each one has its own blocks, which you will meet later in the book:
+
+- **Hearing.** A tiny microphone on the front of the board measures how loud it is in the room.
+- **Touch.** The gold logo above the LED display is a touch sensor. It notices the small electrical charge in your finger, so you don't press it, you just touch it. Pins 0, 1 and 2 on the edge connector can sense touch in the same way.
+- **Plug-in parts.** The **edge connector** is the row of gold pins along the bottom of the board. Several of its pins can be attached to external sensors, such as a soil moisture probe, and to external parts that act on the world, such as a motor or a light strip. Chapter 12 shows how to connect them safely.
+
+The microphone and the touch logo are on the micro:bit V2. The original V1 board does not have them.
 
 ## What You Can Do Now
 
@@ -423,6 +488,7 @@ Your robot can feel which way is down, and you can see what it feels. Here is th
 | Watch a sensor change | `say` inside a `forever` loop | Add a `wait` so the bubble stays readable |
 | Know which way the board leans | `tilt x`, `tilt y` and `tilt z` | Right edge down and nearest edge down are positive, and face up is positive for z |
 | Know how hard the whole board is pushed | `acceleration` | About 100 when still, however you tip it, and higher when shaken |
+| Know how strong a magnetic field is near the board | `magnetic field` | Not 0 even with no magnet, because the Earth is a magnet, and it changes as a magnet comes close |
 | Name a pixel | x (column 1 to 5) and y (row 1 to 5) | x comes first, and y grows downward |
 | Know how big a sensor's numbers can get | Find its value range | Tilt runs from -100 to 100 and light from 0 to about 255 |
 | Draw a sensor as a line | `graph` inside a `forever` loop | The first value is red, the second is green and the third is blue |
@@ -434,7 +500,7 @@ Your robot can feel which way is down, and you can see what it feels. Here is th
 
 Before moving on, make sure you can:
 
-- Say what a sensor reading is, and read tilt, light level and temperature with Basic Sensors
+- Say what a sensor reading is, and read every reporter in Basic Sensors: tilt, acceleration, light level, temperature and magnetic field
 - Explain in your own words how gravity lets the accelerometer find out which way is down
 - Say which edge is lowest when `tilt x` or `tilt y` is positive or negative
 - Say what `tilt z` reads face up and face down, and how x, y and z together make up `acceleration`

@@ -86,4 +86,4 @@ A learner has met the objective when all four graphs are matched within two atte
 
 ## References
 
-1. [Chapter 7: Sensing Tilt and Graphing Data](../../chapters/07-sensing-tilt-graphing/index.md), the sections "Tilt and Acceleration" and "Reading a Graph".
+1. [Chapter 7: Your Robot Has Senses](../../chapters/07-sensing-tilt-graphing/index.md), the sections "Tilt and Acceleration" and "Reading a Graph".

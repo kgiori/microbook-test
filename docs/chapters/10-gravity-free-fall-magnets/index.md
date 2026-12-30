@@ -33,7 +33,7 @@ This chapter builds on concepts from:
 - [Chapter 1: Physical Computing and MicroBlocks](../01-physical-computing-microblocks/index.md)
 - [Chapter 3: Getting Set Up](../03-getting-set-up/index.md)
 - [Chapter 4: Blocks, Scripts and Predictions](../04-blocks-scripts-predictions/index.md)
-- [Chapter 7: Sensing Tilt and Graphing Data](../07-sensing-tilt-graphing/index.md)
+- [Chapter 7: Your Robot Has Senses](../07-sensing-tilt-graphing/index.md)
 - [Chapter 8: Decisions and Randomness](../08-decisions-randomness/index.md)
 - [Chapter 9: Mapping Values](../09-mapping-values/index.md)
 

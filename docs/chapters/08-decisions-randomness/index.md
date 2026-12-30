@@ -37,7 +37,7 @@ This chapter builds on concepts from:
 - [Chapter 4: Blocks, Scripts and Predictions](../04-blocks-scripts-predictions/index.md)
 - [Chapter 5: Make a Robot Show Emotions](../05-lighting-up-display/index.md)
 - [Chapter 6: Digital Messaging and Animation](../06-text-timing-loops/index.md)
-- [Chapter 7: Sensing Tilt and Graphing Data](../07-sensing-tilt-graphing/index.md)
+- [Chapter 7: Your Robot Has Senses](../07-sensing-tilt-graphing/index.md)
 
 ---
 
