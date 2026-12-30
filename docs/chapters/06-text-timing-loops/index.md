@@ -52,7 +52,7 @@ This chapter builds on concepts from:
     ![Blocksie waving welcome](../../img/mascot/welcome.png){ class="mascot-admonition-img" }
     Your robot can show a face. In this chapter it learns to spell words, scroll messages and beat like a heart. What do you think will happen when we teach it to keep time?
 
-In Chapter 5 you made faces. This chapter makes them move and talk. Here is the plan:
+In Chapter 5 you made faces. This chapter makes the display more lively with scrolling text and animations. Here is the plan:
 
 - **Show letters:** the display can draw one letter at a time, and it can scroll whole words.
 - **Keep time:** you tell the board how long to wait, in tiny slices of a second.
@@ -88,7 +88,7 @@ Press each button and compare the board with your guess. Button B draws a letter
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     If you type `HELLO` into a `display character` block, the board shows only the `H`, because the block draws just the first character it is given. To show a whole word, use one block per letter (next section) or the `scroll text` block (the section after that).
 
-You already know two ways to start a script. The green **start button** at the top right of the MicroBlocks window runs every `when started` hat block. The **when started hat** is the hat block that runs its script when you click the start button, and also when the board gets power. That is why it is the right hat for a show that should begin the moment the robot wakes up.
+You already know two ways to start a script. Click on it or press the green **start button** at the top right of the MicroBlocks window. Pressing start immediately runs every `when started` hat block and activates all other hat blocks. Use the **when started hat** for all scripts that should run when the board gets power (the moment the robot wakes up).
 
 ## Putting Things in Order
 
@@ -147,40 +147,35 @@ The `500` in each wait block is a **number**: a value you can count with, measur
 | 1500 ms | The script ends, and `Y` stays |
 
 !!! question "Predict"
-    Change all three waits from 500 to 250. How long will the whole show take now? Will it feel twice as fast?
+    Change all three waits from 500 to 250. How long will the whole message take now? Will it feel twice as fast?
 
-Try it. Three waits of 250 ms add up to 750 ms, exactly half of 1500 ms, so the show runs twice as fast. When you know what each number means, you can plan a script on paper and then check it on the board. You have used numbers before: the x and y of `plot` in Chapter 5, and the waits in Chapter 4. Later chapters use numbers for sensor readings, counting and sound pitch, and the idea is always the same: a number is a value you chose, and changing it changes what the board does.
-
-Don't mix up a number with the character that looks like it. In `display character 7`, the 7 is a character, so the board draws the shape of a seven. In `wait 7 millisecs`, the 7 is a number, an amount of time. The same digit can play both roles, and the block it sits in tells you which one.
+Try it. Three waits of 250 ms add up to 750 ms, exactly half of 1500 ms, so the message displays twice as fast. When you know what each number means, you can plan a script on paper and then check it on the board.
 
 ## Scrolling Text
 
-Spelling one letter at a time works for three letters. For a whole name, a message or a countdown, you want the words to slide across the display. The **scroll text** block, also in the LED Display library, slides a text string across the display from right to left. Type your text into the block's slot, and it takes care of every letter and every wait.
+Spelling one letter at a time works for a short word like HEY, with only three letters. For a whole name, a message or a countdown, it's easier to read if the words slide across the display. The **scroll text** block, also in the LED Display library, slides a text string or numbers across the display from right to left. Type your text or drop a reporter block into the block's slot, and it takes care of every character and every wait to make it readable.
 
-The picture below holds three scripts. Button A scrolls `BLOCKSIE`, which you can change to your own name to make a name badge. Button B counts down `3`, `2`, `1` and then scrolls `GO!`. Leave the third script alone for now, because it is a "Finished early?" challenge in a later section.
+The picture below holds one script. When you press button A, the `scroll text` block slides its default message, `HELLO ROSA!`, across the display. You can type your own text over it, such as your name.
 
 !!! question "Predict"
-    How many seconds do you think `BLOCKSIE` will take to scroll all the way across the display? Make a guess, and then press button A and time it with a clock.
+    How many seconds do you think `HELLO ROSA!` will take to scroll all the way across the display? Make a guess, and then press button A and time it with a clock.
 
 <div class="script-figure" markdown="1">
 
-![Three scripts. When button A is pressed, scroll text BLOCKSIE. When button B is pressed, scroll text 3, scroll text 2, scroll text 1, then scroll text GO!. When buttons A+B are pressed, a comment says Bonus version to strive for exactly 3 seconds, then reset timer, scroll text 3 pausing 83 ms, scroll text 2 pausing 83 ms, scroll text 1 pausing 84 ms, say timer and scroll text GO!.](../../img/examples/ch06/scrolling-text.png)
+![When button A is pressed, scroll text HELLO ROSA!.](../../img/examples/ch06/scroll-hello.png)
 
-[Download the three scripts](../../img/examples/ch06/scrolling-text.png){ download } and drag the file into MicroBlocks to run them.
+[Download script](../../img/examples/ch06/scroll-hello.png){ download } and drag the file into MicroBlocks to run it.
 { .script-hint }
 
 </div>
 
-Was your guess close? Notice that button B shows `3`, then `2`, then `1`, then `GO!`, one after another. The `scroll text` block keeps the script waiting until its text has finished crossing the display, so the next block starts only when the last one is done. That is a sequence again.
+Was your guess close? The `scroll text` block keeps the script waiting until its text has finished crossing the display, so the next block starts only when the last one is done. That is a sequence again, and you will use it in the message board project to count down one number after another.
 
 **Scrolling speed** is how fast the text moves. You control it with a number. Click the small arrow at the end of the `scroll text` block, and a `pausing _ ms` input appears. It is the wait, in milliseconds, between one step of the scroll and the next, where each step moves the text one column to the left. If you leave it out, MicroBlocks uses 100 ms. A smaller number means faster scrolling.
 
-You can predict how long a message takes. The text needs six steps for each letter, plus six more steps to leave the display. `BLOCKSIE` has 8 letters, so 6 × 8 + 6 = 54 steps. At 100 ms per step that is 54 × 100 = 5400 ms, about 5.4 seconds. With `pausing 50` it takes half as long, about 2.7 seconds.
+You can predict how long a message takes. The text needs six steps for each letter, plus six more steps to leave the display. `HELLO ROSA!` has 11 characters, because the space and the `!` count too, so 6 × 11 + 6 = 72 steps. At 100 ms per step that is 72 × 100 = 7200 ms, about 7.2 seconds. With `pausing 50` it takes half as long, about 3.6 seconds.
 
-Is a long message taking too long? The **stop scrolling** block, in the same library, ends a scroll early and clears the display.
-
-!!! note "Older scripts"
-    Some older scripts, such as workshop cards from several years ago, use a separate Scrolling library or a `scroll number` block. Today the `scroll text` block in the LED Display library does both jobs: type a number or a word into the same block.
+Is a long message taking too long? Or do you want the board to stop scrolling so it can start doing something else? The **stop scrolling** block, in the same library, ends a scroll early and clears the display.
 
 ## Making Pictures Move
 
@@ -200,11 +195,11 @@ The next picture holds four scripts. The `HEY` script is the one you just built.
 
 </div>
 
-Run both and compare. With 500 ms between frames, the two faces flip slowly, like someone changing their mind. With 100 ms the three frames blend into a pulse. Both scripts use only `display` blocks and waits, so the frame delay is the biggest difference between a slow flip and a quick pulse.
+Try pressing A and B to compare the animation rate. Button A: With 500 ms between frames, the two faces flip slowly, like someone changing their mind. Button B: With 100 ms the three frames blend into a pulse. Both scripts use only `display` blocks and waits, so the frame delay is the biggest difference between a slow flip and a quick pulse.
 
-!!! mascot-tip "Change one number at a time"
+!!! mascot-tip "Changing many wait blocks is cumbersome"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
-    When you tune an animation, change just one wait, run it, and look. If you change three numbers at once you won't know which one made the difference.
+    When you tune an animation that has a lot of frames, it takes time to update each value. That's where the magic of **variables** comes in handy, but we haven't introduced that concept yet. Animation scripts will be a lot easier to update and test once you've learned to use variables.
 
 Now let's build something your robot will use: a heartbeat. One beat is three frames: a small heart, a big heart and a blank display. The `display image` block has both hearts on its menu, called `small heart` and `heart`. Use these waits: 250 ms after the small heart, 250 ms after the big heart, and 300 ms after the blank display. Build it under a `when button A pressed` hat so you can run one beat each time you press A.
 
@@ -294,20 +289,22 @@ The three challenges, in this order:
 
 Change your three waits and run one beat. Run it a few times by pressing A and compare it with your prediction. Was your guess right? If it surprised you, check the total: 100 + 100 + 300 = 500 ms, so 60,000 ÷ 500 = 120 beats per minute. A shorter total means a faster heart.
 
-## Loops: Say It Once
+## Loops: Define Once and Repeat
 
 One beat is nice, but a heart beats over and over. To make ten beats, you could copy the six heartbeat blocks ten times. That is **code duplication**: the same blocks copied again and again. It works, but it makes a long script of 60 blocks that is hard to read. It is also hard to change. To speed up the heart, you would have to edit 20 waits of 250 ms by hand, and a single missed number would make one beat different.
 
 !!! mascot-encourage "Loops feel strange at first"
     ![Blocksie encouraging](../../img/mascot/encouraging.png){ class="mascot-admonition-img" }
-    Loops are one of the biggest ideas in programming, and it is normal if the first one feels odd. You already used a `forever` loop in Chapter 4, so you know more than you think. Build each loop with a `wait` inside it, and watch it run once before you add more.
+    Loops are one of the biggest ideas in programming, and it is normal if the first one feels odd. You already used a `forever` loop in Chapter 4, so you know more than you think. For display animations, build each loop with at least one `wait` inside it and watch it run. Continue to build the script inside the loop and test as you go.
 
-A **loop** is a set of blocks that the board runs over and over. A loop lets you say it once and repeat it. There are two kinds in this chapter, and both are in the **Control** category.
+A **loop** is a set of blocks that the board runs over and over. A loop lets you write it once and repeat it. The `forever` and `repeat` loops introduced in this chapter are in the **Control** category. The Control category holds all blocks that can loop.
 
-A **repeat loop** runs the blocks inside it a number of times and then moves on. You type the number into the block. You have already seen one: the pulse on button B in the last picture is one `repeat 10` block with three frames inside it. That is 6 blocks inside, not 60. This heartbeat does the same job for ten beats.
+Unlike a `forever` loop that never stops, a **repeat loop** runs the blocks inside it a number of times and then moves on. You type the number into the block. You have already seen one example: the pulse animation on button B in the previous picture had one `repeat 10` block with three frames (6 blocks) inside it. Without the repeat loop the script would have required 60 blocks. 
+
+The following heartbeat example also leverages the `repeat` loop.
 
 !!! question "Predict"
-    After you press A, how many beats will you see? How long will the heart keep beating before it stops by itself?
+    After you press A, how many beats will you see? How much time will the heart beat before it stops?
 
 <div class="script-figure" markdown="1">
 
@@ -340,7 +337,7 @@ The heart beats until you click the red stop button. A robot running from a batt
 |---|-------------|--------------|
 | How many times? | The number you type | Until you stop it or the power goes off |
 | Stops by itself? | Yes | No |
-| Good for | A show with a known length, such as 10 beats or 3 flashes | Something that should always happen, such as a heartbeat |
+| Good for | Animating for a finite time, such as 10 jumping jacks | Something that should always happen, such as a heartbeat |
 
 !!! mascot-thinking "Count or keep going"
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
@@ -356,7 +353,16 @@ The **digital message board project** turns your micro:bit into a sign that show
 | Button B | | |
 | Buttons A+B | | |
 
-Here are some ideas. Button A can scroll your name, so the micro:bit becomes a name badge. Button B can count down `3`, `2`, `1`, `GO!` to start a game. Buttons A+B can scroll something for the whole class, such as `QUIET PLEASE`. The picture in the Scrolling Text section is a starting point: download it, change the text, and add your own scripts.
+Here are some ideas. Button A can scroll your name, so the micro:bit becomes a name badge. Button B can count down `3`, `2`, `1`, `GO!` to start a game. Buttons A+B can scroll something for the whole class, such as `QUIET PLEASE`. The picture below has one script for each of those ideas. It is a starting point: download it, change the text, and add your own scripts.
+
+<div class="script-figure" markdown="1">
+
+![Three scripts. When button A is pressed, scroll text BLOCKSIE. When button B is pressed, scroll text 3, scroll text 2, scroll text 1, then scroll text GO!. When buttons A+B are pressed, scroll text QUIET PLEASE.](../../img/examples/ch06/message-board.png)
+
+[Download the three scripts](../../img/examples/ch06/message-board.png){ download } and drag the file into MicroBlocks to run them.
+{ .script-hint }
+
+</div>
 
 To build each message, repeat these steps for each button choice in your plan:
 
@@ -369,7 +375,12 @@ To build each message, repeat these steps for each button choice in your plan:
 
 Press the buttons and time each message. Was your math close? If a message is too slow for the classroom, lower the pausing number.
 
-Finished early? Make the countdown take exactly 3 seconds. The third script in the scrolling picture is one answer, but try to build your own first. Here is how to start. A one-digit number such as `3` needs 12 steps to cross the display, so the three numbers need 36 steps in all. Use `reset timer` before the countdown and a `say` block with `timer` after it, which shows how many milliseconds have passed. Adjust the `pausing` numbers until the bubble says a number close to 3000. (You'll meet the `timer` block properly in Chapter 16. For now, think of it as a stopwatch.)
+Finished early? Make the countdown take exactly 3 seconds. Start from the countdown on button B in the picture above, and try to build your own version first. Here is how to start. A one-digit number such as `3` needs 12 steps to cross the display, so the three numbers need 36 steps in all. Use `reset timer` before the countdown and a `say` block with `timer` after it, which shows how many milliseconds have passed. Adjust the `pausing` numbers until the bubble says a number close to 3000. (You'll meet the `timer` block properly in Chapter 16. For now, think of it as a stopwatch.)
+
+??? tip "One answer: try your own first"
+    ![When button B is pressed, a comment says Bonus version to strive for exactly 3 seconds, then reset timer, scroll text 3 pausing 83 ms, scroll text 2 pausing 83 ms, scroll text 1 pausing 84 ms, say timer and scroll text GO!.](../../img/examples/ch06/countdown-3-seconds.png)
+
+    [Download script](../../img/examples/ch06/countdown-3-seconds.png){ download } and drag the file into MicroBlocks to run it.
 
 !!! note "Teacher note: where message boards go next"
     Students often add their own ideas: a door sign that says `KNOCK`, a countdown that starts a game, or a message for the next class. Chapters 7 and 8 add tilt and random choices, which lead to a Magic 8-Ball that scrolls a random answer. In [Chapter 14](../14-lists-messages-radio/index.md), a message from one micro:bit can appear on a second micro:bit attached to a larger LED display that the whole class can see.
