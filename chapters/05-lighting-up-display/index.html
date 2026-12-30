@@ -668,10 +668,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#going-unplugged" class="md-nav__link">
+  <a href="#going-unplugged-autonomous-mode" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Going Unplugged
+        Going Unplugged (Autonomous Mode)
       
     </span>
   </a>
@@ -1398,10 +1398,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#going-unplugged" class="md-nav__link">
+  <a href="#going-unplugged-autonomous-mode" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Going Unplugged
+        Going Unplugged (Autonomous Mode)
       
     </span>
   </a>
@@ -1628,10 +1628,10 @@ The display doesn't know it is showing a face. It only knows which of its 25 lig
 </div>
 <h2 id="faces-from-the-led-display-library">Faces from the LED Display Library<a class="headerlink" href="#faces-from-the-led-display-library" title="Permanent link">&para;</a></h2>
 <p>Clicking squares is great when you want your own design, but there is a quicker way when you want a classic face. The <strong>LED Display library</strong> is the set of blocks for drawing on the display. It is one of the two libraries MicroBlocks opens for you when you connect a micro:bit. <strong>Drawing an image</strong> means putting a whole picture on the display with one block. The <code>display</code> block does it by clicking squares. The <strong>display image</strong> block does it from a drop-down menu of ready-made pictures.</p>
-<p>The menu holds hearts, a house, a duck and more, and it includes nine faces: <code>happy</code>, <code>sad</code>, <code>confused</code>, <code>angry</code>, <code>asleep</code>, <code>surprised</code>, <code>silly</code>, <code>fabulous</code> and <code>meh</code>. Click the small arrow at the end of the <code>display image</code> block and two more inputs appear, <code>x</code> and <code>y</code>. They shift where the picture is drawn, and you don't need them in this chapter.</p>
+<p>The menu holds hearts, a house, a duck and more, and it includes nine faces: <code>happy</code>, <code>sad</code>, <code>confused</code>, <code>angry</code>, <code>asleep</code>, <code>surprised</code>, <code>silly</code>, <code>fabulous</code> and <code>meh</code>. Click the small arrow at the end of the <code>display image</code> block and two more inputs appear, <code>x</code> and <code>y</code>. They shift where the picture is drawn. That helps if your display is larger than 5x5 or you want to animate an image, but you don't need them in this chapter.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
-<p>Drag a <code>display image</code> block into the scripting area and choose <code>surprised</code>. Which LEDs do you think will be on? Does a surprised face need a round mouth or a straight one?</p>
+<p>Drag a <code>display image</code> block into the scripting area and choose <code>surprised</code>. Draw what you expect it to look like before you run it. Does a surprised face need a round mouth or a flat one?</p>
 </div>
 <p>Click the block and compare the board with your guess. Then try the other faces on the menu. Which one would your robot use when something goes wrong?</p>
 <p>Now let's customize a ready-made face. You used <code>plot</code> to add a nose to the smiley. Its opposite is the <strong>unplot</strong> block, which turns one LED off. Put it <em>under</em> a <code>display image</code> block, so the face is drawn first and then changed.</p>
@@ -1649,7 +1649,7 @@ You don't need a hat block to try out a small stack. Click anywhere on the stack
 </div>
 <div class="admonition note">
 <p class="admonition-title">Boards with a screen</p>
-<p>Some boards have a color TFT or OLED screen instead of 25 LEDs. Boardie works the same way: it shows the 5x5 picture on your computer screen. The LED Display library can draw the same 5x5 pictures on those screens, so everything in this chapter still works. You can keep drawing with 5x5 faces for now, and come back to the screen's extra abilities later.</p>
+<p>Some boards have a TFT or OLED screen instead of 25 LEDs. Boardie, the virtual board, shows the 5x5 picture on your computer screen. The LED Display library works the same way on real TFT and OLED screens, so it "just works". You can keep drawing with 5x5 faces for now, and come back to the screen's extra abilities later.</p>
 </div>
 <h2 id="three-buttons-three-feelings">Three Buttons, Three Feelings<a class="headerlink" href="#three-buttons-three-feelings" title="Permanent link">&para;</a></h2>
 <p>A <strong>button press</strong> is the moment a finger pushes a button down. Your micro:bit has <strong>buttons A and B</strong> on its front, one on each side of the display. In Chapter 4 you learned that a hat block starts a script when something happens. The <strong>when button pressed</strong> hat block waits for a button press, and then runs the script under it once. Its drop-down menu has three choices: <strong>A</strong>, <strong>B</strong> and <strong>A+B</strong>, which means both buttons pressed together. Boardie has all three choices too.</p>
@@ -1704,9 +1704,9 @@ You don't need a hat block to try out a small stack. Click anywhere on the stack
 Think of your robot as a little event machine. Nothing happens until a button press says "now", and then the matching script runs. All three scripts wait at the same time, just like the two blinkers in Chapter 4.</p>
 </div>
 <p>Finished early? Show your robot to a partner without telling them the feelings. Can your partner guess each feeling from the face alone? If one is hard to guess, change a few squares or choose a different menu face, and let them guess again.</p>
-<h2 id="going-unplugged">Going Unplugged<a class="headerlink" href="#going-unplugged" title="Permanent link">&para;</a></h2>
-<p>A robot that is stuck to your laptop by a cable can't go anywhere, so now let's cut the cord. In <a href="../01-physical-computing-microblocks/#autonomous-programs">Chapter 1</a> you learned that MicroBlocks stores your program on the board itself as you write it. That is why the program keeps running when the board is unplugged from the computer. This is called <strong>unplugged operation</strong>: the board runs your scripts on its own, with no MicroBlocks window open.</p>
-<p>All that the board needs is power. A <strong>battery</strong> is a stored supply of electrical energy. A <strong>battery pack</strong> is a plastic holder that holds one or more batteries and has wires with a plug on the end. <strong>Battery pack power</strong> means the board gets its electricity from that pack instead of from the computer. The micro:bit has a small white socket called the battery connector, and a battery pack plugs into it. The plug is shaped to fit only one way, so don't force it.</p>
+<h2 id="going-unplugged-autonomous-mode">Going Unplugged (Autonomous Mode)<a class="headerlink" href="#going-unplugged-autonomous-mode" title="Permanent link">&para;</a></h2>
+<p>A robot that is stuck to your laptop by a cable can't go anywhere, so now let's cut the cord. In <a href="../01-physical-computing-microblocks/#autonomous-programs">Chapter 1</a> you learned that MicroBlocks stores and executes your program on the board itself as you write it. That is why the program keeps running when the board is disconnected from the computer. This is called <strong>unplugged operation</strong>, or <strong>autonomous mode</strong>: the board runs your scripts on its own, with no MicroBlocks window controlling it.</p>
+<p>The board still needs power. A <strong>battery</strong> is a stored supply of electrical energy. A <strong>battery pack</strong> is a plastic holder that holds one or more batteries and has wires with a plug on the end. <strong>Battery pack power</strong> means the board gets its electricity from that pack instead of from the computer. The micro:bit has a small white socket called the battery connector, and a battery pack plugs into it. The plug is shaped to fit only one way, so don't force it.</p>
 <p>You can power the board in several ways, and your scripts work the same way with all of them.</p>
 <table>
 <thead>
@@ -1720,12 +1720,12 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 <tr>
 <td>Two AAA batteries in a holder</td>
 <td>White JST plug into the battery connector</td>
-<td>The most common choice for a robot</td>
+<td>The most common choice for just a micro:bit</td>
 </tr>
 <tr>
 <td>An extension board with its own battery holder</td>
-<td>The batteries power the micro:bit through the board</td>
-<td>Examples are the Elecfreaks ring:bit, which holds three AAA batteries, and boards that hold four</td>
+<td>The batteries power the micro:bit through the board (pins 3V and GND)</td>
+<td>Examples: Elecfreaks ring:bit (three AAA batteries) and Keyestudio mini servo expansion shield (four AAA batteries)</td>
 </tr>
 <tr>
 <td>A rechargeable LiPo pack</td>
@@ -1733,8 +1733,8 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 <td>You can recharge it, but its thin wires break easily, so handle it gently</td>
 </tr>
 <tr>
-<td>Other AA or AAA battery holders</td>
-<td>White JST plug into the battery connector</td>
+<td>Other battery holders and shields</td>
+<td>White JST plug or connection to 3V and GND</td>
 <td>Several sizes exist</td>
 </tr>
 <tr>
@@ -1749,9 +1749,8 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 </tr>
 </tbody>
 </table>
-<p>You don't need more about voltage than this: the board is designed to run on 3.3 volts from a battery pack or 5 volts from a USB cable. Two AAA batteries give about 3 volts, which is just right. If you need a reminder of what a volt is, look at the water-pipe picture in <a href="../01-physical-computing-microblocks/#electricity">Chapter 1</a>.</p>
-<p>More advanced makers sometimes connect a 3-volt battery holder straight to the pins marked <strong>3V</strong> and <strong>GND</strong>. That works too, but the white plug is easier to get right, so use the plug when you can.</p>
-<p>Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Push the white plug into the white socket marked <strong>BATTERY</strong> on the board. A cardboard holder like the one in the photos can keep the pack attached to the back of the board, with the buttons poking through the holes.</p>
+<p>The board is designed to run on 3.3 volts from a battery pack or 5 volts from a USB cable. Two AAA batteries give about 3 volts, which is just right for the micro:bit board. If you need a reminder of what a volt is, look at the water-pipe picture in <a href="../01-physical-computing-microblocks/#electricity">Chapter 1</a>.</p>
+<p>Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Push the white plug into the white socket marked <strong>BATTERY</strong> on the board. A cardboard holder like the one in the photos can keep the pack attached to the back of the board. The cardboard wraps around to the front, with the buttons poking through its holes.</p>
 <div class="photo-row">
 <figure>
 <p><img alt="A black battery pack for two AAA batteries with a red wire and a black wire ending in a small white plug." src="../../img/chapters/ch05/battery-pack-2xaaa.jpg" /></p>
@@ -1767,7 +1766,7 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 </figure>
 </div>
 <p>The pictured board is not plugged into a computer at all. Its robot face comes from the battery alone.</p>
-<p>A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. Some boards hold three AAA batteries, like the <a href="https://shop.elecfreaks.com/products/elecfreaks-micro-bit-ring-bit-v2">Elecfreaks <strong>ring:bit 2</strong></a> or the <a href="https://www.keyestudio.com/products/keyestudio-micro-bit-mini-servo-shield-with-battery-holder-for-microbit-robot-carno-micro-bit-board">Keyestudio mini servo shield</a>, and some hold four, like the black board in the photos. Many add connectors for servo motors and RGB lights. Makers change their products often, so if you can't find the exact board in the photos, look for a similar micro:bit shield with a battery holder.</p>
+<p>A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. Some boards hold three AAA batteries, like the <a href="https://shop.elecfreaks.com/products/elecfreaks-micro-bit-ring-bit-v2">Elecfreaks <strong>ring:bit 2</strong></a>, and some hold four AAA batteries, like the <a href="https://www.keyestudio.com/products/ks4042-foxbit-mini-3-channel-servo-expansion-board-compatible-with-microbit">Keyestudio mini servo expansion shield</a>. Many add connectors for servo motors and RGB lights. The shield holds more batteries because the add-on components, especially servos, draw more power than the micro:bit. You don't need the exact products in the photos. Look for a micro:bit-compatible shield with a battery holder.</p>
 <p>A third option is a <strong>LiPo</strong> (lithium polymer) pack, which you can recharge instead of replacing the batteries. Some LiPo packs come with the same white plug, so they connect to the battery socket just like the AAA pack. The pack in the photos is marked 3.7V 500mAh. Its thin wires are the weak spot: they can snap off where they leave the pack, so handle the pack gently and don't tug on the cable.</p>
 <p>The photos below show all four options together. Each one powers a micro:bit that shows the same happy face.</p>
 <figure class="photo-wide">
@@ -1787,14 +1786,16 @@ Think of your robot as a little event machine. Nothing happens until a button pr
 <p><img alt="Blocksie warning" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
 A USB power bank made for charging phones will power the micro:bit for a moment and then turn itself off, because the board uses so little electricity that the power bank thinks nothing is connected. Use a battery pack or a plain USB wall adapter instead.</p>
 </div>
-<p>Now let's give the robot a face the moment it wakes up. Every <code>when started</code> hat runs when the board gets power, so a <code>when started</code> script is the right way to set the first face. A sleeping robot is one idea, shown here with the <code>asleep</code> face. Choose whatever first face suits your robot.</p>
+<p>Now let's give the robot a face the moment it wakes up. Every <code>when started</code> hat runs when the board gets power, so use a <code>when started</code> hat to set the first face. A sleeping robot is one idea, shown here with the <code>asleep</code> face. Choose whatever first face suits your robot.</p>
+<div class="script-figure">
 <p><img alt="When started, display image asleep" src="../../img/examples/ch05/robot-wakes-up.png" /></p>
-<p><a download="download" href="../../img/examples/ch05/robot-wakes-up.png">Download this script</a>, then drag the file into MicroBlocks to try it.</p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch05/robot-wakes-up.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
+</div>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>With this script and your three button scripts on the board, you unplug the USB cable and plug in a battery pack. What will the display show? What do you have to do to change the face?</p>
 </div>
-<p>Try it on a real board. The sleeping face appears as soon as the batteries are connected, and the buttons still wake the robot up with a feeling. If your face doesn't appear, check that the white plug is pushed all the way in and that the batteries are fresh. Boardie doesn't need power, so on Boardie click the green start button to see the first face.</p>
+<p>Try it on a real board. The sleeping face appears shortly after the batteries are connected (the board's three-letter name will scroll across the display first). The buttons still wake up the robot to show how it is feeling. If the LEDs don't light up, check that the white plug is pushed all the way in and that the batteries are fresh. If your script runs on Boardie but not the micro:bit, try a neighbor's battery pack to rule out a hardware problem.</p>
 <h2 id="put-the-face-on-a-robot">Put the Face on a Robot<a class="headerlink" href="#put-the-face-on-a-robot" title="Permanent link">&para;</a></h2>
 <p>Your <strong>robot face emotions project</strong> is now complete: three feelings that you chose, one for each button choice, and a program that starts on its own. It is one element of the larger <strong>Make a Robot project</strong>, where students give the face a body. They attach the micro:bit and battery pack to a robot made from cardboard and craft materials, and then use the buttons to let the robot show how it feels. Building the robot body is outside the scope of this book, but the photos below show how much fun it is.</p>
 <p>A few things to keep in mind when you attach the board:</p>
@@ -1808,7 +1809,7 @@ A USB power bank made for charging phones will power the micro:bit for a moment 
 <p>The workshop robots were made from colored paper, cardboard, pipe cleaners, tape, scissors, markers, and felt or other fabrics. Any scrap material works. Ask students to name their robot and to decide which three feelings it will show before they start building.</p>
 </div>
 <h2 id="robots-made-at-a-workshop">Robots Made at a Workshop<a class="headerlink" href="#robots-made-at-a-workshop" title="Permanent link">&para;</a></h2>
-<p>Students at a workshop turned a micro:bit, a battery pack and craft supplies into robots, and each robot uses the LED display as its face. Building the robot body is outside this book, but the photos show how much fun it is.</p>
+<p>Students at a workshop turned a micro:bit, a battery pack and craft supplies into robots, and each robot uses the LED display as its face. Let students build the whole robot from craft materials. You'll see how creative they can be!</p>
 <div class="scrapbook">
 <p><img alt="A robot made from a box wrapped in brown paper, with a pencil-drawn astronaut, a black pipe-cleaner antenna, and a micro:bit whose LED display glows through a cut-out window" src="../../img/chapters/ch05/01-brown-paper-astronaut-robot.jpg" /></p>
 <p><img alt="A yellow box robot named Wall-E with a drawn face, brown-and-black pipe-cleaner antennae, and a micro:bit on top with a battery pack wire and a face on its LED display" src="../../img/chapters/ch05/04-wall-e-yellow-box-robot.jpg" /></p>
