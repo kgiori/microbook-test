@@ -82,10 +82,10 @@ When a block needs to name one LED, MicroBlocks uses two numbers, **x** and **y*
 
 Clicking squares is great when you want your own design, but there is a quicker way when you want a classic face. The **LED Display library** is the set of blocks for drawing on the display. It is one of the two libraries MicroBlocks opens for you when you connect a micro:bit. **Drawing an image** means putting a whole picture on the display with one block. The `display` block does it by clicking squares. The **display image** block does it from a drop-down menu of ready-made pictures.
 
-The menu holds hearts, a house, a duck and more, and it includes nine faces: `happy`, `sad`, `confused`, `angry`, `asleep`, `surprised`, `silly`, `fabulous` and `meh`. Click the small arrow at the end of the `display image` block and two more inputs appear, `x` and `y`. They shift where the picture is drawn, and you don't need them in this chapter.
+The menu holds hearts, a house, a duck and more, and it includes nine faces: `happy`, `sad`, `confused`, `angry`, `asleep`, `surprised`, `silly`, `fabulous` and `meh`. Click the small arrow at the end of the `display image` block and two more inputs appear, `x` and `y`. They shift where the picture is drawn. That helps if your display is larger than 5x5 or you want to animate an image, but you don't need them in this chapter.
 
 !!! question "Predict"
-    Drag a `display image` block into the scripting area and choose `surprised`. Which LEDs do you think will be on? Does a surprised face need a round mouth or a straight one?
+    Drag a `display image` block into the scripting area and choose `surprised`. Draw what you expect it to look like before you run it. Does a surprised face need a round mouth or a flat one?
 
 Click the block and compare the board with your guess. Then try the other faces on the menu. Which one would your robot use when something goes wrong?
 
@@ -105,7 +105,7 @@ To wipe the display completely, use the **clear display** block, which turns all
     You don't need a hat block to try out a small stack. Click anywhere on the stack and MicroBlocks runs it from top to bottom, so you can test a face before you build the rest of your robot.
 
 !!! note "Boards with a screen"
-    Some boards have a color TFT or OLED screen instead of 25 LEDs. Boardie works the same way: it shows the 5x5 picture on your computer screen. The LED Display library can draw the same 5x5 pictures on those screens, so everything in this chapter still works. You can keep drawing with 5x5 faces for now, and come back to the screen's extra abilities later.
+    Some boards have a TFT or OLED screen instead of 25 LEDs. Boardie, the virtual board, shows the 5x5 picture on your computer screen. The LED Display library works the same way on real TFT and OLED screens, so it "just works". You can keep drawing with 5x5 faces for now, and come back to the screen's extra abilities later.
 
 ## Three Buttons, Three Feelings
 
@@ -151,28 +151,26 @@ If the face for A flashes before the face for A+B, you pressed A a tiny moment b
 
 Finished early? Show your robot to a partner without telling them the feelings. Can your partner guess each feeling from the face alone? If one is hard to guess, change a few squares or choose a different menu face, and let them guess again.
 
-## Going Unplugged
+## Going Unplugged (Autonomous Mode)
 
-A robot that is stuck to your laptop by a cable can't go anywhere, so now let's cut the cord. In [Chapter 1](../01-physical-computing-microblocks/index.md#autonomous-programs) you learned that MicroBlocks stores your program on the board itself as you write it. That is why the program keeps running when the board is unplugged from the computer. This is called **unplugged operation**: the board runs your scripts on its own, with no MicroBlocks window open.
+A robot that is stuck to your laptop by a cable can't go anywhere, so now let's cut the cord. In [Chapter 1](../01-physical-computing-microblocks/index.md#autonomous-programs) you learned that MicroBlocks stores and executes your program on the board itself as you write it. That is why the program keeps running when the board is disconnected from the computer. This is called **unplugged operation**, or **autonomous mode**: the board runs your scripts on its own, with no MicroBlocks window controlling it.
 
-All that the board needs is power. A **battery** is a stored supply of electrical energy. A **battery pack** is a plastic holder that holds one or more batteries and has wires with a plug on the end. **Battery pack power** means the board gets its electricity from that pack instead of from the computer. The micro:bit has a small white socket called the battery connector, and a battery pack plugs into it. The plug is shaped to fit only one way, so don't force it.
+The board still needs power. A **battery** is a stored supply of electrical energy. A **battery pack** is a plastic holder that holds one or more batteries and has wires with a plug on the end. **Battery pack power** means the board gets its electricity from that pack instead of from the computer. The micro:bit has a small white socket called the battery connector, and a battery pack plugs into it. The plug is shaped to fit only one way, so don't force it.
 
 You can power the board in several ways, and your scripts work the same way with all of them.
 
 | Power source | How it connects | Notes |
 |--------------|-----------------|-------|
-| Two AAA batteries in a holder | White JST plug into the battery connector | The most common choice for a robot |
-| An extension board with its own battery holder | The batteries power the micro:bit through the board | Examples are the Elecfreaks ring:bit, which holds three AAA batteries, and boards that hold four |
+| Two AAA batteries in a holder | White JST plug into the battery connector | The most common choice for just a micro:bit |
+| An extension board with its own battery holder | The batteries power the micro:bit through the board (pins 3V and GND) | Examples: Elecfreaks ring:bit (three AAA batteries) and Keyestudio mini servo expansion shield (four AAA batteries) |
 | A rechargeable LiPo pack | White JST plug into the battery connector | You can recharge it, but its thin wires break easily, so handle it gently |
-| Other AA or AAA battery holders | White JST plug into the battery connector | Several sizes exist |
+| Other battery holders and shields | White JST plug or connection to 3V and GND | Several sizes exist |
 | USB cable to a laptop | USB port on the board | Works even if MicroBlocks isn't open |
 | USB cable to a wall power adapter | USB port on the board | A USB wall adapter works |
 
-You don't need more about voltage than this: the board is designed to run on 3.3 volts from a battery pack or 5 volts from a USB cable. Two AAA batteries give about 3 volts, which is just right. If you need a reminder of what a volt is, look at the water-pipe picture in [Chapter 1](../01-physical-computing-microblocks/index.md#electricity).
+The board is designed to run on 3.3 volts from a battery pack or 5 volts from a USB cable. Two AAA batteries give about 3 volts, which is just right for the micro:bit board. If you need a reminder of what a volt is, look at the water-pipe picture in [Chapter 1](../01-physical-computing-microblocks/index.md#electricity).
 
-More advanced makers sometimes connect a 3-volt battery holder straight to the pins marked **3V** and **GND**. That works too, but the white plug is easier to get right, so use the plug when you can.
-
-Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Push the white plug into the white socket marked **BATTERY** on the board. A cardboard holder like the one in the photos can keep the pack attached to the back of the board, with the buttons poking through the holes.
+Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Push the white plug into the white socket marked **BATTERY** on the board. A cardboard holder like the one in the photos can keep the pack attached to the back of the board. The cardboard wraps around to the front, with the buttons poking through its holes.
 
 <div class="photo-row" markdown="1">
 
@@ -195,7 +193,7 @@ Here is what a 2xAAA battery pack looks like by itself, and then plugged in. Pus
 
 The pictured board is not plugged into a computer at all. Its robot face comes from the battery alone.
 
-A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. Some boards hold three AAA batteries, like the [Elecfreaks **ring:bit 2**](https://shop.elecfreaks.com/products/elecfreaks-micro-bit-ring-bit-v2) or the [Keyestudio mini servo shield](https://www.keyestudio.com/products/keyestudio-micro-bit-mini-servo-shield-with-battery-holder-for-microbit-robot-carno-micro-bit-board), and some hold four, like the black board in the photos. Many add connectors for servo motors and RGB lights. Makers change their products often, so if you can't find the exact board in the photos, look for a similar micro:bit shield with a battery holder.
+A second option is an extension board with a battery holder built in. The micro:bit screws onto the front of the board. Some boards hold three AAA batteries, like the [Elecfreaks **ring:bit 2**](https://shop.elecfreaks.com/products/elecfreaks-micro-bit-ring-bit-v2), and some hold four AAA batteries, like the [Keyestudio mini servo expansion shield](https://www.keyestudio.com/products/ks4042-foxbit-mini-3-channel-servo-expansion-board-compatible-with-microbit). Many add connectors for servo motors and RGB lights. The shield holds more batteries because the add-on components, especially servos, draw more power than the micro:bit. You don't need the exact products in the photos. Look for a micro:bit-compatible shield with a battery holder.
 
 A third option is a **LiPo** (lithium polymer) pack, which you can recharge instead of replacing the batteries. Some LiPo packs come with the same white plug, so they connect to the battery socket just like the AAA pack. The pack in the photos is marked 3.7V 500mAh. Its thin wires are the weak spot: they can snap off where they leave the pack, so handle the pack gently and don't tug on the cable.
 
@@ -218,16 +216,21 @@ The photos below show all four options together. Each one powers a micro:bit tha
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     A USB power bank made for charging phones will power the micro:bit for a moment and then turn itself off, because the board uses so little electricity that the power bank thinks nothing is connected. Use a battery pack or a plain USB wall adapter instead.
 
-Now let's give the robot a face the moment it wakes up. Every `when started` hat runs when the board gets power, so a `when started` script is the right way to set the first face. A sleeping robot is one idea, shown here with the `asleep` face. Choose whatever first face suits your robot.
+Now let's give the robot a face the moment it wakes up. Every `when started` hat runs when the board gets power, so use a `when started` hat to set the first face. A sleeping robot is one idea, shown here with the `asleep` face. Choose whatever first face suits your robot.
+
+<div class="script-figure" markdown="1">
 
 ![When started, display image asleep](../../img/examples/ch05/robot-wakes-up.png)
 
-[Download this script](../../img/examples/ch05/robot-wakes-up.png){ download }, then drag the file into MicroBlocks to try it.
+[Download script](../../img/examples/ch05/robot-wakes-up.png){ download } and drag the file into MicroBlocks to run it.
+{ .script-hint }
+
+</div>
 
 !!! question "Predict"
     With this script and your three button scripts on the board, you unplug the USB cable and plug in a battery pack. What will the display show? What do you have to do to change the face?
 
-Try it on a real board. The sleeping face appears as soon as the batteries are connected, and the buttons still wake the robot up with a feeling. If your face doesn't appear, check that the white plug is pushed all the way in and that the batteries are fresh. Boardie doesn't need power, so on Boardie click the green start button to see the first face.
+Try it on a real board. The sleeping face appears shortly after the batteries are connected (the board's three-letter name will scroll across the display first). The buttons still wake up the robot to show how it is feeling. If the LEDs don't light up, check that the white plug is pushed all the way in and that the batteries are fresh. If your script runs on Boardie but not the micro:bit, try a neighbor's battery pack to rule out a hardware problem.
 
 ## Put the Face on a Robot
 
@@ -244,7 +247,7 @@ A few things to keep in mind when you attach the board:
 
 ## Robots Made at a Workshop
 
-Students at a workshop turned a micro:bit, a battery pack and craft supplies into robots, and each robot uses the LED display as its face. Building the robot body is outside this book, but the photos show how much fun it is.
+Students at a workshop turned a micro:bit, a battery pack and craft supplies into robots, and each robot uses the LED display as its face. Let students build the whole robot from craft materials. You'll see how creative they can be!
 
 <div class="scrapbook" markdown="1">
 
