@@ -76,6 +76,7 @@ nav:
       - Block Shape Sorter: sims/block-shape-sorter/index.md
       - Syntax Error Hunt: sims/syntax-error-hunt/index.md
       - Heartbeat Frame-Delay Explorer: sims/heartbeat-frame-delay/index.md
+      - Tilt and Graph Explorer: sims/tilt-graph-explorer/index.md
 
   - License: license.md
   - Contact: contact.md
