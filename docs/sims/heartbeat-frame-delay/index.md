@@ -84,4 +84,4 @@ A learner has met the objective when all three challenges are solved within thre
 
 ## References
 
-1. [Chapter 6: Digital Messaging and Animation (Text, Timing, and Loops)](../../chapters/06-text-timing-loops/index.md), the section "Making Pictures Move".
+1. [Chapter 6: Digital Messaging and Animation](../../chapters/06-text-timing-loops/index.md), the section "Making Pictures Move".

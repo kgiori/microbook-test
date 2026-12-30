@@ -33,7 +33,7 @@ This chapter builds on concepts from:
 
 - [Chapter 1: Physical Computing and MicroBlocks](../01-physical-computing-microblocks/index.md)
 - [Chapter 3: Getting Set Up](../03-getting-set-up/index.md)
-- [Chapter 6: Digital Messaging and Animation (Text, Timing, and Loops)](../06-text-timing-loops/index.md)
+- [Chapter 6: Digital Messaging and Animation](../06-text-timing-loops/index.md)
 - [Chapter 10: Gravity, Free Fall and Magnets](../10-gravity-free-fall-magnets/index.md)
 
 ---
