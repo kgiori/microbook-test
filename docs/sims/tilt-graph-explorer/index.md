@@ -8,7 +8,7 @@ status: built
 
 # Tilt and Graph Explorer
 
-<iframe src="main.html" height="684px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="700px" width="100%" scrolling="no"></iframe>
 
 [Run the Tilt and Graph Explorer MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -41,7 +41,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/tilt-graph-explorer/main.html"
-        height="684px"
+        height="700px"
         width="100%"
         scrolling="no"></iframe>
 ```

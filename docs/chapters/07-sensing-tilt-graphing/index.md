@@ -250,7 +250,7 @@ Was your guess right? The red line goes down to -100 for the left tip and up to 
 
 In case you don't have a micro:bit, you can visualize tilt data using the virtual board below. In the **Tilt and Graph Explorer**, you tip a board by moving two sliders, and the sim draws the `tilt x` and `tilt y` lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows `tilt x` and `tilt y` only, so try `tilt z` on a real board. You can use it with or without a real board.
 
-<iframe src="../../sims/tilt-graph-explorer/main.html" height="684px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/tilt-graph-explorer/main.html" height="700px" width="100%" scrolling="no"></iframe>
 
 [Run the Tilt and Graph Explorer MicroSim Fullscreen](../../sims/tilt-graph-explorer/main.html){ .md-button .md-button--primary }
 
@@ -373,7 +373,7 @@ Now collect your own samples, and go hunting for strong magnetic fields. Waving 
 
 </div>
 
-The `repeat` block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250 and/or raise the wait time of 20 to 50 or more. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
+The `repeat` block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250 and/or raise the wait time of 20 to 50 or more. To record for a shorter time, lower them. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
 
 You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in [Chapter 3](../03-getting-set-up/index.md), instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result. If the board is disconnected or the graph window is empty when you get back, the Bluetooth signal didn't reach that far. Try again close to the laptop first, and then pick spots a little farther away each time, until you find where the signal stops reaching.
 

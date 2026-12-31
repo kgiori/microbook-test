@@ -1,5 +1,5 @@
 // Tilt and Graph Explorer - p5.js MicroSim for Learning MicroBlocks, Chapter 7
-// CANVAS_HEIGHT: 680
+// CANVAS_HEIGHT: 696
 // The learner tips a virtual micro:bit with two angle sliders. The board reports
 //   tilt x = round(100 * sin(x angle))   (right edge down is positive)
 //   tilt y = round(100 * sin(y angle))   (the edge nearest the learner down is positive)
@@ -12,15 +12,15 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;            // replaced by the container width
-let drawHeight = 530;             // drawing region, no controls in here
+let drawHeight = 546;             // drawing region, no controls in here
 let controlHeight = 150;          // four rows of controls
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let sliderLeftMargin = 190;       // room for the slider labels
 let defaultTextSize = 16;
 const BANNER_Y = 40;              // the question or task band, just under the title
-const BANNER_H = 56;
-const CONTENT_Y = 104;            // everything else starts below the band
+const BANNER_H = 72;
+const CONTENT_Y = 120;            // everything else starts below the band
 const ROW_Y = 5;                  // first row y offset inside the control region
 const ROW_STEP = 35;
 
@@ -92,6 +92,8 @@ let running = false;              // REQUIRED: MicroSims open paused
 let history = [];                 // explore samples: [tiltX, tiltY]
 let sampleClock = 0;              // ms toward the next sample
 let message = '';
+let feedbackText = '';            // the answer to the last question, shown in the band where the question was
+let feedbackOk = true;            // true: the learner was right (or it is plain information)
 let matchData = [];               // built once: matchData[i] = { x: [...], y: [...] }
 let matchIndex = 0;
 let attemptsLeft = MAX_ATTEMPTS;
@@ -218,6 +220,7 @@ function resetMatch() {
   results = [];
   motionSelect.selected('');
   message = matchIntro();
+  feedbackText = '';
 }
 
 function resetAll() {
@@ -227,6 +230,7 @@ function resetAll() {
   resetMatch();
   mode = 'explore';
   message = '';
+  feedbackText = '';
   lockSliders(true);
   updateControls();
 }
@@ -249,6 +253,7 @@ function lockSliders(locked) {
 function setMode(m) {
   if (m === 'match' && predIndex < 2) return;       // answer both predictions first
   mode = m;
+  feedbackText = '';
   if (m === 'match' && !matchDone && !resolved && results.length === 0) message = matchIntro();
   if (m === 'explore' && predIndex >= 2 && history.length === 0) {
     message = 'Move the X angle slider (right edge down is positive) and the Y angle slider (the edge nearest you down is positive).';
@@ -262,12 +267,14 @@ function onPredict(choice) {
   const right = choice === p.answer;
   predAnswered = true;
   const verdict = right ? 'Right: ' : 'Not quite: ';
+  feedbackOk = right;
+  message = '';
   if (predIndex === 1) {
     predIndex = 2;
     lockSliders(false);
-    message = verdict + p.why;
+    feedbackText = verdict + p.why + ' Now move the sliders to tip the board.';
   } else {
-    message = verdict + p.why;
+    feedbackText = verdict + p.why + ' Press Next question.';
   }
   updateControls();
 }
@@ -277,6 +284,7 @@ function onNextQuestion() {
   predIndex = 1;
   predAnswered = false;
   message = '';
+  feedbackText = '';
   updateControls();
 }
 
@@ -287,6 +295,7 @@ function onSliderChanged() {
     startButton.html('Pause');
     positionControls();
   }
+  if (predIndex >= 2 && mode === 'explore') feedbackText = '';
   if (predIndex >= 2 && history.length === 0) {
     message = 'Hold a tip for a moment and watch the line go flat. Tip the other way and watch the number change sign.';
   }
@@ -300,22 +309,26 @@ function onCheck() {
   if (mode !== 'match' || resolved || matchDone) return;
   const pick = motionSelect.value();
   if (pick === '') {
-    message = 'Pick a motion from the list first, then press Check.';
+    feedbackText = 'Pick a motion from the list first, then press Check.';
+    feedbackOk = false;
     return;
   }
   const g = GRAPHS[matchIndex];
   if (pick === g.motion) {
     results[matchIndex] = true;
     resolved = true;
-    message = 'Correct: ' + g.motion + '. ' + g.why;
+    feedbackText = 'Correct: ' + g.motion + '. ' + g.why + ' Press ' + (matchIndex < GRAPHS.length - 1 ? 'Next graph.' : 'See result.');
+    feedbackOk = true;
   } else {
     attemptsLeft--;
     if (attemptsLeft <= 0) {
       results[matchIndex] = false;
       resolved = true;
-      message = 'Out of attempts. The answer is ' + g.motion + '. ' + g.why + ' This graph counts as missed.';
+      feedbackText = 'Out of attempts. The answer is ' + g.motion + '. ' + g.why + ' This graph counts as missed. Press ' + (matchIndex < GRAPHS.length - 1 ? 'Next graph.' : 'See result.');
+      feedbackOk = false;
     } else {
-      message = 'Not yet. ' + g.wrong + ' Attempts left: ' + attemptsLeft + '.';
+      feedbackText = 'Not yet. ' + g.wrong + ' Attempts left: ' + attemptsLeft + '.';
+      feedbackOk = false;
     }
   }
   updateControls();
@@ -329,11 +342,14 @@ function onNextGraph() {
     resolved = false;
     motionSelect.selected('');
     message = 'You get two attempts.';
+    feedbackText = '';
   } else {
     matchDone = true;
     const n = results.filter(r => r === true).length;
-    message = 'Graphs matched: ' + n + ' of 4.' +
+    feedbackText = 'Graphs matched: ' + n + ' of 4.' +
       (n === 4 ? ' You read every graph.' : ' Press Reset to try again.');
+    feedbackOk = n === 4;
+    message = '';
   }
   updateControls();
 }
@@ -423,32 +439,48 @@ function draw() {
 
 // The question or task for the current step: large, bold, in a colored band under the title
 function currentPrompt() {
+  if (feedbackText) return feedbackText;
   if (mode === 'explore') {
     if (predIndex <= 1) {
-      if (predAnswered) return 'Question ' + (predIndex + 1) + ' of 2 is answered. Press Next question.';
       return 'Question ' + (predIndex + 1) + ' of 2: ' + PREDICTIONS[predIndex].q;
     }
     return 'Tip the board: move the X angle and Y angle sliders, and watch the numbers and the lines.';
   }
   if (matchDone) return 'You have finished all four graphs.';
-  if (resolved) return 'Graph ' + (matchIndex + 1) + ' of 4 is finished. Press ' + (matchIndex < GRAPHS.length - 1 ? 'Next graph.' : 'See result.');
   return 'Graph ' + (matchIndex + 1) + ' of 4: which motion drew this graph? Pick one and press Check.';
 }
 
 function drawPromptBanner() {
-  stroke('goldenrod');
+  const answered = feedbackText !== '';
+  stroke(answered ? (feedbackOk ? 'steelblue' : 'darkorange') : 'goldenrod');
   strokeWeight(2);
-  fill('lemonchiffon');
+  fill(answered ? (feedbackOk ? 'honeydew' : 'seashell') : 'lemonchiffon');
   rect(margin / 2, BANNER_Y, canvasWidth - margin, BANNER_H, 8);
   strokeWeight(1);
   noStroke();
   fill('black');
   textStyle(BOLD);
-  textSize(18);
+  // Longer feedback gets a slightly smaller size so it always fits inside the band
+  const w = canvasWidth - 2 * margin;
+  const str = currentPrompt();
+  let size = 18;
+  while (size > 14 && wrappedLines(str, w, size) * size * 1.25 > BANNER_H - 10) size--;
+  textSize(size);
   textAlign(LEFT, CENTER);
-  text(currentPrompt(), margin, BANNER_Y, canvasWidth - 2 * margin, BANNER_H);
+  text(str, margin, BANNER_Y, w, BANNER_H);
   textStyle(NORMAL);
   textSize(defaultTextSize);
+}
+
+// How many lines p5 will wrap this text into, at this size, in bold
+function wrappedLines(str, w, size) {
+  textSize(size);
+  let lines = 1, line = '';
+  for (const word of str.split(' ')) {
+    const t = line ? line + ' ' + word : word;
+    if (textWidth(t) > w && line) { lines++; line = word; } else line = t;
+  }
+  return lines;
 }
 
 function drawExploreTop() {
