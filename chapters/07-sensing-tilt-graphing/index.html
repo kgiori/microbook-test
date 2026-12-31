@@ -1916,7 +1916,12 @@ A number on its own is like a mark with no ruler. Once you know the lowest and h
 If one line looks flat, graph it alone, or graph it with a sensor that has a similar range, such as <code>tilt x</code> and <code>tilt y</code>. If a line has gone off the top of the window, click the minus magnifier to zoom out.</p>
 </div>
 <h2 id="exploring-tilt-on-a-graph">Exploring Tilt on a Graph<a class="headerlink" href="#exploring-tilt-on-a-graph" title="Permanent link">&para;</a></h2>
-<p>Here is a graph recorded from a real micro:bit. The author pressed A on a script that graphs <code>tilt x</code> and <code>tilt y</code> for a little over 9 seconds, and tipped the board to the left, to the right, to the front and to the back, one after the other. The red line is <code>tilt x</code> and the green line is <code>tilt y</code>.</p>
+<p>This script records <code>tilt x</code> and <code>tilt y</code> when you press button A, and then it stops by itself. The <code>repeat</code> block runs the two blocks inside it 300 times, with a wait of 25 milliseconds each time, so one press records for a little over 9 seconds.</p>
+<div class="script-figure">
+<p><img alt="When button A is pressed, repeat 300 times: graph tilt x and tilt y, then wait 25 millisecs" src="../../img/examples/ch07/record-tilt.png" /></p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch07/record-tilt.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
+</div>
+<p>Here is a graph recorded from a real micro:bit with this script. The author pressed A, and tipped the board to the left, to the right, to the front and to the back, one after the other. The red line is <code>tilt x</code> and the green line is <code>tilt y</code>.</p>
 <p><img alt="A Data Graph window with two lines. The red line dips to -100, rises to 100, and then returns to 0. The green line stays near 0 at first, then rises to 100, drops to -100, and finally returns near 0." src="../../img/chapters/ch07/tilt-left-right-front-back.png" /></p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
