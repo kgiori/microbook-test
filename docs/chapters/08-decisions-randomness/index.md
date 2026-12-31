@@ -57,7 +57,7 @@ Every decision you make has a question inside it. Do I need a jacket? Is it too 
 - **Use chance:** pick random numbers for a die, a coin and some glitter.
 - **Tinker:** change one thing at a time and ask "what if?"
 
-Keep a micro:bit connected to MicroBlocks and follow along. The turn signal, the night light and the glitter read the board's sensors, so they need a real micro:bit. Boardie, the virtual board, can run the die and the coin flip, which use only the buttons.
+Keep a micro:bit connected to MicroBlocks and follow along. The turn signal, the night light, the coin flip and the glitter read the board's sensors, so they need a real micro:bit. Boardie, the virtual board, can run the die, which uses only a button.
 
 ## True or False?
 
@@ -183,17 +183,6 @@ Try it, then uncover the board all the way. Was your guess right? The sleeping f
 
 Here is a what-if to try. Watch the light level while the display is lit. Does the number change? If it does, what could that do to your night light?
 
-## If and If Else
-
-The `when` hat is not the only way to decide. An **if block** makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. An `if` block only checks when the script reaches it, so it usually sits inside a `forever` loop to keep asking.
-
-An **if else** block gives the script two paths. The first path runs when the condition is true, and the path under **else** runs when it is false. Exactly one of the two runs each time. You will use one in the coin flip later in this chapter.
-
-Here is how the two kinds of decision block differ:
-
-- A **`when` hat** starts a whole script whenever its condition is true. It does the watching itself, so the script is short.
-- An **`if` block** makes a choice at one spot inside a script, so it needs a loop around it to keep asking. It is handy when the decision is one step in a longer script.
-
 ## Random Numbers
 
 A **random number** is a number picked by chance, so nobody can tell in advance which one it will be, not even you. The `random _ to _` block in the Operators palette is a reporter that picks a new random number each time you use it. Its two inputs set the **random range**, which is the lowest and highest numbers it is allowed to pick. Both ends count, so `random 1 to 6` can pick 1, 2, 3, 4, 5 or 6, exactly like a die.
@@ -216,20 +205,43 @@ Press A six times and write down what you see. Was your guess right? Chance does
     ![Blocksie thinking](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
     A random block doesn't remember what it picked last time. Even after three 4s in a row, a 4 is just as likely as any other number on the next roll.
 
-A coin is a random range of two: `random 1 to 2`. This script says Heads if the number is 1, and Tails otherwise. It brings together three ideas from this chapter: a random number, the equality comparison and `if else`:
+## If and If Else
+
+The `when` hat is not the only way to decide. An **if block** makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. An `if` block only checks when the script reaches it, so it usually sits inside a `forever` loop to keep asking.
+
+An **if else** block gives the script two paths. The first path runs when the condition is true, and the path under **else** runs when it is false. Exactly one of the two runs each time. The coin flip below uses one.
+
+Here is how the two kinds of decision block differ:
+
+- A **`when` hat** starts a whole script whenever its condition is true. It does the watching itself, so the script is short.
+- An **`if` block** makes a choice at one spot inside a script, so it needs a loop around it to keep asking. It is handy when the decision is one step in a longer script.
+
+A coin flip is a good first decision with two paths, and `random 1 to 2` works like a coin: the number is either 1 or 2. In Chapter 7 you found that a board lying face down reads about -100 on `tilt z`. So this script starts when you flip the board over, with a `when` hat for `tilt z < -90`. The `if else` block asks whether the random number equals 1. If it does, the board says Heads and shows a happy face. If not, it says Tails and shows a snake. Then it waits two seconds so you can see the result, and clears the display.
 
 <div class="script-figure" markdown="1">
 
-![When button A is pressed, if random 1 to 2 equals 1, say Heads, else say Tails.](../../img/examples/ch08/coin-flip.png)
+![A when hat for tilt z less than -90. Inside, an if else block asks whether random 1 to 2 equals 1. If so, it says Heads and displays image happy. Else it says Tails and displays image snake. After the if else block, the script waits 2000 millisecs and clears the display.](../../img/examples/ch08/coin-flip.png)
 
-[Download script](../../img/examples/ch08/coin-flip.png){ download } and drag the file into MicroBlocks to try it. No board? Connect to **Boardie**, the virtual board in MicroBlocks.
+[Download script](../../img/examples/ch08/coin-flip.png){ download } and drag the file into MicroBlocks to run it.
 { .script-hint }
 
 </div>
 
-The `=` block works well here, because a random whole number is always exactly 1 or exactly 2. Try the what-if: change the 2 to a 4, so the coin says Heads only when the random number is 1. Is Heads now more likely or less likely?
+!!! question "Predict"
+    You hold the board face up, then flip it over so the display faces the table. What do you think will happen? Will you get the same result every time you flip?
 
-Chance can do more than show a number. The Magic Glitter project below uses random numbers to choose where pixels light up. It needs one new block first. The `abs` block, short for absolute value, ignores the sign of a number: the absolute value of -60 is 60, and the absolute value of 60 is also 60. That means `abs tilt x > 50` is true when the board is tipped far to the left or far to the right, so one hat handles both sides.
+Flip the board face down, then turn it back over so you can see the display. The `say` bubble also shows the answer on your computer screen. Flip it a few times and keep a tally. Was your guess right? If you guessed differently, you just found something interesting to explore.
+
+The `=` block works well here, because a random whole number is always exactly 1 or exactly 2, unlike a wobbling sensor. Now tinker with the coin:
+
+- Change the 2 to a 4, so the coin says Heads only when the random number is 1. Is Heads now more likely or less likely?
+- Leave the board face down. What happens after two seconds, and why?
+- Swap `tilt z < -90` for `tilt z > 190`, the shake you will meet in the Magic 8-Ball at the end of this chapter. Can you flip the coin by shaking the board?
+- Choose two different pictures for Heads and Tails from the `display image` menu.
+
+## Magic Glitter
+
+Chance can do more than show a number. The Magic Glitter project uses random numbers to choose where pixels light up. It needs one new block first. The `abs` block, short for absolute value, ignores the sign of a number: the absolute value of -60 is 60, and the absolute value of 60 is also 60. That means `abs tilt x > 50` is true when the board is tipped far to the left or far to the right, so one hat handles both sides.
 
 <div class="script-figure" markdown="1">
 
