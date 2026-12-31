@@ -161,7 +161,7 @@ Run the script, write down the number in the light, then cover the board and wri
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
     Your readings may be very different from the ones in the pictures. Choose a number a little above your dark reading and a bigger one a little below your bright reading, and use those in the scripts.
 
-A **threshold** is a number that separates one case from another, such as "dark" from "not dark." The first night light is a `when` hat script, so it works like the turn signal, and it uses two blocks you haven't seen. A **comment** block holds a note for people, and MicroBlocks ignores it when the script runs. The `wait until` block pauses the script until its condition is true, and then the script carries on with the next block.
+A **threshold** is a number that separates one case from another, such as "dark" from "not dark." The night light is a `when` hat script, so it works like the turn signal, and it uses two blocks you haven't seen. A **comment** block holds a note for people, and MicroBlocks ignores it when the script runs. The `wait until` block pauses the script until its condition is true, and then the script carries on with the next block.
 
 <div class="script-figure" markdown="1">
 
@@ -181,32 +181,18 @@ Why two different numbers? Suppose one number did both jobs. In a room that is r
 
 Try it, then uncover the board all the way. Was your guess right? The sleeping face stays until the light passes 50, because `wait until` only moves on when its condition is true.
 
-The `when` hat is not the only way to decide. An **if block** makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. Because an `if` block only checks once each time the script reaches it, it usually sits inside a `forever` loop so that it keeps asking.
+Here is a what-if to try. Watch the light level while the display is lit. Does the number change? If it does, what could that do to your night light?
 
-An **if else** block gives the script more than one path. The first path runs when the first condition is true. An `else if` path asks a second question, and runs when the first answer is false and the second is true. Exactly one path runs each time. In the night light below, the second question is the opposite of the first, so a plain `else` would work just as well. The `≥` block asks whether the first number is greater than or equal to the second, so `light level ≥ 30` is true at 30 and above. The script checks the light once a second.
+## If and If Else
 
-<div class="script-figure" markdown="1">
+The `when` hat is not the only way to decide. An **if block** makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. An `if` block only checks when the script reaches it, so it usually sits inside a `forever` loop to keep asking.
 
-![When started, a forever loop contains an if block. If light level is less than 30, a comment says it got dark so show a sleeping face, and the script displays image asleep. Else if light level is greater than or equal to 30, a comment says getting light out so time to wake up, and the script clears the display. After the if block, the loop waits 1000 millisecs.](../../img/examples/ch08/night-light-if-else.png)
+An **if else** block gives the script two paths. The first path runs when the condition is true, and the path under **else** runs when it is false. Exactly one of the two runs each time. You will use one in the coin flip later in this chapter.
 
-[Download script](../../img/examples/ch08/night-light-if-else.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-!!! question "Predict"
-    What would happen if you deleted the second path, so the script only had `if light level < 30` with the sleeping face? You cover the board, then uncover it. What will the display do?
-
-You can try it by dragging the `else if` path away. The sleeping face stays on in a bright room, because an `if` block only does something when its answer is true and does nothing at all when the answer is false. Nothing ever clears the display. That is a bug, and bugs are puzzles. The second path is the fix.
-
-Both night lights ask a question about a sensor and act on the answer, so here is how they differ:
+Here is how the two kinds of decision block differ:
 
 - A **`when` hat** starts a whole script whenever its condition is true. It does the watching itself, so the script is short.
 - An **`if` block** makes a choice at one spot inside a script, so it needs a loop around it to keep asking. It is handy when the decision is one step in a longer script.
-
-Which version is easier to read? Either one can be right, so try both and decide.
-
-Here is a what-if to try. Watch the light level while the display is lit. Does the number change? If it does, what could that do to your night light?
 
 ## Random Numbers
 
