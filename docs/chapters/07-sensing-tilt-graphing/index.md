@@ -57,7 +57,8 @@ You have been using a sensor since Chapter 4: every time you pressed button A or
 - **Name the axes:** describe the three directions on the board with an x, a y and a z.
 - **Find ranges:** discover the lowest and highest number each sensor can report.
 - **Draw graphs:** watch live values as lines, and read what the lines say.
-- **Be a sensor detective:** work out what happened to a board by looking only at its graph.
+- **Log data:** record the magnetic field around you and save the numbers for a spreadsheet.
+- **Be a sensor detective:** work out how a hidden board is being held by looking only at its graph.
 
 Keep a micro:bit connected to MicroBlocks and follow along. Unfortunately Boardie doesn't have the micro:bit sensors explored in this chapter. However, the Tilt and Graph Explorer later in this chapter lets you tip and plot data from a virtual one.
 
@@ -307,53 +308,9 @@ The four graphs, in this order, each with its answer and the feedback for a wron
 **Chapter Anchors:** The sim uses the same sensor rules as the chapter: tilt values run from -100 to 100, a flat board reads 0, tipping the right edge down gives a positive tilt x, and tipping the edge nearest you down gives a positive tilt y. A gentle lean of about 30 degrees reads about 50 and standing the board on its edge reads about 100. The first value in a graph block is drawn first and the second value second. The Data Graph window in MicroBlocks draws the first value as a red line and the second as a green line, but this sim labels its lines in text.
 </details>
 
-## Project: Sensor Detective
+## Logging Magnetic Field Data
 
-A good detective works out what happened from the clues left behind. In this project, the graph is the clue and the board is the mystery. You will map your sensors first, and then you will read a graph to find out what someone did to a board you can't see.
-
-**Part 1: map your sensors.** Use the table from the Value Range section. If you haven't filled it in yet, do that now. Then add one more column, and write down what each sensor was doing when you made its highest number. You should end up with the whole range of every sensor on one page.
-
-**Part 2: predict a graph.** Before you build anything, sketch on paper the graph you expect for this story. Draw time left to right, and draw `tilt x` as one line and `tilt y` as another.
-
-!!! question "Predict"
-    The board starts flat. Tip the left edge down and hold it for a few seconds. Lay it flat again, and then tip the right edge down and hold it. Which line moves, and where does it go? What does the other line do?
-
-Now run the `graph tilt x tilt y` script from the Graphing Live Sensors section, open the Data Graph window, and tell the story with your hands. Compare the graph with your sketch. Was your guess right? If the lines wobbled more than you drew them, the noise from the sensor is the reason.
-
-**Part 3: the mystery graph.** Work with a partner. Partner A turns the board out of Partner B's sight, under the desk or behind a book, and moves it for about ten seconds while the graph is drawing. Partner B watches only the Data Graph window, and writes the story in a sentence: which way the board tipped, how far, and for how long. Then Partner A shows what they really did. Swap places and do it again with a harder motion, such as a slow circle. For a harder mystery, graph all three tilt blocks, so Partner B has three lines to read.
-
-Connected boards on short cables work best for this. If the cable is short, one partner can look away from the board instead of hiding it.
-
-Finished early? Pick one of these.
-
-**Count steps.** The **Motion** library can count your steps from the up and down movement of the board. Add it from the Libraries button, in the Sensing folder, and build the two scripts below. The first starts the counter when the board starts. The second scrolls the count when you press A.
-
-<div class="script-figure" markdown="1">
-
-![When started: start step counter](../../img/examples/ch07/step-counter-start.png)
-
-[Download script](../../img/examples/ch07/step-counter-start.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-<div class="script-figure" markdown="1">
-
-![When button A is pressed: scroll text step count](../../img/examples/ch07/step-counter-show.png)
-
-[Download script](../../img/examples/ch07/step-counter-show.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-Add a third script yourself: when button B is pressed, use the `clear step count` block to start again from zero. Then plug in a battery pack, put the micro:bit in your pocket and take 20 steps.
-
-!!! question "Predict"
-    You take exactly 20 steps, and then you press A. What number do you expect to see? Do you think it will be exactly 20?
-
-Was your count close? The `set step threshold` block changes how much movement counts as a step. A smaller number notices smaller movements, so use a smaller number if you are lighter or take smaller steps. Find the number that gives the best count for you.
-
-**Log data.** Scientists collect numbers and study them later. Your body can't feel a magnetic field, so this is a job for the board. This script graphs `magnetic field` again and again, with a wait of only 20 milliseconds between readings, so the line comes out smooth. Click the script to start it, and stop it with the red stop button.
+Scientists collect numbers and study them later. Your body can't feel a magnetic field, so this is a job for the board. This script graphs `magnetic field` again and again, with a wait of only 20 milliseconds between readings, so the line comes out smooth. Click the script to start and stop it, or stop it with the red stop button.
 
 <div class="script-figure" markdown="1">
 
@@ -394,8 +351,10 @@ Now collect your own samples, and go hunting for strong magnetic fields. Waving 
 
 The `repeat` block runs the two blocks inside it 250 times, and each trip takes about 20 milliseconds, so one press records about 5 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
 
+You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in [Chapter 3](../03-getting-set-up/index.md), instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result.
+
 !!! question "Predict"
-    You will test four places: next to a small magnet, close to your laptop, close to a phone speaker, and out in the middle of the room. Put them in order, from the biggest `magnetic field` number to the smallest. Which one are you least sure about?
+    You will test four places: next to a small magnet, close to your laptop, close to a smartphone, and out in the middle of the room. Put them in order, from the biggest `magnetic field` number to the smallest. Which one are you least sure about?
 
 Press A, hold the board in the first place, and move it slowly while it records. Look at the graph to find the highest number, and write it down in a table like this one.
 
@@ -403,15 +362,25 @@ Press A, hold the board in the first place, and move it slowly while it records.
 |-------|---------------------------------|
 | Next to a small magnet | |
 | Close to my laptop | |
-| Close to a phone speaker | |
+| Close to a smartphone | |
 | Out in the middle of the room | |
 
 Was your order right? Try other places too, such as a fridge door, a pair of headphones or a toy motor. Which place gave the biggest number of all? Some places only give a big number when the board is in just the right spot, so move the board around slowly and keep the highest number you see.
 
 To log for hours, such as the temperature near a window overnight, put `temperature (°C)` in the `graph` block and raise the wait to 1000 milliseconds. The graph is drawn by the MicroBlocks editor on the computer, so the computer must stay awake and the cable must stay plugged in.
 
+## Finished Early?
+
+**Sensor detective.** A good detective works out what happened from the clues left behind. Here the graph is the clue, and the board is hidden. Work with a partner, and keep running the `graph tilt x tilt y` script from the Graphing Live Sensors section.
+
+1. Partner A holds the micro:bit still under the desk or table, in any position they like, such as tipped onto one edge or lying flat. Partner B can't see it.
+2. Partner B watches only the Data Graph window, and guesses how the board is being held. Say your guess out loud or write it down before the board comes out.
+3. Partner A shows the board. Was the guess right? Then trade places, so each of you takes turns holding the board and guessing.
+
+For a harder mystery, click the expansion arrow on `graph` to add `tilt z`, so Partner B has three lines to read and can tell face up from face down. Connected boards on short cables work best. If the cable is short, Partner A can hold the board just out of Partner B's sight, or Partner B can look away from the board and not at the graph until Partner A is ready.
+
 !!! note "Teacher note: where sensors go next"
-    Students often ask for a turn signal that lights up when the board tilts left or right, or a night light that switches on in the dark. Both need a decision, so they arrive in Chapter 8 with the `when` condition hat and comparison blocks. Chapter 9 uses the value range to turn a tilt into a position on the display, which gives the Bubble Level. Chapter 10 uses `acceleration` to detect shakes and free fall. Chapter 14 sends sensor readings over radio, which lets a second micro:bit log the data and graph it for the whole class. Chapter 16 adds variables and timers to the step counter, which lets students race each other for the most steps in a minute.
+    Students enjoy making real electronic gadgets, such as a turn signal that lights up when the board tilts left or right, or a night light that switches on in the dark. Both need a decision, so they arrive in Chapter 8 with the `when` condition hat and comparison blocks. Chapter 9 uses the value range to turn a tilt into a position on the display, which gives the Bubble Level. Chapter 10 uses `acceleration` to detect shakes and free fall. Chapter 14 sends sensor readings over radio, which lets a second micro:bit log the data and graph it for the whole class.
 
 ## More Senses Are Coming
 
@@ -450,4 +419,5 @@ Before moving on, make sure you can:
 - Say what `tilt z` reads face up and face down, and how x, y and z together make up `acceleration`
 - Say what a value range is and find the range of a sensor with a table
 - Open the Data Graph window, graph one, two or three sensor values, and read the lines
+- Record sensor values and save them as a CSV file
 - Tell a story from a graph: which line moved, which way, and for how long
