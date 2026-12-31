@@ -228,7 +228,18 @@ Run it and cover the display with your hand. The light line swings through a lar
 
 ## Exploring Tilt on a Graph
 
-Here is a graph recorded from a real micro:bit. The author pressed A on a script that graphs `tilt x` and `tilt y` for a little over 9 seconds, and tipped the board to the left, to the right, to the front and to the back, one after the other. The red line is `tilt x` and the green line is `tilt y`.
+This script records `tilt x` and `tilt y` when you press button A, and then it stops by itself. The `repeat` block runs the two blocks inside it 300 times, with a wait of 25 milliseconds each time, so one press records for a little over 9 seconds.
+
+<div class="script-figure" markdown="1">
+
+![When button A is pressed, repeat 300 times: graph tilt x and tilt y, then wait 25 millisecs](../../img/examples/ch07/record-tilt.png)
+
+[Download script](../../img/examples/ch07/record-tilt.png){ download } and drag the file into MicroBlocks to run it.
+{ .script-hint }
+
+</div>
+
+Here is a graph recorded from a real micro:bit with this script. The author pressed A, and tipped the board to the left, to the right, to the front and to the back, one after the other. The red line is `tilt x` and the green line is `tilt y`.
 
 ![A Data Graph window with two lines. The red line dips to -100, rises to 100, and then returns to 0. The green line stays near 0 at first, then rises to 100, drops to -100, and finally returns near 0.](../../img/chapters/ch07/tilt-left-right-front-back.png)
 
