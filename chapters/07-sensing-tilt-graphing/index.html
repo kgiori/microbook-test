@@ -2130,7 +2130,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <p><img alt="When button A is pressed, repeat 250 times: graph magnetic field, then wait 20 millisecs" src="../../img/examples/ch07/record-magnetic-field.png" /></p>
 <p class="script-hint"><a download="download" href="../../img/examples/ch07/record-magnetic-field.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
 </div>
-<p>The <code>repeat</code> block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.</p>
+<p>The <code>repeat</code> block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250 and/or raise the wait time of 20 to 50 or more. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.</p>
 <p>You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in <a href="../03-getting-set-up/">Chapter 3</a>, instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result. If the board is disconnected or the graph window is empty when you get back, the Bluetooth signal didn't reach that far. Try again close to the laptop first, and then pick spots a little farther away each time, until you find where the signal stops reaching.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
@@ -2172,7 +2172,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <li>Partner B watches only the Data Graph window, and guesses how the board is being held. Say your guess out loud or write it down before the board comes out.</li>
 <li>Partner A shows the board. Was the guess right? Then trade places, so each of you takes turns holding the board and guessing.</li>
 </ol>
-<p>For a harder mystery, click the expansion arrow on <code>graph</code> to add <code>tilt z</code>, so Partner B has three lines to read and can tell face up from face down. A board with a battery pack, connected over Bluetooth (BLE) as in the magnetic field hunt, works best: Partner A can carry it anywhere in the room, well out of Partner B's sight. If your board is on a short cable, Partner A can hold it just out of Partner B's sight, or Partner B can look away from the board and not at the graph until Partner A is ready.</p>
+<p>For a harder mystery, click the expansion arrow on <code>graph</code> to add <code>tilt z</code>, so Partner B has three lines to read and can tell face up from face down. A board with a battery pack, connected over Bluetooth (BLE) as in the magnetic field hunt, works best because Partner A can easily move it behind their back or any place out of Partner B's sight. If your board is on a short cable, Partner A can hold it just out of Partner B's sight, or Partner B can look away from the board and not at the graph until Partner A is ready.</p>
 <div class="admonition note">
 <p class="admonition-title">Teacher note: where sensors go next</p>
 <p>Students enjoy making real electronic gadgets, such as a turn signal that lights up when the board tilts left or right, or a night light that switches on in the dark. Both need a decision, so they arrive in Chapter 8 with the <code>when</code> condition hat and comparison blocks. Chapter 9 uses the value range to turn a tilt into a position on the display, which gives the Bubble Level. Chapter 10 uses <code>acceleration</code> to detect shakes and free fall. Chapter 14 sends sensor readings over radio, which lets a second micro:bit log the data and graph it for the whole class.</p>
@@ -2241,7 +2241,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <div class="admonition mascot-celebration">
 <p class="admonition-title">Your robot can feel the world</p>
 <p><img alt="Blocksie celebrating" class="mascot-admonition-img" src="../../img/mascot/celebration.png" />
-You read sensors, worked out how an accelerometer feels gravity, learned the board's x, y and z axes, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.</p>
+You read sensors, worked out how an accelerometer feels gravity, learned the board's x, y and z tilt axes, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.</p>
 </div>
 <p>Before moving on, make sure you can:</p>
 <ul>
