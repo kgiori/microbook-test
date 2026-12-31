@@ -149,7 +149,7 @@ Clicking gives one reading at a time. To watch the readings change, use the `say
 !!! question "Predict"
     If you hold the board flat on the desk and click this script, what four numbers do you expect in the bubble? What will happen to them when you rotate the board?
 
-Click the script, hold the board flat and watch the `say` bubble. Then tip it slowly in different directions. Flip it over so the back side is facing up and let it lie flat again. Click the script again to stop it. To watch `light level`, `temperature (°C)` or `magnetic field` change, drag one of them out of the Basic Sensors library into another `forever` `say` script. Run only one `forever` loop at a time, because two loops that both use `say` take turns overwriting each other's bubble.
+Click the script, hold the board flat and watch the `say` bubble. Then tip it slowly in different directions. Flip it over so the back side is facing up and let it lie flat again. Click the script again to stop it.
 
 !!! question "Predict"
     Hold the board flat and run the `say` script again. Now lift the left edge so the right edge is lower. Will `tilt x` become positive or negative? Which number changes if you lift the edge nearest you instead?
@@ -169,12 +169,12 @@ Run the `say` script again and test your guess. Watch `tilt z` fall while `tilt 
 
 Every sensor has a lowest number and a highest number that it can report. The span between them is its **value range**. Knowing the range matters because a number only means something when you know where it sits between the two ends. A tilt of 50 is a strong lean if the range ends at 100, and a tiny lean if the range ends at 1000.
 
-When the board is held still, `tilt x`, `tilt y` and `tilt z` each run from about -100 to 100. A hard shake can push the numbers past those ends for a moment. The other sensors use very different numbers, and the table below is how you will find out how different.
+When the board is held still, `tilt x`, `tilt y` and `tilt z` each run from about -100 to 100. A hard shake can push the numbers past those ends for a moment. The other sensors have different value ranges. It's time to explore the value range of each sensor.
 
 !!! question "Predict"
     Which of these three do you think will report the biggest numbers in a normal room: `tilt x`, `light level` or `temperature (°C)`? Which will report the smallest?
 
-Find out with your own board. Copy this table onto paper and fill it in with the `say` script. For each sensor, create the lowest and highest reading you can, and write both down. For `light level`, shine a flashlight, such as the one on a smartphone, straight onto the LED display. For `magnetic field`, use a magnet.
+Find out with your own board. Copy this table onto paper and fill it in with the `say` script. To watch `light level`, `temperature (°C)` or `magnetic field`, drag one of them out of the Basic Sensors library into another `forever` `say` script. Run only one `forever` loop at a time, because two loops that both use `say` take turns overwriting each other's bubble. For each sensor, create the lowest and highest reading you can, and write both down. For `light level`, shine a flashlight, such as the one on a smartphone, straight onto the LED display. For `magnetic field`, use a magnet.
 
 | Sensor | How I made the lowest number | Lowest | How I made the highest number | Highest |
 |--------|------------------------------|--------|-------------------------------|---------|
