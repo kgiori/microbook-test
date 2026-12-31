@@ -15,12 +15,14 @@ Draws images on the 5x5 LED display, responds to buttons, and powers the board f
 
 ## Concepts Covered
 
-This chapter covers the following 15 concepts from the learning graph:
+This chapter covers the following 17 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
 | LED | 61 |
 | 5x5 LED Display | 60 |
+| Pixel | 22 |
+| X and Y Coordinates | 21 |
 | LED Display Library | 33 |
 | Drawing an Image | 14 |
 | Clear Display | 5 |
@@ -70,7 +72,7 @@ You already know the easiest way to control those lights. The **display** block 
 
 A new `display` block already shows a smiley face, as in the picture. Click a square to change it, and click it again to change it back, so you never have to start over. Click the block itself to see the picture on the board.
 
-When a block needs to name one LED, MicroBlocks uses two numbers, **x** and **y**. The number x counts across from the left and the number y counts down from the top, so (1, 1) is the top left corner and (5, 5) is the bottom right. You have already seen these numbers on the `plot` block in Chapter 4.
+Each LED is one dot of the picture, which is called a **pixel**. When a block needs to name one pixel, MicroBlocks uses two numbers, **x** and **y**, called its **x and y coordinates**. The number x counts across from the left and the number y counts down from the top, so (1, 1) is the top left corner and (5, 5) is the bottom right. You have already seen these numbers on the `plot` block in Chapter 4.
 
 !!! tip "Challenge: give your smiley a nose"
     The **plot** block turns on one LED, and its two inputs are the x and y numbers of that LED. Snap a `plot` block under your `display` block to add a nose to the smiley face, then click the stack to run it from the top. Predict the x and y numbers before you type them. Which numbers did you use?
