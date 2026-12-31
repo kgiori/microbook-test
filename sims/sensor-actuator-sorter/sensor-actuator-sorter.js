@@ -1,5 +1,5 @@
 // Sensor or Actuator Sorter - p5.js MicroSim for Learning MicroBlocks, Chapter 1
-// CANVAS_HEIGHT: 410
+// CANVAS_HEIGHT: 442
 // The learner sorts 12 board parts into "Sensor" (measures the world) or
 // "Actuator" (changes the world). One attempt per part, random order,
 // feedback with a reason after every answer, then a score and a review
@@ -7,11 +7,14 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;          // replaced by the container width
-let drawHeight = 360;           // drawing region, no controls in here
+let drawHeight = 392;           // drawing region, no controls in here (includes the question band)
 let controlHeight = 50;         // one row of buttons
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let defaultTextSize = 16;
+const BANNER_Y = 44;            // the question band sits just under the title
+const BANNER_H = 56;
+const OFF = 56;                 // everything below the band is shifted down by this much
 
 // ---- Content (from the chapter's specification) ----
 // onBoard: true for parts of the micro:bit V2, false for common add-on parts
@@ -186,6 +189,7 @@ function draw() {
   textSize(24);
   text('Sensor or Actuator Sorter', canvasWidth / 2, 12);
 
+  drawPromptBanner();
   if (stage === 'score') drawScore();
   else drawPart();
 
@@ -241,6 +245,39 @@ function drawConfetti() {
   confetti = confetti.filter(p => p.life > 0 && p.y < drawHeight + 40);
 }
 
+// The question or task for the current step: large, bold, in a colored band under the title
+function currentPrompt() {
+  if (stage === 'score') {
+    return missed.length === 0 ? 'You have sorted all ' + PARTS.length + ' parts. Read your score below.'
+      : 'You have sorted all ' + PARTS.length + ' parts. Read your score, then press Review missed.';
+  }
+  if (stage === 'review') {
+    return 'Missed part ' + (reviewPos + 1) + ' of ' + missed.length + ': read why it belongs where it does, then press ' +
+      (reviewPos === missed.length - 1 ? 'Back to score.' : 'Next missed.');
+  }
+  const n = 'Part ' + (position + 1) + ' of ' + PARTS.length + ': ';
+  if (answers[currentPartIndex()] !== undefined) {
+    return n + 'checked. Read the feedback, then press ' + (position === order.length - 1 ? 'See score.' : 'Next.');
+  }
+  return n + 'does this part measure the world or change it? Choose Sensor or Actuator.';
+}
+
+function drawPromptBanner() {
+  stroke('goldenrod');
+  strokeWeight(2);
+  fill('lemonchiffon');
+  rect(margin / 2, BANNER_Y, canvasWidth - margin, BANNER_H, 8);
+  strokeWeight(1);
+  noStroke();
+  fill('black');
+  textStyle(BOLD);
+  textSize(18);
+  textAlign(LEFT, CENTER);
+  text(currentPrompt(), margin, BANNER_Y, canvasWidth - 2 * margin, BANNER_H);
+  textStyle(NORMAL);
+  textSize(defaultTextSize);
+}
+
 function drawPart() {
   const i = currentPartIndex();
   const part = PARTS[i];
@@ -251,34 +288,28 @@ function drawPart() {
   fill('black');
   textSize(defaultTextSize);
   textAlign(LEFT, TOP);
-  if (stage === 'review') {
-    text('Missed part ' + (reviewPos + 1) + ' of ' + missed.length, margin, 48);
-  } else {
-    text('Part ' + (position + 1) + ' of ' + PARTS.length, margin, 48);
-  }
   textAlign(RIGHT, TOP);
-  text('Correct so far: ' + score + ' of ' + PARTS.length, canvasWidth - margin, 48);
+  text('Correct so far: ' + score + ' of ' + PARTS.length, canvasWidth - margin, 48 + OFF + 2);
 
   // Part card
   stroke('silver');
   fill('white');
-  rect(margin, 78, w, 120, 10);
+  rect(margin, 78 + OFF, w, 96, 10);
   noStroke();
   textAlign(CENTER, TOP);
   fill('dimgray');
   textSize(defaultTextSize);
-  text(part.onBoard ? 'Part of the micro:bit V2' : 'Common add-on part', canvasWidth / 2, 90);
+  text(part.onBoard ? 'Part of the micro:bit V2' : 'Common add-on part', canvasWidth / 2, 90 + OFF);
   fill('black');
   textSize(30);
   textStyle(BOLD);
-  text(part.name, canvasWidth / 2, 116);
+  text(part.name, canvasWidth / 2, 116 + OFF);
   textStyle(NORMAL);
   textSize(defaultTextSize);
-  text('Does this part measure the world or change it?', canvasWidth / 2, 164);
 
   // Feedback area
   const given = answers[i];
-  const boxY = 214, boxH = 130;
+  const boxY = 214 + OFF - 24, boxH = 130;
   if (given === undefined) {
     noStroke();
     fill('dimgray');
@@ -313,24 +344,24 @@ function drawScore() {
   textAlign(CENTER, TOP);
   textSize(28);
   textStyle(BOLD);
-  text('You got ' + score + ' of ' + PARTS.length + ' right', canvasWidth / 2, 70);
+  text('You got ' + score + ' of ' + PARTS.length + ' right', canvasWidth / 2, 70 + OFF);
   textStyle(NORMAL);
   textSize(20);
   const message = score >= 10
     ? 'You can tell a sensor from an actuator.'
     : 'Try again to improve your score.';
-  text(message, canvasWidth / 2, 116);
+  text(message, canvasWidth / 2, 116 + OFF);
 
   textSize(defaultTextSize);
   fill('dimgray');
   if (missed.length === 0) {
     text('You placed every part correctly. Press Restart to sort them again in a new order.',
-      margin, 170, w);
+      margin, 170 + OFF, w);
   } else {
     const names = missed.map(i => PARTS[i].name).join(', ');
-    text('Missed (' + missed.length + '): ' + names, margin, 160, w);
+    text('Missed (' + missed.length + '): ' + names, margin, 160 + OFF, w);
     text('Press Review missed to see why each one belongs where it does.',
-      margin, 250, w);
+      margin, 250 + OFF, w);
   }
 }
 

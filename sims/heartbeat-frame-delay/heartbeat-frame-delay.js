@@ -1,5 +1,5 @@
 // Heartbeat Frame-Delay Explorer - p5.js MicroSim for Learning MicroBlocks, Chapter 6
-// CANVAS_HEIGHT: 506
+// CANVAS_HEIGHT: 562
 // A heartbeat animation has three frames: small heart, big heart, blank. Each frame is held
 // for a wait, in milliseconds. One beat takes the sum of the three waits, and
 //   beats per minute = 60,000 / (wait 1 + wait 2 + wait 3).
@@ -12,12 +12,15 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;            // replaced by the container width
-let drawHeight = 356;             // drawing region, no controls in here
+let drawHeight = 412;             // drawing region, no controls in here (includes the question band)
 let controlHeight = 150;          // four rows of controls: buttons, then three sliders
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let sliderLeftMargin = 190;       // room for the slider labels
 let defaultTextSize = 16;
+const BANNER_Y = 40;              // the question band sits just under the title
+const BANNER_H = 56;
+const OFF = 56;                   // everything below the band is shifted down by this much
 
 // ---- Content (from the chapter's specification) ----
 // X = LED on, . = LED off. These are the small heart and heart pictures of the
@@ -131,7 +134,7 @@ function resetAll() {
   setWaits(DEFAULT_WAITS);
   lockSliders(true);
   startButton.html('Start');
-  message = 'Predict first. How many times will this heart beat in one minute? Type a whole number and press Reveal. Press Start to watch it.';
+  message = 'Press Start if you want to watch the heart before you guess.';
   updateControls();
 }
 
@@ -142,7 +145,7 @@ function onSliderChanged() {
   startButton.html('Pause');
   if (phase === 'explore' && !slidersTouched) {
     slidersTouched = true;
-    message = 'Make any wait longer and the heart slows down. Try each slider. When you are ready, press Try the challenges.';
+    message = 'Make any wait longer and the heart slows down. Try each slider.';
   }
 }
 
@@ -176,8 +179,7 @@ function startChallenge() {
   beatClock = 0;
   attemptsLeft = MAX_ATTEMPTS;
   resolved = false;
-  message = 'Challenge ' + (challengeIndex + 1) + ' of 3: make the heart beat ' + CHALLENGES[challengeIndex].target +
-    ' times a minute. Set the three waits, then press Check. Attempts left: ' + attemptsLeft + '.';
+  message = '';
   updateControls();
 }
 
@@ -205,7 +207,7 @@ function onCheck() {
     } else {
       const direction = exact > c.target ? 'faster' : 'slower';
       message = 'Not yet: your heart beats ' + direction + ' than the target of ' + c.target +
-        ' beats per minute. ' + c.hint + ' Making any wait longer slows the beat. Attempts left: ' + attemptsLeft + '.';
+        ' beats per minute. ' + c.hint + ' Making any wait longer slows the beat.';
     }
   }
   updateControls();
@@ -285,11 +287,40 @@ function draw() {
   text('Heartbeat Frame-Delay Explorer', canvasWidth / 2, 10);
   textSize(defaultTextSize);
 
-  drawLedGrid(FRAMES[frameIndex].rows, margin, 48, 30);
-  drawReadouts(margin + 150 + 24, 48, total);
-  drawTimeline(margin, 210, canvasWidth - 2 * margin, 26, w, total, t, frameIndex);
-  drawMessage(margin, 246, canvasWidth - 2 * margin, 106);
+  drawPromptBanner();
+  drawLedGrid(FRAMES[frameIndex].rows, margin, 48 + OFF, 30);
+  drawReadouts(margin + 150 + 24, 48 + OFF, total);
+  drawTimeline(margin, 210 + OFF, canvasWidth - 2 * margin, 26, w, total, t, frameIndex);
+  drawMessage(margin, 246 + OFF, canvasWidth - 2 * margin, 106);
   drawControlLabels(w);
+}
+
+// The question or task for the current step: large, bold, in a colored band under the title
+function currentPrompt() {
+  if (phase === 'guess') return 'Predict: how many times will this heart beat in one minute? Type a whole number and press Reveal.';
+  if (phase === 'explore') return 'Explore: move the three wait sliders and watch the heart. When you are ready, press Try the challenges.';
+  if (phase === 'challenge') {
+    const n = 'Challenge ' + (challengeIndex + 1) + ' of 3: ';
+    if (resolved) return n + 'finished. Read the feedback, then press ' + (challengeIndex < CHALLENGES.length - 1 ? 'Next challenge.' : 'See result.');
+    return n + 'make the heart beat ' + CHALLENGES[challengeIndex].target + ' times a minute, then press Check. Attempts left: ' + attemptsLeft + '.';
+  }
+  return 'You have finished all three challenges.';
+}
+
+function drawPromptBanner() {
+  stroke('goldenrod');
+  strokeWeight(2);
+  fill('lemonchiffon');
+  rect(margin / 2, BANNER_Y, canvasWidth - margin, BANNER_H, 8);
+  strokeWeight(1);
+  noStroke();
+  fill('black');
+  textStyle(BOLD);
+  textSize(18);
+  textAlign(LEFT, CENTER);
+  text(currentPrompt(), margin, BANNER_Y, canvasWidth - 2 * margin, BANNER_H);
+  textStyle(NORMAL);
+  textSize(defaultTextSize);
 }
 
 // 5x5 LED display like the micro:bit: bright squares are LEDs that are on
