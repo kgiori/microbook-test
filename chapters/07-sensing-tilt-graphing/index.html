@@ -1829,7 +1829,7 @@ Even when the board sits still, a sensor reading can wobble by a point or two, b
 <p class="admonition-title">Predict</p>
 <p>Which of these three do you think will report the biggest numbers in a normal room: <code>tilt x</code>, <code>light level</code> or <code>temperature (°C)</code>? Which will report the smallest?</p>
 </div>
-<p>Find out with your own board. Copy this table onto paper and fill it in with the <code>say</code> script. For each sensor, create the lowest and highest reading you can, and write both down. Try a bright window or a flashlight for <code>light level</code> and a magnet for <code>magnetic field</code>.</p>
+<p>Find out with your own board. Copy this table onto paper and fill it in with the <code>say</code> script. For each sensor, create the lowest and highest reading you can, and write both down. For <code>light level</code>, shine a flashlight, such as the one on a smartphone, straight onto the LED display. For <code>magnetic field</code>, use a magnet.</p>
 <table>
 <thead>
 <tr>
@@ -1907,7 +1907,7 @@ A number on its own is like a mark with no ruler. Once you know the lowest and h
 <p><img alt="A forever loop containing a graph block with light level and temperature in its two input slots, and a wait 100 millisecs block" src="../../img/examples/ch07/graph-light-temperature.png" /></p>
 <p class="script-hint"><a download="download" href="../../img/examples/ch07/graph-light-temperature.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
 </div>
-<p>Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which can climb into the hundreds. This is value range again: two lines drawn on one scale only look fair when their ranges are close.</p>
+<p>Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which reached about 950 on the test board with a flashlight shining on the display. This is value range again: two lines drawn on one scale only look fair when their ranges are close.</p>
 <div class="admonition mascot-tip">
 <p class="admonition-title">Draw what you need to compare</p>
 <p><img alt="Blocksie sharing a tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
@@ -2117,7 +2117,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <p class="script-hint"><a download="download" href="../../img/examples/ch07/record-magnetic-field.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
 </div>
 <p>The <code>repeat</code> block runs the two blocks inside it 250 times, and each trip takes about 20 milliseconds, so one press records about 5 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.</p>
-<p>You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in <a href="../03-getting-set-up/">Chapter 3</a>, instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result.</p>
+<p>You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in <a href="../03-getting-set-up/">Chapter 3</a>, instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result. If the board is disconnected or the graph window is empty when you get back, the Bluetooth signal didn't reach that far. Try again close to the laptop first, and then pick spots a little farther away each time, until you find where the signal stops reaching.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>You will test four places: next to a small magnet, close to your laptop, close to a smartphone, and out in the middle of the room. Put them in order, from the biggest <code>magnetic field</code> number to the smallest. Which one are you least sure about?</p>
