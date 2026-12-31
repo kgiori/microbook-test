@@ -752,6 +752,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#if-and-if-else" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If and If Else
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#random-numbers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1402,6 +1413,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#if-and-if-else" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If and If Else
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#random-numbers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1717,7 +1739,7 @@ Each <code>when</code> hat is like a guard who asks one question again and again
 <p><img alt="Blocksie sharing a tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
 Your readings may be very different from the ones in the pictures. Choose a number a little above your dark reading and a bigger one a little below your bright reading, and use those in the scripts.</p>
 </div>
-<p>A <strong>threshold</strong> is a number that separates one case from another, such as "dark" from "not dark." The first night light is a <code>when</code> hat script, so it works like the turn signal, and it uses two blocks you haven't seen. A <strong>comment</strong> block holds a note for people, and MicroBlocks ignores it when the script runs. The <code>wait until</code> block pauses the script until its condition is true, and then the script carries on with the next block.</p>
+<p>A <strong>threshold</strong> is a number that separates one case from another, such as "dark" from "not dark." The night light is a <code>when</code> hat script, so it works like the turn signal, and it uses two blocks you haven't seen. A <strong>comment</strong> block holds a note for people, and MicroBlocks ignores it when the script runs. The <code>wait until</code> block pauses the script until its condition is true, and then the script carries on with the next block.</p>
 <div class="script-figure">
 <p><img alt="A when hat for light level less than 20. A comment says: it got dark, so show a sleeping face for a night light. Then display image asleep, then wait until light level is greater than 50. A comment says: getting light out, time to wake up. Then display image happy, wait 500 millisecs and clear display." src="../../img/examples/ch08/night-light-when.png" /></p>
 <p class="script-hint"><a download="download" href="../../img/examples/ch08/night-light-when.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
@@ -1729,24 +1751,15 @@ Your readings may be very different from the ones in the pictures. Choose a numb
 <p>You cover the board until the sleeping face appears. Then you uncover it just a little, so the light level is somewhere between 20 and 50. What will the display do?</p>
 </div>
 <p>Try it, then uncover the board all the way. Was your guess right? The sleeping face stays until the light passes 50, because <code>wait until</code> only moves on when its condition is true.</p>
-<p>The <code>when</code> hat is not the only way to decide. An <strong>if block</strong> makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. Because an <code>if</code> block only checks once each time the script reaches it, it usually sits inside a <code>forever</code> loop so that it keeps asking.</p>
-<p>An <strong>if else</strong> block gives the script more than one path. The first path runs when the first condition is true. An <code>else if</code> path asks a second question, and runs when the first answer is false and the second is true. Exactly one path runs each time. In the night light below, the second question is the opposite of the first, so a plain <code>else</code> would work just as well. The <code>≥</code> block asks whether the first number is greater than or equal to the second, so <code>light level ≥ 30</code> is true at 30 and above. The script checks the light once a second.</p>
-<div class="script-figure">
-<p><img alt="When started, a forever loop contains an if block. If light level is less than 30, a comment says it got dark so show a sleeping face, and the script displays image asleep. Else if light level is greater than or equal to 30, a comment says getting light out so time to wake up, and the script clears the display. After the if block, the loop waits 1000 millisecs." src="../../img/examples/ch08/night-light-if-else.png" /></p>
-<p class="script-hint"><a download="download" href="../../img/examples/ch08/night-light-if-else.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Predict</p>
-<p>What would happen if you deleted the second path, so the script only had <code>if light level &lt; 30</code> with the sleeping face? You cover the board, then uncover it. What will the display do?</p>
-</div>
-<p>You can try it by dragging the <code>else if</code> path away. The sleeping face stays on in a bright room, because an <code>if</code> block only does something when its answer is true and does nothing at all when the answer is false. Nothing ever clears the display. That is a bug, and bugs are puzzles. The second path is the fix.</p>
-<p>Both night lights ask a question about a sensor and act on the answer, so here is how they differ:</p>
+<p>Here is a what-if to try. Watch the light level while the display is lit. Does the number change? If it does, what could that do to your night light?</p>
+<h2 id="if-and-if-else">If and If Else<a class="headerlink" href="#if-and-if-else" title="Permanent link">&para;</a></h2>
+<p>The <code>when</code> hat is not the only way to decide. An <strong>if block</strong> makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. An <code>if</code> block only checks when the script reaches it, so it usually sits inside a <code>forever</code> loop to keep asking.</p>
+<p>An <strong>if else</strong> block gives the script two paths. The first path runs when the condition is true, and the path under <strong>else</strong> runs when it is false. Exactly one of the two runs each time. You will use one in the coin flip later in this chapter.</p>
+<p>Here is how the two kinds of decision block differ:</p>
 <ul>
 <li>A <strong><code>when</code> hat</strong> starts a whole script whenever its condition is true. It does the watching itself, so the script is short.</li>
 <li>An <strong><code>if</code> block</strong> makes a choice at one spot inside a script, so it needs a loop around it to keep asking. It is handy when the decision is one step in a longer script.</li>
 </ul>
-<p>Which version is easier to read? Either one can be right, so try both and decide.</p>
-<p>Here is a what-if to try. Watch the light level while the display is lit. Does the number change? If it does, what could that do to your night light?</p>
 <h2 id="random-numbers">Random Numbers<a class="headerlink" href="#random-numbers" title="Permanent link">&para;</a></h2>
 <p>A <strong>random number</strong> is a number picked by chance, so nobody can tell in advance which one it will be, not even you. The <code>random _ to _</code> block in the Operators palette is a reporter that picks a new random number each time you use it. Its two inputs set the <strong>random range</strong>, which is the lowest and highest numbers it is allowed to pick. Both ends count, so <code>random 1 to 6</code> can pick 1, 2, 3, 4, 5 or 6, exactly like a die.</p>
 <div class="script-figure">
