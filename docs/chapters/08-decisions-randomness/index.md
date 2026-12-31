@@ -6,7 +6,7 @@ Compares values, works with true and false, makes decisions with conditions and 
 
 ## Concepts Covered
 
-This chapter covers the following 17 concepts from the learning graph:
+This chapter covers the following 15 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -22,8 +22,6 @@ This chapter covers the following 17 concepts from the learning graph:
 | Event-Driven Program | 6 |
 | Random Number | 11 |
 | Random Range | 2 |
-| Plot Pixel | 8 |
-| Unplot Pixel | 2 |
 | Falling Sand Project | 1 |
 | Tinkering | 10 |
 | What If Questions | 9 |

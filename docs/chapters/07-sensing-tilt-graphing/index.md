@@ -170,7 +170,7 @@ When the board is held still, `tilt x`, `tilt y` and `tilt z` each run from abou
 !!! question "Predict"
     Which of these three do you think will report the biggest numbers in a normal room: `tilt x`, `light level` or `temperature (°C)`? Which will report the smallest?
 
-Find out with your own board. Copy this table onto paper and fill it in with the `say` script. For each sensor, create the lowest and highest reading you can, and write both down. Try a bright window or a flashlight for `light level` and a magnet for `magnetic field`.
+Find out with your own board. Copy this table onto paper and fill it in with the `say` script. For each sensor, create the lowest and highest reading you can, and write both down. For `light level`, shine a flashlight, such as the one on a smartphone, straight onto the LED display. For `magnetic field`, use a magnet.
 
 | Sensor | How I made the lowest number | Lowest | How I made the highest number | Highest |
 |--------|------------------------------|--------|-------------------------------|---------|
@@ -216,7 +216,7 @@ The graph uses one scale for every line, and that scale can hide a small number.
 
 </div>
 
-Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which can climb into the hundreds. This is value range again: two lines drawn on one scale only look fair when their ranges are close.
+Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which reached about 950 on the test board with a flashlight shining on the display. This is value range again: two lines drawn on one scale only look fair when their ranges are close.
 
 !!! mascot-tip "Draw what you need to compare"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
@@ -351,7 +351,7 @@ Now collect your own samples, and go hunting for strong magnetic fields. Waving 
 
 The `repeat` block runs the two blocks inside it 250 times, and each trip takes about 20 milliseconds, so one press records about 5 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
 
-You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in [Chapter 3](../03-getting-set-up/index.md), instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result.
+You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in [Chapter 3](../03-getting-set-up/index.md), instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result. If the board is disconnected or the graph window is empty when you get back, the Bluetooth signal didn't reach that far. Try again close to the laptop first, and then pick spots a little farther away each time, until you find where the signal stops reaching.
 
 !!! question "Predict"
     You will test four places: next to a small magnet, close to your laptop, close to a smartphone, and out in the middle of the room. Put them in order, from the biggest `magnetic field` number to the smallest. Which one are you least sure about?

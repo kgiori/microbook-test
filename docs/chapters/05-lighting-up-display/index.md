@@ -15,7 +15,7 @@ Draws images on the 5x5 LED display, responds to buttons, and powers the board f
 
 ## Concepts Covered
 
-This chapter covers the following 17 concepts from the learning graph:
+This chapter covers the following 19 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
@@ -23,8 +23,10 @@ This chapter covers the following 17 concepts from the learning graph:
 | 5x5 LED Display | 60 |
 | Pixel | 22 |
 | X and Y Coordinates | 21 |
+| Plot Pixel | 8 |
 | LED Display Library | 33 |
 | Drawing an Image | 14 |
+| Unplot Pixel | 2 |
 | Clear Display | 5 |
 | TFT and OLED Screens | 1 |
 | Buttons A and B | 5 |
