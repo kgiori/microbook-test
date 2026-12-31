@@ -373,7 +373,7 @@ Now collect your own samples, and go hunting for strong magnetic fields. Waving 
 
 </div>
 
-The `repeat` block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
+The `repeat` block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250 and/or raise the wait time of 20 to 50 or more. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
 
 You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in [Chapter 3](../03-getting-set-up/index.md), instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result. If the board is disconnected or the graph window is empty when you get back, the Bluetooth signal didn't reach that far. Try again close to the laptop first, and then pick spots a little farther away each time, until you find where the signal stops reaching.
 
@@ -401,7 +401,7 @@ To log for hours, such as the temperature near a window overnight, put `temperat
 2. Partner B watches only the Data Graph window, and guesses how the board is being held. Say your guess out loud or write it down before the board comes out.
 3. Partner A shows the board. Was the guess right? Then trade places, so each of you takes turns holding the board and guessing.
 
-For a harder mystery, click the expansion arrow on `graph` to add `tilt z`, so Partner B has three lines to read and can tell face up from face down. A board with a battery pack, connected over Bluetooth (BLE) as in the magnetic field hunt, works best: Partner A can carry it anywhere in the room, well out of Partner B's sight. If your board is on a short cable, Partner A can hold it just out of Partner B's sight, or Partner B can look away from the board and not at the graph until Partner A is ready.
+For a harder mystery, click the expansion arrow on `graph` to add `tilt z`, so Partner B has three lines to read and can tell face up from face down. A board with a battery pack, connected over Bluetooth (BLE) as in the magnetic field hunt, works best because Partner A can easily move it behind their back or any place out of Partner B's sight. If your board is on a short cable, Partner A can hold it just out of Partner B's sight, or Partner B can look away from the board and not at the graph until Partner A is ready.
 
 !!! note "Teacher note: where sensors go next"
     Students enjoy making real electronic gadgets, such as a turn signal that lights up when the board tilts left or right, or a night light that switches on in the dark. Both need a decision, so they arrive in Chapter 8 with the `when` condition hat and comparison blocks. Chapter 9 uses the value range to turn a tilt into a position on the display, which gives the Bubble Level. Chapter 10 uses `acceleration` to detect shakes and free fall. Chapter 14 sends sensor readings over radio, which lets a second micro:bit log the data and graph it for the whole class.
@@ -433,7 +433,7 @@ Your robot can feel which way is down, and you can see what it feels. Here is th
 
 !!! mascot-celebration "Your robot can feel the world"
     ![Blocksie celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
-    You read sensors, worked out how an accelerometer feels gravity, learned the board's x, y and z axes, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.
+    You read sensors, worked out how an accelerometer feels gravity, learned the board's x, y and z tilt axes, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.
 
 Before moving on, make sure you can:
 
