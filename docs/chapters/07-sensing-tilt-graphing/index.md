@@ -74,6 +74,10 @@ The sensor blocks explored in this chapter live in the **Basic Sensors library**
 - `temperature (°C)`, which tells you how warm it is, in degrees Celsius
 - `magnetic field`, which tells you how strong a magnetic field is near the board
 
+Here are all seven blocks, as they look in the Basic Sensors library.
+
+![The seven Basic Sensors reporter blocks, each a purple rounded block: tilt x, tilt y, tilt z, acceleration, light level, temperature (°C) and magnetic field.](../../img/chapters/ch07/basic-sensors-blocks.png)
+
 !!! question "Predict"
     You click `light level` while the board lies on the desk in a bright room. Then you cover the LED display with your hand and click it again. What do you think will happen to the number?
 
