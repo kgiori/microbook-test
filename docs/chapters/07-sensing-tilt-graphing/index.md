@@ -1,6 +1,6 @@
 ---
 title: "Your Robot Has Senses"
-description: "Read the micro:bit's sensors, learn how the accelerometer feels gravity, use x and y coordinates on the display and on the board, and graph live sensor values to find their range and read their shape."
+description: "Read the micro:bit's sensors, learn how the accelerometer feels gravity, name the board's x, y and z axes, and graph live sensor values to find their range and read their shape."
 generated_by: claude skill chapter-content-generator
 updated_manually_by: Kathy Giori
 date: "2026-12-29 21:50:00"
@@ -11,16 +11,14 @@ version: 1.11
 
 ## Summary
 
-Uses the accelerometer to read tilt on each axis, maps the display to x and y coordinates, and graphs live sensor values to discover their range and behavior. It connects code to physics for the first time through live sensor data. After this chapter, students can read a sensor, graph its values and describe its range.
+Uses the accelerometer to read tilt on each axis, and graphs live sensor values to discover their range and behavior. It connects code to physics for the first time through live sensor data. After this chapter, students can read a sensor, graph its values and describe its range.
 
 ## Concepts Covered
 
-This chapter covers the following 16 concepts from the learning graph:
+This chapter covers the following 14 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Pixel | 22 |
-| X and Y Coordinates | 21 |
 | Axis | 12 |
 | Basic Sensors Library | 22 |
 | Gravity | 32 |
@@ -56,7 +54,7 @@ You have been using a sensor since Chapter 4: every time you pressed button A or
 
 - **Read sensors:** ask the board for its tilt, acceleration, light level, temperature and magnetic field.
 - **Feel gravity:** find out how a tiny chip knows which way is down.
-- **Use coordinates:** name every pixel on the display, and every direction on the board, with an x and a y.
+- **Name the axes:** describe the three directions on the board with an x, a y and a z.
 - **Find ranges:** discover the lowest and highest number each sensor can report.
 - **Draw graphs:** watch live values as lines, and read what the lines say.
 - **Be a sensor detective:** work out what happened to a board by looking only at its graph.
@@ -129,7 +127,7 @@ An **axis** is a straight line along which something is measured. The micro:bit 
 
 ![A micro:bit lying flat with its display facing up. A red arrow labeled x points to the right, a green arrow labeled y points toward you, and a blue arrow labeled z points straight up out of the board.](../../img/chapters/ch07/microbit-axes.svg)
 
-The picture shows the three axes on a board lying flat with its display facing up. Red is x, green is y and blue is z, the same order and colors that the graph lines will use later in this chapter.
+The picture shows the three axes on a board lying flat with its display facing up. Red is x, green is y and blue is z, the same order and colors that the `graph` block uses for its first, second and third values.
 
 **Tilt** is how far the board leans away from lying flat, and the accelerometer reports it with one block for each axis. The `tilt x` block reports the lean along the x axis, so it tells you how far the board is tipped to the left or to the right. The `tilt y` block reports the lean along the y axis, so it tells you how far the board is tipped toward you or away from you. A board lying flat on a table reads 0 for both.
 
@@ -151,47 +149,27 @@ Here are the four blocks side by side.
 !!! question "Predict"
     Hold the board flat and run the `say` script from the last section. Now lift the left edge so the right edge is lower. Will `tilt x` become positive or negative? Which number changes if you lift the edge nearest you instead?
 
-Try all four directions, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer.
-
-!!! question "Predict"
-    You lay the board face up on the desk, and then flip it over so the display faces the desk. What will `tilt z` do? What will `tilt x` and `tilt y` do?
-
-Drag `tilt z` into a third slot of the `say` block, using the expansion arrow, and try it. Was your guess right?
+Tilt the board left and right, and forward and back, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer.
 
 !!! question "Predict"
     You slowly tip the board from lying flat to standing on its edge. What will `acceleration` do? What will it do when you shake the board?
 
-Put `acceleration` into the `say` block and test your guess. Watch `tilt z` fall while `tilt x` or `tilt y` rises, and notice that `acceleration` hardly moves until you shake the board.
+Use the expansion arrow to add `acceleration` as a fourth value in the `say` block, and test your guess. Watch `tilt z` fall while `tilt x` or `tilt y` rises, and notice that `acceleration` hardly moves until you shake the board.
 
 !!! mascot-warning "The numbers wobble"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
     Even when the board sits still, a sensor reading can wobble by a point or two, because tiny vibrations and electrical noise get in. Don't expect the same number every time: look for the bigger pattern, such as "about 50", and leave a little room when you compare numbers.
 
-## Coordinates on the Display
-
-The tilt numbers share their names with something you have used since Chapter 5: the display. A **pixel** is one dot of the picture, and on the micro:bit it is one LED. The display is a grid of 5 columns and 5 rows, which makes 25 pixels. Every pixel has an address made of two numbers, called its **x and y coordinates**. The x coordinate counts columns, from 1 at the left to 5 at the right. The y coordinate counts rows, from 1 at the top to 5 at the bottom.
-
-You can light one pixel with the `plot x _ y _` block from the LED Display library, which turns on the LED at the coordinates in its two slots. You don't need a script for this: type two numbers into the block and click it, and it runs once. The block `clear display` turns every pixel off again.
-
-!!! question "Predict"
-    You type 5 in the x slot and 1 in the y slot of `plot x _ y _`, and then click the block. Which pixel do you think will light: top left, top right, bottom left or bottom right?
-
-Try it. Was your guess right? Click `clear display`, and then try `plot x 1 y 5` and `plot x 3 y 3`. Keep changing the numbers until you can light any pixel you choose on the first try. If the pixel is in the wrong place, you probably swapped x and y: x comes first.
-
-Here is a puzzle. Light `plot x 2 y 4`, then `clear display`, and then light `plot x 4 y 2`. The two pixels are in different places, because swapping x and y moves a pixel. Can you find a pixel that stays put when you swap its x and y? Predict first, and then check with the display: such pixels all lie along one line from corner to corner.
-
-The y numbers on the display grow as you move *down*, and on the board `tilt y` grows when the edge nearest you goes *down*. That is no accident. A pixel at the bottom of the display and a board tipped toward the bottom use the same direction, so x and y mean the same thing in both places. Chapters 8 and 9 use this to make a dot roll around the display as you tip the board.
-
 ## Value Range
 
 Every sensor has a lowest number and a highest number that it can report. The span between them is its **value range**. Knowing the range matters because a number only means something when you know where it sits between the two ends. A tilt of 50 is a strong lean if the range ends at 100, and a tiny lean if the range ends at 1000.
 
-The tilt blocks report numbers from -100 to 100 when you tip the board gently. For `tilt x` and `tilt y`, flat is 0, the far end on the right (or nearest you) is 100, and the far end on the other side is -100. For `tilt z`, face up is 100 and face down is -100. A hard shake can push the numbers past those ends for a moment. The `light level` block covers a different set of numbers, from 0 in complete darkness up to about 255 in bright light, and it never goes below zero. `temperature (°C)` has no fixed ends that matter to you, because it just follows the room: indoors it usually sits between about 15 and 30. `magnetic field` rests at a number that depends on your board and your room, near 500 on the test board, and it changes when a magnet comes near, so find the highest number you can make with the magnet you have.
+When the board is held still, `tilt x`, `tilt y` and `tilt z` each run from about -100 to 100. A hard shake can push the numbers past those ends for a moment. The other sensors use very different numbers, and the table below is how you will find out how different.
 
 !!! question "Predict"
     Which of these three do you think will report the biggest numbers in a normal room: `tilt x`, `light level` or `temperature (°C)`? Which will report the smallest?
 
-Find out with your own board. Copy this table onto paper and fill it in with the `say` script. For each sensor, create the lowest and highest reading you can, and write both down.
+Find out with your own board. Copy this table onto paper and fill it in with the `say` script. For each sensor, create the lowest and highest reading you can, and write both down. Try a bright window or a flashlight for `light level` and a magnet for `magnetic field`.
 
 | Sensor | How I made the lowest number | Lowest | How I made the highest number | Highest |
 |--------|------------------------------|--------|-------------------------------|---------|
@@ -226,22 +204,6 @@ A **live sensor graph** is a graph that keeps drawing new readings as the sensor
 
 Open the Data Graph window, click the script, and try it. The first value you drop into `graph` draws a red line and the second draws a green one, so here `tilt x` is red and `tilt y` is green. Was your picture right?
 
-You don't have to graph two values. Put a single sensor in `graph` to watch it alone, or click the expansion arrow again to add a third slot. Here is a script that graphs all three tilt blocks at once.
-
-<div class="script-figure" markdown="1">
-
-![A forever loop containing a graph block with tilt x, tilt y and tilt z in its three input slots, and a wait 10 millisecs block](../../img/examples/ch07/graph-tilt-xyz.png)
-
-[Download script](../../img/examples/ch07/graph-tilt-xyz.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-!!! question "Predict"
-    With the board flat and face up, which of the three lines will sit high, and which two will sit near 0? Now you slowly turn the board over. What do you expect to see?
-
-Open the Data Graph window, click the script and hold the board flat. The third line is blue, so `tilt z` is blue, and it should sit high while the red and green lines rest near 0. Now rotate the board slowly, in every direction you can think of, and watch the lines trade places. When you tip the board, one line rises while another falls. Can you find a position where all three lines sit at 0? You can't, because gravity always pulls along at least one axis.
-
 The graph uses one scale for every line, and that scale can hide a small number. Here is a script that graphs `light level` and `temperature (°C)` together.
 
 <div class="script-figure" markdown="1">
@@ -253,33 +215,15 @@ The graph uses one scale for every line, and that scale can hide a small number.
 
 </div>
 
-Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which go up to 255. This is value range again: two lines drawn on one scale only look fair when their ranges are close.
+Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which can climb into the hundreds. This is value range again: two lines drawn on one scale only look fair when their ranges are close.
 
 !!! mascot-tip "Draw what you need to compare"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
     If one line looks flat, graph it alone, or graph it with a sensor that has a similar range, such as `tilt x` and `tilt y`. If a line has gone off the top of the window, click the minus magnifier to zoom out.
 
-## Reading a Graph
+## Exploring Tilt on a Graph
 
-A graph is a picture with rules, and the rules are quick to learn. The horizontal direction is **time**, and it moves from left to right, so the newest reading is always at the right-hand edge. The vertical direction is the **value**, so a higher point means a bigger number. Each line has a color, and the colors follow the order of the blocks in `graph`. Three questions will read almost any graph:
-
-1. **Which line moved?** A line that stays near 0 tells you its axis was not tipped at all.
-2. **Which way did it go?** Above 0 is a positive number, and below 0 is a negative one.
-3. **How long did it stay there?** A long flat stretch means the board was held still.
-
-The shape of a line tells a story, and the table below sums up the most common shapes.
-
-| Shape of the line | What happened to the board |
-|-------------------|----------------------------|
-| A flat line at 0 | The board was lying flat |
-| A flat line away from 0 | The board was tipped and held still |
-| A slope up or down | The board was being tipped |
-| A bump that returns to 0 | The board was tipped and then laid flat again |
-| A small wiggle on a flat line | Normal noise, or a slightly shaky hand |
-| Two lines changing at different times | The board was tipped in more than one direction |
-| One line rises while another falls | The board is turning, so gravity's pull is moving from one axis to another |
-
-Now try it with a virtual board. In the **Tilt and Graph Explorer**, you tip a board by moving two sliders, and the sim draws the `tilt x` and `tilt y` lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows `tilt x` and `tilt y` only, so try `tilt z` on a real board. You can use it with or without a real board.
+In case you don't have a micro:bit, you can visualize tilt data using the virtual board below. In the **Tilt and Graph Explorer**, you tip a board by moving two sliders, and the sim draws the `tilt x` and `tilt y` lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows `tilt x` and `tilt y` only, so try `tilt z` on a real board. You can use it with or without a real board.
 
 <iframe src="../../sims/tilt-graph-explorer/main.html" height="624px" width="100%" scrolling="no"></iframe>
 
@@ -297,7 +241,7 @@ Type: microsim
 **Bloom Verb:** distinguish<br/>
 **Learning Objective:** The learner will distinguish which of four described motions of the board drew each of four graphs of tilt x and tilt y, by reading which line moved, which way it went and how long it stayed there, in 4 of 4 graphs.
 
-**Prerequisites:** tilt, tilt x, tilt y, axis, value range, live sensor graph, reading a graph (all defined in the sections "Tilt and Acceleration", "Value Range", "Graphing Live Sensors" and "Reading a Graph" above this block).
+**Prerequisites:** tilt, tilt x, tilt y, axis, value range, live sensor graph, reading a graph (all defined in the sections "Tilt and Acceleration", "Value Range", "Graphing Live Sensors" and "Exploring Tilt on a Graph" above this block).
 
 **Evidence of Mastery:** In the Match the Graph activity the learner picks one of four motions for each of four graphs and presses Check. A pick is correct when it equals the Correct motion in the table below. Mastery is 4 of 4 graphs correct, each within 2 attempts. The two prediction questions and tipping the virtual board in Explore are exploration, not part of the mastery score.
 
@@ -431,7 +375,7 @@ Here is a sample recorded by the book's author, who waved a micro:bit over diffe
 
 ![A line graph of 303 magnetic field readings. The line rests near 500, dips to about 210, climbs to a peak of about 2300, dips slightly, climbs to a tall peak of 4000 near reading 213, and then falls back to about 235.](../../img/chapters/ch07/magnetic-field-laptop.svg)
 
-Read it with the three questions from the Reading a Graph section. The line rests near 500 at first, then wanders down to about 210 before it rises. Then it climbs to about 2300, dips a little, and climbs again to a tall peak of 4000. By the end it has settled near 235.
+Read it by asking three questions: which line moved, which way did it go, and how long did it stay there? The line rests near 500 at first, then wanders down to about 210 before it rises. Then it climbs to about 2300, dips a little, and climbs again to a tall peak of 4000. By the end it has settled near 235.
 
 - When was the board closest to something with a strong magnetic field?
 - The line starts near 500 and ends near 235. What might make the resting number different at the end? Talk it over with a partner.
@@ -490,14 +434,13 @@ Your robot can feel which way is down, and you can see what it feels. Here is th
 | Know which way the board leans | `tilt x`, `tilt y` and `tilt z` | Right edge down and nearest edge down are positive, and face up is positive for z |
 | Know how hard the whole board is pushed | `acceleration` | About 100 when still, however you tip it, and higher when shaken |
 | Know how strong a magnetic field is near the board | `magnetic field` | Not 0 even with no magnet, because the Earth is a magnet, and it changes as a magnet comes close |
-| Name a pixel | x (column 1 to 5) and y (row 1 to 5) | x comes first, and y grows downward |
-| Know how big a sensor's numbers can get | Find its value range | Tilt runs from -100 to 100 and light from 0 to about 255 |
+| Know how big a sensor's numbers can get | Find its value range | Tilt runs from about -100 to 100, and the other sensors use very different numbers |
 | Draw a sensor as a line | `graph` inside a `forever` loop | The first value is red, the second is green and the third is blue |
 | Read a graph | Ask three questions | Which line moved? Which way? How long? |
 
 !!! mascot-celebration "Your robot can feel the world"
     ![Blocksie celebrating](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
-    You read sensors, worked out how an accelerometer feels gravity, named pixels with x and y, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.
+    You read sensors, worked out how an accelerometer feels gravity, learned the board's x, y and z axes, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.
 
 Before moving on, make sure you can:
 
@@ -505,7 +448,6 @@ Before moving on, make sure you can:
 - Explain in your own words how gravity lets the accelerometer find out which way is down
 - Say which edge is lowest when `tilt x` or `tilt y` is positive or negative
 - Say what `tilt z` reads face up and face down, and how x, y and z together make up `acceleration`
-- Find a pixel from its x and y coordinates, and write the coordinates of a pixel you see
 - Say what a value range is and find the range of a sensor with a table
 - Open the Data Graph window, graph one, two or three sensor values, and read the lines
 - Tell a story from a graph: which line moved, which way, and for how long
