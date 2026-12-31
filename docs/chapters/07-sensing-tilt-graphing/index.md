@@ -220,7 +220,7 @@ The graph uses one scale for every line, and that scale can hide a small number.
 
 </div>
 
-Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which reached about 950 on the test board with a flashlight shining on the display. This is value range again: two lines drawn on one scale only look fair when their ranges are close.
+Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, probably near 20, are small next to the light numbers, which reached about 950 on the test board with a flashlight shining on the display. When you zoom in to see the temperature range, the light level may be well off the graph. But if you zoom out to see the maximum light level, the temperature will appear to be near zero. One solution? Graph each sensor separately.
 
 !!! mascot-tip "Draw what you need to compare"
     ![Blocksie sharing a tip](../../img/mascot/tip.png){ class="mascot-admonition-img" }
