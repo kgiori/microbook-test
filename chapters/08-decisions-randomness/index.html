@@ -752,6 +752,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#random-numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Random Numbers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#if-and-if-else" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -763,10 +774,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#random-numbers" class="md-nav__link">
+  <a href="#magic-glitter" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Random Numbers
+        Magic Glitter
       
     </span>
   </a>
@@ -1413,6 +1424,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#random-numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Random Numbers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#if-and-if-else" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1424,10 +1446,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#random-numbers" class="md-nav__link">
+  <a href="#magic-glitter" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Random Numbers
+        Magic Glitter
       
     </span>
   </a>
@@ -1634,7 +1656,7 @@ Until now your robot has done exactly what you told it, every time. Now it gets 
 <li><strong>Use chance:</strong> pick random numbers for a die, a coin and some glitter.</li>
 <li><strong>Tinker:</strong> change one thing at a time and ask "what if?"</li>
 </ul>
-<p>Keep a micro:bit connected to MicroBlocks and follow along. The turn signal, the night light and the glitter read the board's sensors, so they need a real micro:bit. Boardie, the virtual board, can run the die and the coin flip, which use only the buttons.</p>
+<p>Keep a micro:bit connected to MicroBlocks and follow along. The turn signal, the night light, the coin flip and the glitter read the board's sensors, so they need a real micro:bit. Boardie, the virtual board, can run the die, which uses only a button.</p>
 <h2 id="true-or-false">True or False?<a class="headerlink" href="#true-or-false" title="Permanent link">&para;</a></h2>
 <p>In Chapter 7 the sensors gave you numbers such as -63, 12 or 940. A number is useful, but a robot can't act on "12" until it knows what the number means. A <strong>comparison</strong> asks how two values relate to each other. A <strong>comparison operator</strong> is a block that compares two values and reports the answer. You will use three of them, and you will find them in the Operators palette:</p>
 <ul>
@@ -1752,14 +1774,6 @@ Your readings may be very different from the ones in the pictures. Choose a numb
 </div>
 <p>Try it, then uncover the board all the way. Was your guess right? The sleeping face stays until the light passes 50, because <code>wait until</code> only moves on when its condition is true.</p>
 <p>Here is a what-if to try. Watch the light level while the display is lit. Does the number change? If it does, what could that do to your night light?</p>
-<h2 id="if-and-if-else">If and If Else<a class="headerlink" href="#if-and-if-else" title="Permanent link">&para;</a></h2>
-<p>The <code>when</code> hat is not the only way to decide. An <strong>if block</strong> makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. An <code>if</code> block only checks when the script reaches it, so it usually sits inside a <code>forever</code> loop to keep asking.</p>
-<p>An <strong>if else</strong> block gives the script two paths. The first path runs when the condition is true, and the path under <strong>else</strong> runs when it is false. Exactly one of the two runs each time. You will use one in the coin flip later in this chapter.</p>
-<p>Here is how the two kinds of decision block differ:</p>
-<ul>
-<li>A <strong><code>when</code> hat</strong> starts a whole script whenever its condition is true. It does the watching itself, so the script is short.</li>
-<li>An <strong><code>if</code> block</strong> makes a choice at one spot inside a script, so it needs a loop around it to keep asking. It is handy when the decision is one step in a longer script.</li>
-</ul>
 <h2 id="random-numbers">Random Numbers<a class="headerlink" href="#random-numbers" title="Permanent link">&para;</a></h2>
 <p>A <strong>random number</strong> is a number picked by chance, so nobody can tell in advance which one it will be, not even you. The <code>random _ to _</code> block in the Operators palette is a reporter that picks a new random number each time you use it. Its two inputs set the <strong>random range</strong>, which is the lowest and highest numbers it is allowed to pick. Both ends count, so <code>random 1 to 6</code> can pick 1, 2, 3, 4, 5 or 6, exactly like a die.</p>
 <div class="script-figure">
@@ -1776,13 +1790,33 @@ Your readings may be very different from the ones in the pictures. Choose a numb
 <p><img alt="Blocksie thinking" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
 A random block doesn't remember what it picked last time. Even after three 4s in a row, a 4 is just as likely as any other number on the next roll.</p>
 </div>
-<p>A coin is a random range of two: <code>random 1 to 2</code>. This script says Heads if the number is 1, and Tails otherwise. It brings together three ideas from this chapter: a random number, the equality comparison and <code>if else</code>:</p>
+<h2 id="if-and-if-else">If and If Else<a class="headerlink" href="#if-and-if-else" title="Permanent link">&para;</a></h2>
+<p>The <code>when</code> hat is not the only way to decide. An <strong>if block</strong> makes a choice at one spot inside a script. It holds a condition and a stack of blocks. If the condition is true, MicroBlocks runs the blocks inside. If it is false, MicroBlocks skips them and carries on. An <code>if</code> block only checks when the script reaches it, so it usually sits inside a <code>forever</code> loop to keep asking.</p>
+<p>An <strong>if else</strong> block gives the script two paths. The first path runs when the condition is true, and the path under <strong>else</strong> runs when it is false. Exactly one of the two runs each time. The coin flip below uses one.</p>
+<p>Here is how the two kinds of decision block differ:</p>
+<ul>
+<li>A <strong><code>when</code> hat</strong> starts a whole script whenever its condition is true. It does the watching itself, so the script is short.</li>
+<li>An <strong><code>if</code> block</strong> makes a choice at one spot inside a script, so it needs a loop around it to keep asking. It is handy when the decision is one step in a longer script.</li>
+</ul>
+<p>A coin flip is a good first decision with two paths, and <code>random 1 to 2</code> works like a coin: the number is either 1 or 2. In Chapter 7 you found that a board lying face down reads about -100 on <code>tilt z</code>. So this script starts when you flip the board over, with a <code>when</code> hat for <code>tilt z &lt; -90</code>. The <code>if else</code> block asks whether the random number equals 1. If it does, the board says Heads and shows a happy face. If not, it says Tails and shows a snake. Then it waits two seconds so you can see the result, and clears the display.</p>
 <div class="script-figure">
-<p><img alt="When button A is pressed, if random 1 to 2 equals 1, say Heads, else say Tails." src="../../img/examples/ch08/coin-flip.png" /></p>
-<p class="script-hint"><a download="download" href="../../img/examples/ch08/coin-flip.png">Download script</a> and drag the file into MicroBlocks to try it. No board? Connect to <strong>Boardie</strong>, the virtual board in MicroBlocks.</p>
+<p><img alt="A when hat for tilt z less than -90. Inside, an if else block asks whether random 1 to 2 equals 1. If so, it says Heads and displays image happy. Else it says Tails and displays image snake. After the if else block, the script waits 2000 millisecs and clears the display." src="../../img/examples/ch08/coin-flip.png" /></p>
+<p class="script-hint"><a download="download" href="../../img/examples/ch08/coin-flip.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
 </div>
-<p>The <code>=</code> block works well here, because a random whole number is always exactly 1 or exactly 2. Try the what-if: change the 2 to a 4, so the coin says Heads only when the random number is 1. Is Heads now more likely or less likely?</p>
-<p>Chance can do more than show a number. The Magic Glitter project below uses random numbers to choose where pixels light up. It needs one new block first. The <code>abs</code> block, short for absolute value, ignores the sign of a number: the absolute value of -60 is 60, and the absolute value of 60 is also 60. That means <code>abs tilt x &gt; 50</code> is true when the board is tipped far to the left or far to the right, so one hat handles both sides.</p>
+<div class="admonition question">
+<p class="admonition-title">Predict</p>
+<p>You hold the board face up, then flip it over so the display faces the table. What do you think will happen? Will you get the same result every time you flip?</p>
+</div>
+<p>Flip the board face down, then turn it back over so you can see the display. The <code>say</code> bubble also shows the answer on your computer screen. Flip it a few times and keep a tally. Was your guess right? If you guessed differently, you just found something interesting to explore.</p>
+<p>The <code>=</code> block works well here, because a random whole number is always exactly 1 or exactly 2, unlike a wobbling sensor. Now tinker with the coin:</p>
+<ul>
+<li>Change the 2 to a 4, so the coin says Heads only when the random number is 1. Is Heads now more likely or less likely?</li>
+<li>Leave the board face down. What happens after two seconds, and why?</li>
+<li>Swap <code>tilt z &lt; -90</code> for <code>tilt z &gt; 190</code>, the shake you will meet in the Magic 8-Ball at the end of this chapter. Can you flip the coin by shaking the board?</li>
+<li>Choose two different pictures for Heads and Tails from the <code>display image</code> menu.</li>
+</ul>
+<h2 id="magic-glitter">Magic Glitter<a class="headerlink" href="#magic-glitter" title="Permanent link">&para;</a></h2>
+<p>Chance can do more than show a number. The Magic Glitter project uses random numbers to choose where pixels light up. It needs one new block first. The <code>abs</code> block, short for absolute value, ignores the sign of a number: the absolute value of -60 is 60, and the absolute value of 60 is also 60. That means <code>abs tilt x &gt; 50</code> is true when the board is tipped far to the left or far to the right, so one hat handles both sides.</p>
 <div class="script-figure">
 <p><img alt="A comment that says: Start the project, then shake or tilt your BBC micro:bit to see magic glitter. A when started script says: shake or tilt board left and right. A script with a when hat for abs tilt x greater than 50 plots a pixel at a random x and y from 1 to 5, then unplots a pixel at a random x and y from 1 to 5. A script with a when hat for abs tilt x less than 50 unplots a pixel at a random x and y from 1 to 5." src="../../img/examples/ch08/magic-glitter.png" /></p>
 <p class="script-hint"><a download="download" href="../../img/examples/ch08/magic-glitter.png">Download scripts</a> and drag the file into MicroBlocks to run them.</p>
