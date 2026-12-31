@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Read the micro:bit's sensors, learn how the accelerometer feels gravity, use x and y coordinates on the display and on the board, and graph live sensor values to find their range and read their shape.">
+        <meta name="description" content="Read the micro:bit's sensors, learn how the accelerometer feels gravity, name the board's x, y and z axes, and graph live sensor values to find their range and read their shape.">
       
       
         <meta name="author" content="Kathy Giori">
@@ -724,17 +724,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#coordinates-on-the-display" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Coordinates on the Display
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#value-range" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -757,15 +746,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#reading-a-graph" class="md-nav__link">
+  <a href="#exploring-tilt-on-a-graph" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Reading a Graph
+        Exploring Tilt on a Graph
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Reading a Graph">
+    <nav class="md-nav" aria-label="Exploring Tilt on a Graph">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1452,17 +1441,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#coordinates-on-the-display" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Coordinates on the Display
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#value-range" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1485,15 +1463,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#reading-a-graph" class="md-nav__link">
+  <a href="#exploring-tilt-on-a-graph" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Reading a Graph
+        Exploring Tilt on a Graph
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Reading a Graph">
+    <nav class="md-nav" aria-label="Exploring Tilt on a Graph">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1620,9 +1598,9 @@
 
 <h1 id="your-robot-has-senses">Your Robot Has Senses<a class="headerlink" href="#your-robot-has-senses" title="Permanent link">&para;</a></h1>
 <h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
-<p>Uses the accelerometer to read tilt on each axis, maps the display to x and y coordinates, and graphs live sensor values to discover their range and behavior. It connects code to physics for the first time through live sensor data. After this chapter, students can read a sensor, graph its values and describe its range.</p>
+<p>Uses the accelerometer to read tilt on each axis, and graphs live sensor values to discover their range and behavior. It connects code to physics for the first time through live sensor data. After this chapter, students can read a sensor, graph its values and describe its range.</p>
 <h2 id="concepts-covered">Concepts Covered<a class="headerlink" href="#concepts-covered" title="Permanent link">&para;</a></h2>
-<p>This chapter covers the following 16 concepts from the learning graph:</p>
+<p>This chapter covers the following 14 concepts from the learning graph:</p>
 <table>
 <thead>
 <tr>
@@ -1631,14 +1609,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>Pixel</td>
-<td>22</td>
-</tr>
-<tr>
-<td>X and Y Coordinates</td>
-<td>21</td>
-</tr>
 <tr>
 <td>Axis</td>
 <td>12</td>
@@ -1716,7 +1686,7 @@ So far your robot can show faces, scroll words, beat like a heart and notice a b
 <ul>
 <li><strong>Read sensors:</strong> ask the board for its tilt, acceleration, light level, temperature and magnetic field.</li>
 <li><strong>Feel gravity:</strong> find out how a tiny chip knows which way is down.</li>
-<li><strong>Use coordinates:</strong> name every pixel on the display, and every direction on the board, with an x and a y.</li>
+<li><strong>Name the axes:</strong> describe the three directions on the board with an x, a y and a z.</li>
 <li><strong>Find ranges:</strong> discover the lowest and highest number each sensor can report.</li>
 <li><strong>Draw graphs:</strong> watch live values as lines, and read what the lines say.</li>
 <li><strong>Be a sensor detective:</strong> work out what happened to a board by looking only at its graph.</li>
@@ -1772,7 +1742,7 @@ Picture a marble resting in a flat tray. Tip the tray and the marble rolls to th
 <li>The <strong>z axis</strong> runs up out of the board and down through it.</li>
 </ul>
 <p><img alt="A micro:bit lying flat with its display facing up. A red arrow labeled x points to the right, a green arrow labeled y points toward you, and a blue arrow labeled z points straight up out of the board." src="../../img/chapters/ch07/microbit-axes.svg" /></p>
-<p>The picture shows the three axes on a board lying flat with its display facing up. Red is x, green is y and blue is z, the same order and colors that the graph lines will use later in this chapter.</p>
+<p>The picture shows the three axes on a board lying flat with its display facing up. Red is x, green is y and blue is z, the same order and colors that the <code>graph</code> block uses for its first, second and third values.</p>
 <p><strong>Tilt</strong> is how far the board leans away from lying flat, and the accelerometer reports it with one block for each axis. The <code>tilt x</code> block reports the lean along the x axis, so it tells you how far the board is tipped to the left or to the right. The <code>tilt y</code> block reports the lean along the y axis, so it tells you how far the board is tipped toward you or away from you. A board lying flat on a table reads 0 for both.</p>
 <p>Each of those numbers has a sign. The sign tells you <em>which way</em> you tipped, and the size tells you <em>how far</em>. The number is positive when the low edge is on the right (for <code>tilt x</code>) or nearest you (for <code>tilt y</code>), and negative when it is on the other side. A gentle lean, about a third of the way to standing the board on its edge, gives a number near 50. Standing it on its edge gives a number near 100.</p>
 <p>The <code>tilt z</code> block reads the lean along the z axis, which points straight up out of the face of the board. It follows the same idea with one surprise. Lay the board flat on the table with the display facing up, and the z axis points straight up, so <code>tilt z</code> is a large positive number, about 100. Flip the board over so the display faces the table, and <code>tilt z</code> is a large negative number, about -100. Stand the board on its edge and the z axis points sideways, so <code>tilt z</code> is near 0. That makes <code>tilt z</code> different from <code>tilt x</code> and <code>tilt y</code>: a flat board reads 0 on those two, but not on <code>tilt z</code>.</p>
@@ -1818,40 +1788,25 @@ Picture a marble resting in a flat tray. Tip the tray and the marble rolls to th
 <p class="admonition-title">Predict</p>
 <p>Hold the board flat and run the <code>say</code> script from the last section. Now lift the left edge so the right edge is lower. Will <code>tilt x</code> become positive or negative? Which number changes if you lift the edge nearest you instead?</p>
 </div>
-<p>Try all four directions, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer.</p>
-<div class="admonition question">
-<p class="admonition-title">Predict</p>
-<p>You lay the board face up on the desk, and then flip it over so the display faces the desk. What will <code>tilt z</code> do? What will <code>tilt x</code> and <code>tilt y</code> do?</p>
-</div>
-<p>Drag <code>tilt z</code> into a third slot of the <code>say</code> block, using the expansion arrow, and try it. Was your guess right?</p>
+<p>Tilt the board left and right, and forward and back, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>You slowly tip the board from lying flat to standing on its edge. What will <code>acceleration</code> do? What will it do when you shake the board?</p>
 </div>
-<p>Put <code>acceleration</code> into the <code>say</code> block and test your guess. Watch <code>tilt z</code> fall while <code>tilt x</code> or <code>tilt y</code> rises, and notice that <code>acceleration</code> hardly moves until you shake the board.</p>
+<p>Use the expansion arrow to add <code>acceleration</code> as a fourth value in the <code>say</code> block, and test your guess. Watch <code>tilt z</code> fall while <code>tilt x</code> or <code>tilt y</code> rises, and notice that <code>acceleration</code> hardly moves until you shake the board.</p>
 <div class="admonition mascot-warning">
 <p class="admonition-title">The numbers wobble</p>
 <p><img alt="Blocksie warning" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
 Even when the board sits still, a sensor reading can wobble by a point or two, because tiny vibrations and electrical noise get in. Don't expect the same number every time: look for the bigger pattern, such as "about 50", and leave a little room when you compare numbers.</p>
 </div>
-<h2 id="coordinates-on-the-display">Coordinates on the Display<a class="headerlink" href="#coordinates-on-the-display" title="Permanent link">&para;</a></h2>
-<p>The tilt numbers share their names with something you have used since Chapter 5: the display. A <strong>pixel</strong> is one dot of the picture, and on the micro:bit it is one LED. The display is a grid of 5 columns and 5 rows, which makes 25 pixels. Every pixel has an address made of two numbers, called its <strong>x and y coordinates</strong>. The x coordinate counts columns, from 1 at the left to 5 at the right. The y coordinate counts rows, from 1 at the top to 5 at the bottom.</p>
-<p>You can light one pixel with the <code>plot x _ y _</code> block from the LED Display library, which turns on the LED at the coordinates in its two slots. You don't need a script for this: type two numbers into the block and click it, and it runs once. The block <code>clear display</code> turns every pixel off again.</p>
-<div class="admonition question">
-<p class="admonition-title">Predict</p>
-<p>You type 5 in the x slot and 1 in the y slot of <code>plot x _ y _</code>, and then click the block. Which pixel do you think will light: top left, top right, bottom left or bottom right?</p>
-</div>
-<p>Try it. Was your guess right? Click <code>clear display</code>, and then try <code>plot x 1 y 5</code> and <code>plot x 3 y 3</code>. Keep changing the numbers until you can light any pixel you choose on the first try. If the pixel is in the wrong place, you probably swapped x and y: x comes first.</p>
-<p>Here is a puzzle. Light <code>plot x 2 y 4</code>, then <code>clear display</code>, and then light <code>plot x 4 y 2</code>. The two pixels are in different places, because swapping x and y moves a pixel. Can you find a pixel that stays put when you swap its x and y? Predict first, and then check with the display: such pixels all lie along one line from corner to corner.</p>
-<p>The y numbers on the display grow as you move <em>down</em>, and on the board <code>tilt y</code> grows when the edge nearest you goes <em>down</em>. That is no accident. A pixel at the bottom of the display and a board tipped toward the bottom use the same direction, so x and y mean the same thing in both places. Chapters 8 and 9 use this to make a dot roll around the display as you tip the board.</p>
 <h2 id="value-range">Value Range<a class="headerlink" href="#value-range" title="Permanent link">&para;</a></h2>
 <p>Every sensor has a lowest number and a highest number that it can report. The span between them is its <strong>value range</strong>. Knowing the range matters because a number only means something when you know where it sits between the two ends. A tilt of 50 is a strong lean if the range ends at 100, and a tiny lean if the range ends at 1000.</p>
-<p>The tilt blocks report numbers from -100 to 100 when you tip the board gently. For <code>tilt x</code> and <code>tilt y</code>, flat is 0, the far end on the right (or nearest you) is 100, and the far end on the other side is -100. For <code>tilt z</code>, face up is 100 and face down is -100. A hard shake can push the numbers past those ends for a moment. The <code>light level</code> block covers a different set of numbers, from 0 in complete darkness up to about 255 in bright light, and it never goes below zero. <code>temperature (°C)</code> has no fixed ends that matter to you, because it just follows the room: indoors it usually sits between about 15 and 30. <code>magnetic field</code> rests at a number that depends on your board and your room, near 500 on the test board, and it changes when a magnet comes near, so find the highest number you can make with the magnet you have.</p>
+<p>When the board is held still, <code>tilt x</code>, <code>tilt y</code> and <code>tilt z</code> each run from about -100 to 100. A hard shake can push the numbers past those ends for a moment. The other sensors use very different numbers, and the table below is how you will find out how different.</p>
 <div class="admonition question">
 <p class="admonition-title">Predict</p>
 <p>Which of these three do you think will report the biggest numbers in a normal room: <code>tilt x</code>, <code>light level</code> or <code>temperature (°C)</code>? Which will report the smallest?</p>
 </div>
-<p>Find out with your own board. Copy this table onto paper and fill it in with the <code>say</code> script. For each sensor, create the lowest and highest reading you can, and write both down.</p>
+<p>Find out with your own board. Copy this table onto paper and fill it in with the <code>say</code> script. For each sensor, create the lowest and highest reading you can, and write both down. Try a bright window or a flashlight for <code>light level</code> and a magnet for <code>magnetic field</code>.</p>
 <table>
 <thead>
 <tr>
@@ -1924,74 +1879,19 @@ A number on its own is like a mark with no ruler. Once you know the lowest and h
 <p>With the board flat, you tip the right edge down, hold it for two seconds, and then lay the board flat again. What shape will the <code>tilt x</code> line make? What will the <code>tilt y</code> line do?</p>
 </div>
 <p>Open the Data Graph window, click the script, and try it. The first value you drop into <code>graph</code> draws a red line and the second draws a green one, so here <code>tilt x</code> is red and <code>tilt y</code> is green. Was your picture right?</p>
-<p>You don't have to graph two values. Put a single sensor in <code>graph</code> to watch it alone, or click the expansion arrow again to add a third slot. Here is a script that graphs all three tilt blocks at once.</p>
-<div class="script-figure">
-<p><img alt="A forever loop containing a graph block with tilt x, tilt y and tilt z in its three input slots, and a wait 10 millisecs block" src="../../img/examples/ch07/graph-tilt-xyz.png" /></p>
-<p class="script-hint"><a download="download" href="../../img/examples/ch07/graph-tilt-xyz.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Predict</p>
-<p>With the board flat and face up, which of the three lines will sit high, and which two will sit near 0? Now you slowly turn the board over. What do you expect to see?</p>
-</div>
-<p>Open the Data Graph window, click the script and hold the board flat. The third line is blue, so <code>tilt z</code> is blue, and it should sit high while the red and green lines rest near 0. Now rotate the board slowly, in every direction you can think of, and watch the lines trade places. When you tip the board, one line rises while another falls. Can you find a position where all three lines sit at 0? You can't, because gravity always pulls along at least one axis.</p>
 <p>The graph uses one scale for every line, and that scale can hide a small number. Here is a script that graphs <code>light level</code> and <code>temperature (°C)</code> together.</p>
 <div class="script-figure">
 <p><img alt="A forever loop containing a graph block with light level and temperature in its two input slots, and a wait 100 millisecs block" src="../../img/examples/ch07/graph-light-temperature.png" /></p>
 <p class="script-hint"><a download="download" href="../../img/examples/ch07/graph-light-temperature.png">Download script</a> and drag the file into MicroBlocks to run it.</p>
 </div>
-<p>Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which go up to 255. This is value range again: two lines drawn on one scale only look fair when their ranges are close.</p>
+<p>Run it and cover the display with your hand. The light line swings through a large part of its range, while the temperature line looks nearly flat, even though the temperature is changing a little. The temperature numbers, near 20, are small next to the light numbers, which can climb into the hundreds. This is value range again: two lines drawn on one scale only look fair when their ranges are close.</p>
 <div class="admonition mascot-tip">
 <p class="admonition-title">Draw what you need to compare</p>
 <p><img alt="Blocksie sharing a tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
 If one line looks flat, graph it alone, or graph it with a sensor that has a similar range, such as <code>tilt x</code> and <code>tilt y</code>. If a line has gone off the top of the window, click the minus magnifier to zoom out.</p>
 </div>
-<h2 id="reading-a-graph">Reading a Graph<a class="headerlink" href="#reading-a-graph" title="Permanent link">&para;</a></h2>
-<p>A graph is a picture with rules, and the rules are quick to learn. The horizontal direction is <strong>time</strong>, and it moves from left to right, so the newest reading is always at the right-hand edge. The vertical direction is the <strong>value</strong>, so a higher point means a bigger number. Each line has a color, and the colors follow the order of the blocks in <code>graph</code>. Three questions will read almost any graph:</p>
-<ol>
-<li><strong>Which line moved?</strong> A line that stays near 0 tells you its axis was not tipped at all.</li>
-<li><strong>Which way did it go?</strong> Above 0 is a positive number, and below 0 is a negative one.</li>
-<li><strong>How long did it stay there?</strong> A long flat stretch means the board was held still.</li>
-</ol>
-<p>The shape of a line tells a story, and the table below sums up the most common shapes.</p>
-<table>
-<thead>
-<tr>
-<th>Shape of the line</th>
-<th>What happened to the board</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A flat line at 0</td>
-<td>The board was lying flat</td>
-</tr>
-<tr>
-<td>A flat line away from 0</td>
-<td>The board was tipped and held still</td>
-</tr>
-<tr>
-<td>A slope up or down</td>
-<td>The board was being tipped</td>
-</tr>
-<tr>
-<td>A bump that returns to 0</td>
-<td>The board was tipped and then laid flat again</td>
-</tr>
-<tr>
-<td>A small wiggle on a flat line</td>
-<td>Normal noise, or a slightly shaky hand</td>
-</tr>
-<tr>
-<td>Two lines changing at different times</td>
-<td>The board was tipped in more than one direction</td>
-</tr>
-<tr>
-<td>One line rises while another falls</td>
-<td>The board is turning, so gravity's pull is moving from one axis to another</td>
-</tr>
-</tbody>
-</table>
-<p>Now try it with a virtual board. In the <strong>Tilt and Graph Explorer</strong>, you tip a board by moving two sliders, and the sim draws the <code>tilt x</code> and <code>tilt y</code> lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows <code>tilt x</code> and <code>tilt y</code> only, so try <code>tilt z</code> on a real board. You can use it with or without a real board.</p>
+<h2 id="exploring-tilt-on-a-graph">Exploring Tilt on a Graph<a class="headerlink" href="#exploring-tilt-on-a-graph" title="Permanent link">&para;</a></h2>
+<p>In case you don't have a micro:bit, you can visualize tilt data using the virtual board below. In the <strong>Tilt and Graph Explorer</strong>, you tip a board by moving two sliders, and the sim draws the <code>tilt x</code> and <code>tilt y</code> lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows <code>tilt x</code> and <code>tilt y</code> only, so try <code>tilt z</code> on a real board. You can use it with or without a real board.</p>
 <iframe src="../../sims/tilt-graph-explorer/main.html" height="624px" width="100%" scrolling="no"></iframe>
 
 <p><a class="md-button md-button--primary" href="../../sims/tilt-graph-explorer/main.html">Run the Tilt and Graph Explorer MicroSim Fullscreen</a></p>
@@ -2005,7 +1905,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <strong>Bloom Level:</strong> Analyze<br/>
 <strong>Bloom Verb:</strong> distinguish<br/>
 <strong>Learning Objective:</strong> The learner will distinguish which of four described motions of the board drew each of four graphs of tilt x and tilt y, by reading which line moved, which way it went and how long it stayed there, in 4 of 4 graphs.</p>
-<p><strong>Prerequisites:</strong> tilt, tilt x, tilt y, axis, value range, live sensor graph, reading a graph (all defined in the sections "Tilt and Acceleration", "Value Range", "Graphing Live Sensors" and "Reading a Graph" above this block).</p>
+<p><strong>Prerequisites:</strong> tilt, tilt x, tilt y, axis, value range, live sensor graph, reading a graph (all defined in the sections "Tilt and Acceleration", "Value Range", "Graphing Live Sensors" and "Exploring Tilt on a Graph" above this block).</p>
 <p><strong>Evidence of Mastery:</strong> In the Match the Graph activity the learner picks one of four motions for each of four graphs and presses Check. A pick is correct when it equals the Correct motion in the table below. Mastery is 4 of 4 graphs correct, each within 2 attempts. The two prediction questions and tipping the virtual board in Explore are exploration, not part of the mastery score.</p>
 <p><strong>Misconceptions:</strong> (1) A positive tilt x means the board was tipped to the left. (2) A line that goes up means the board was lifted up. (3) A flat line away from 0 means the sensor stopped working, rather than that the board was held tipped. (4) The two lines are interchangeable, so tilt x and tilt y can be swapped.</p>
 <p><strong>Instructional Rationale:</strong> Distinguishing at Analyze level means separating a graph into its parts (which line, which direction, how long) and relating each part to a cause. Explore first builds the link between a tip and the lines it draws, after a committed prediction. Match the Graph then runs the link in reverse, from a finished graph to a motion, which the learner cannot do by recall alone.</p>
@@ -2208,7 +2108,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <p>Now save the numbers. Right-click the Data Graph window and choose <strong>export data to CSV file</strong>. A <strong>CSV file</strong> is a plain table of numbers, with a comma between the columns, and any spreadsheet can open it. Yours will have one column, because the graph has one line, with one reading on each row.</p>
 <p>Here is a sample recorded by the book's author, who waved a micro:bit over different parts of a laptop with this same script. It has 303 readings. You can <a download="download" href="../../data/ch07/magnetic-field-laptop.csv">download the sample CSV file</a> and open it in a spreadsheet to make a chart of your own.</p>
 <p><img alt="A line graph of 303 magnetic field readings. The line rests near 500, dips to about 210, climbs to a peak of about 2300, dips slightly, climbs to a tall peak of 4000 near reading 213, and then falls back to about 235." src="../../img/chapters/ch07/magnetic-field-laptop.svg" /></p>
-<p>Read it with the three questions from the Reading a Graph section. The line rests near 500 at first, then wanders down to about 210 before it rises. Then it climbs to about 2300, dips a little, and climbs again to a tall peak of 4000. By the end it has settled near 235.</p>
+<p>Read it by asking three questions: which line moved, which way did it go, and how long did it stay there? The line rests near 500 at first, then wanders down to about 210 before it rises. Then it climbs to about 2300, dips a little, and climbs again to a tall peak of 4000. By the end it has settled near 235.</p>
 <ul>
 <li>When was the board closest to something with a strong magnetic field?</li>
 <li>The line starts near 500 and ends near 235. What might make the resting number different at the end? Talk it over with a partner.</li>
@@ -2302,14 +2202,9 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <td>Not 0 even with no magnet, because the Earth is a magnet, and it changes as a magnet comes close</td>
 </tr>
 <tr>
-<td>Name a pixel</td>
-<td>x (column 1 to 5) and y (row 1 to 5)</td>
-<td>x comes first, and y grows downward</td>
-</tr>
-<tr>
 <td>Know how big a sensor's numbers can get</td>
 <td>Find its value range</td>
-<td>Tilt runs from -100 to 100 and light from 0 to about 255</td>
+<td>Tilt runs from about -100 to 100, and the other sensors use very different numbers</td>
 </tr>
 <tr>
 <td>Draw a sensor as a line</td>
@@ -2326,7 +2221,7 @@ If one line looks flat, graph it alone, or graph it with a sensor that has a sim
 <div class="admonition mascot-celebration">
 <p class="admonition-title">Your robot can feel the world</p>
 <p><img alt="Blocksie celebrating" class="mascot-admonition-img" src="../../img/mascot/celebration.png" />
-You read sensors, worked out how an accelerometer feels gravity, named pixels with x and y, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.</p>
+You read sensors, worked out how an accelerometer feels gravity, learned the board's x, y and z axes, found value ranges and read live graphs like a detective. In the next chapter your robot learns to decide what to do with what it senses.</p>
 </div>
 <p>Before moving on, make sure you can:</p>
 <ul>
@@ -2334,7 +2229,6 @@ You read sensors, worked out how an accelerometer feels gravity, named pixels wi
 <li>Explain in your own words how gravity lets the accelerometer find out which way is down</li>
 <li>Say which edge is lowest when <code>tilt x</code> or <code>tilt y</code> is positive or negative</li>
 <li>Say what <code>tilt z</code> reads face up and face down, and how x, y and z together make up <code>acceleration</code></li>
-<li>Find a pixel from its x and y coordinates, and write the coordinates of a pixel you see</li>
 <li>Say what a value range is and find the range of a sensor with a table</li>
 <li>Open the Data Graph window, graph one, two or three sensor values, and read the lines</li>
 <li>Tell a story from a graph: which line moved, which way, and for how long</li>
