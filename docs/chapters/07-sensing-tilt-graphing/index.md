@@ -2,6 +2,7 @@
 title: "Your Robot Has Senses"
 description: "Read the micro:bit's sensors, learn how the accelerometer feels gravity, use x and y coordinates on the display and on the board, and graph live sensor values to find their range and read their shape."
 generated_by: claude skill chapter-content-generator
+updated_manually_by: Kathy Giori
 date: "2026-12-29 21:50:00"
 version: 1.11
 ---
@@ -60,13 +61,13 @@ You have been using a sensor since Chapter 4: every time you pressed button A or
 - **Draw graphs:** watch live values as lines, and read what the lines say.
 - **Be a sensor detective:** work out what happened to a board by looking only at its graph.
 
-Keep a micro:bit connected to MicroBlocks, and follow along. Boardie can run the scripts, but you can't tip it with your hands. If you have no board to tip, the Tilt and Graph Explorer later in this chapter lets you tip a virtual one.
+Keep a micro:bit connected to MicroBlocks and follow along. Unfortunately Boardie doesn't have the micro:bit sensors explored in this chapter. However, the Tilt and Graph Explorer later in this chapter lets you tip and plot data from a virtual one.
 
 ## Sensors Everywhere
 
-A **sensor reading** is the number a sensor reports at one moment. A reading is like a photograph: it shows how things are right now, and a moment later it may be different. When you click a sensor block, you take one reading. When you put the block in a loop, you take a new one again and again.
+A **sensor reading** is the number a sensor reports at one moment. A reading is like a photograph: it shows how things are right now, and a moment later it may be different. When you click a sensor block, you take one reading. When you put the block in a loop, you sense the latest value again and again. Graphing the real-time sensor data provides a lot of insight, much like a series of photos becomes a video.
 
-The sensor blocks live in the **Basic Sensors library**, a set of blocks that read the sensors built into the board. You met it in Chapter 3: when you connect a micro:bit, MicroBlocks opens Basic Sensors and LED Display for you. If the Basic Sensors blocks are missing, click the **Libraries** button, find **Basic Sensors** and add it, just as you would add any library. The blocks are all reporters, so each one has a rounded shape and hands back a value. The library has seven reporter blocks, and this chapter explores every one of them:
+The sensor blocks explored in this chapter live in the **Basic Sensors library**. Each block reads from the sensors built into the board. When you connect a micro:bit, MicroBlocks opens two libraries by default: Basic Sensors and LED Display. If the Basic Sensors blocks are missing, click the **Libraries** button, find **Basic Sensors** and add it, just as you would add any library. The blocks are all reporters, so each one has a rounded shape and hands back a value. The library has seven reporter blocks, and this chapter explores every one of them:
 
 - `tilt x`, `tilt y` and `tilt z`, which tell you how the board is leaning in three directions
 - `acceleration`, which tells you how hard the whole board is being pushed or pulled
@@ -79,20 +80,20 @@ The sensor blocks live in the **Basic Sensors library**, a set of blocks that re
 
 Try it. The display's own LEDs also work as a light sensor, so a hand over the display makes the reading drop. Was your guess right? Now click `temperature (°C)`. The number is close to the temperature of the room, but it comes from inside the chip, so it can be a few degrees off.
 
-The last reporter in the library is `magnetic field`. A **magnetic field** is the invisible region around a magnet where it can push or pull on iron. The block reports how strong that field is where the board sits, with all directions added together, so turning the board does not change it.
+The last reporter in the library is `magnetic field`. A **magnetic field** is the invisible region around a magnet where it can push or pull on iron. A magnetic field is also generated where electricity is flowing. The stronger the current, the stronger the field. The block reports how strong that field is where the board sits, with all directions added together, so the orientation of the board doesn't really matter.
 
-Notice what makes this sensor special. Most of the others copy something your own body can do: your skin feels warmth, your eyes see light, and your inner ear feels which way is down. People have no sense for magnetic fields. You can't feel a magnet through your hand, and you can't see the field around it. A sensor lets you detect what your body can't, which is why scientists build instruments. Here your micro:bit becomes an extra sense.
+Notice what makes this sensor special. Most of the others copy something your own body can do: your skin feels warmth, your eyes see light, and your inner ear feels which way is down. People have no sense for magnetic fields. You can't feel a magnet through your hand, and you can't see the field around it. A sensor lets you detect what your body can't, which is why scientists build instruments. In this chapter your micro:bit becomes your own, customizable scientific instrument.
 
 !!! question "Predict"
-    You click `magnetic field` on a desk with no magnet nearby. Do you think the number will be 0? Then you bring a small magnet close to the board. What do you think will happen to the number?
+    You click `magnetic field` with the micro:bit sitting on a desk with no magnet and no electronics nearby. Do you think the number will be 0? Then you bring a small magnet close to the board. What do you think will happen to the number?
 
-Try it, and bring the magnet in slowly from different sides. Was your guess right? The number is not 0 without a magnet, because the Earth is a giant magnet with a weak field of its own. On the test board it rested near 500. A magnet nearby changes the number, and a strong one held close makes it climb a long way. The numbers differ from board to board, so compare a board with itself. Chapters 10 and 11 come back to this block and use it to build a magnet detector.
+Try it, and bring the magnet in slowly from different sides. Was your guess right? The number is not 0 without a magnet, because the Earth is a giant magnet with a weak field of its own. On the test board it rested near 500. A magnet nearby increases the number, and a strong one held close makes it climb way up.
 
-Clicking gives one reading at a time. To watch a reading change, use the `say` block in a `forever` loop, as you did with `button A` in Chapter 4. Remember the expansion arrow on `say`: it lets one block show two values at once.
+Clicking gives one reading at a time. To watch a reading change, use the `say` block in a `forever` loop, as you did with `button A` in Chapter 4. Remember the expansion arrow on `say`: it lets one block show two or more values at once.
 
 <div class="script-figure" markdown="1">
 
-![A forever loop containing a say block with tilt x and tilt y in its two input slots, and a wait 100 millisecs block](../../img/examples/ch07/say-tilt.png)
+![A forever loop containing a say block with tilt x, tilt y and tilt z in its three input slots, and a wait 100 millisecs block](../../img/examples/ch07/say-tilt.png)
 
 [Download script](../../img/examples/ch07/say-tilt.png){ download } and drag the file into MicroBlocks to run it.
 { .script-hint }
@@ -100,9 +101,9 @@ Clicking gives one reading at a time. To watch a reading change, use the `say` b
 </div>
 
 !!! question "Predict"
-    If you hold the board flat on the desk and click this script, what two numbers do you expect in the bubble? What will happen to them when you tip the board?
+    If you hold the board flat on the desk and click this script, what three numbers do you expect in the bubble? What will happen to them when you rotate the board?
 
-Click the script, hold the board flat and watch the bubble. Then tip it slowly in different directions. Click the script again to stop it. To look at another sensor, drag `light level` or `temperature (°C)` out of the Basic Sensors library into the `say` block's slots. Run only one `forever` loop at a time, because two loops that both use `say` take turns overwriting each other's bubble.
+Click the script, hold the board flat and watch the `say` bubble. Then tip it slowly in different directions. Flip it over so the back side is facing up and let it lie flat again. Click the script again to stop it. To watch `light level`, `temperature (°C)` or `magnetic field` change, drag one of them out of the Basic Sensors library into another `forever` `say` script. Run only one `forever` loop at a time, because two loops that both use `say` take turns overwriting each other's bubble.
 
 ## Gravity, Acceleration and the Accelerometer
 
