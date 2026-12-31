@@ -224,6 +224,15 @@ Run it and cover the display with your hand. The light line swings through a lar
 
 ## Exploring Tilt on a Graph
 
+Here is a graph recorded from a real micro:bit. The author pressed A on a script that graphs `tilt x` and `tilt y` for a little over 9 seconds, and tipped the board to the left, to the right, to the front and to the back, one after the other. The red line is `tilt x` and the green line is `tilt y`.
+
+![A Data Graph window with two lines. The red line dips to -100, rises to 100, and then returns to 0. The green line stays near 0 at first, then rises to 100, drops to -100, and finally returns near 0.](../../img/chapters/ch07/tilt-left-right-front-back.png)
+
+!!! question "Predict"
+    Look at the red line first. It makes two big humps, one down and one up. Which one is the tip to the left, and which is the tip to the right? Then look at the green line. Which hump is the tip to the front, and which is the tip to the back?
+
+Was your guess right? The red line goes down to -100 for the left tip and up to 100 for the right tip, because `tilt x` is positive when the right edge is down. The green line goes up to 100 when the edge nearest you goes down, and down to -100 when the far edge goes down. Each tip reaches about 100, and a line rests near 0 while the board is tipped in the other direction.
+
 In case you don't have a micro:bit, you can visualize tilt data using the virtual board below. In the **Tilt and Graph Explorer**, you tip a board by moving two sliders, and the sim draws the `tilt x` and `tilt y` lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows `tilt x` and `tilt y` only, so try `tilt z` on a real board. You can use it with or without a real board.
 
 <iframe src="../../sims/tilt-graph-explorer/main.html" height="624px" width="100%" scrolling="no"></iframe>
@@ -349,7 +358,7 @@ Now collect your own samples, and go hunting for strong magnetic fields. Waving 
 
 </div>
 
-The `repeat` block runs the two blocks inside it 250 times, and each trip takes about 20 milliseconds, so one press records about 5 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
+The `repeat` block runs the two blocks inside it 250 times, and each trip takes a little longer than the 20 millisecond wait, because the other blocks take a moment too, so one press records about 6 seconds. To record for longer, raise the 250. To record for a shorter time, lower it. Each press adds a new stretch to the graph. To start with a clean graph, right-click the Data Graph window and clear it.
 
 You don't have to stay beside the computer. Plug a battery pack into the micro:bit and connect to it over Bluetooth (BLE), as in [Chapter 3](../03-getting-set-up/index.md), instead of using the cable. Then you can walk to another location, away from the computer, press A to record there, and come back to the laptop to see the result. If the board is disconnected or the graph window is empty when you get back, the Bluetooth signal didn't reach that far. Try again close to the laptop first, and then pick spots a little farther away each time, until you find where the signal stops reaching.
 
