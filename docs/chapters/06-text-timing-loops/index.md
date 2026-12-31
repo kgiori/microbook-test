@@ -214,7 +214,7 @@ One beat takes 250 + 250 + 300 = 800 ms. A heart's speed is measured in **beats 
 
 Before you test those numbers, try the explorer below. First guess the rate for the heart that is already there, then move the three sliders and watch the rate change. Then try the three challenges, where it gives you a target rate and you choose the waits.
 
-<iframe src="../../sims/heartbeat-frame-delay/main.html" height="510px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/heartbeat-frame-delay/main.html" height="566px" width="100%" scrolling="no"></iframe>
 
 [Run the Heartbeat Frame-Delay Explorer MicroSim Fullscreen](../../sims/heartbeat-frame-delay/main.html){ .md-button .md-button--primary }
 

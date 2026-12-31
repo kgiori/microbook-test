@@ -1,5 +1,5 @@
 // Syntax Error Hunt - p5.js MicroSim for Learning MicroBlocks, Chapter 1
-// CANVAS_HEIGHT: 500
+// CANVAS_HEIGHT: 556
 // The learner classifies 8 illustrative text-code snippets as "Runs correctly",
 // "Syntax error" or "Runs but is wrong", by comparing each snippet with its
 // goal. After each answer the sim reveals the reason and shows the same idea
@@ -7,11 +7,14 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;
-let drawHeight = 420;           // drawing region, no controls in here
+let drawHeight = 476;           // drawing region, no controls in here (includes the question band)
 let controlHeight = 80;         // two rows of buttons
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let defaultTextSize = 16;
+const BANNER_Y = 44;            // the question band sits just under the title
+const BANNER_H = 56;
+const OFF = 56;                 // everything below the band is shifted down by this much
 
 const CHOICES = ['Runs correctly', 'Syntax error', 'Runs but is wrong'];
 
@@ -154,6 +157,7 @@ function draw() {
   textSize(24);
   text('Syntax Error Hunt', canvasWidth / 2, 10);
 
+  drawPromptBanner();
   if (finished) drawScore();
   else drawSnippet();
 
@@ -216,6 +220,32 @@ function drawConfetti() {
   confetti = confetti.filter(p => p.life > 0 && p.y < drawHeight + 40);
 }
 
+// The question or task for the current step: large, bold, in a colored band under the title
+function currentPrompt() {
+  if (finished) return 'You have classified all ' + SNIPPETS.length + ' snippets. Read your score below.';
+  const n = 'Snippet ' + (current + 1) + ' of ' + SNIPPETS.length + ': ';
+  if (answers[current] !== undefined) {
+    return n + 'checked. Read the feedback, then press ' + (current === SNIPPETS.length - 1 ? 'See score.' : 'Next.');
+  }
+  return n + 'will this code run correctly, have a syntax error, or run but do the wrong thing? Choose an answer.';
+}
+
+function drawPromptBanner() {
+  stroke('goldenrod');
+  strokeWeight(2);
+  fill('lemonchiffon');
+  rect(margin / 2, BANNER_Y, canvasWidth - margin, BANNER_H, 8);
+  strokeWeight(1);
+  noStroke();
+  fill('black');
+  textStyle(BOLD);
+  textSize(18);
+  textAlign(LEFT, CENTER);
+  text(currentPrompt(), margin, BANNER_Y, canvasWidth - 2 * margin, BANNER_H);
+  textStyle(NORMAL);
+  textSize(defaultTextSize);
+}
+
 function drawSnippet() {
   const s = SNIPPETS[current];
   const w = canvasWidth - 2 * margin;
@@ -224,36 +254,31 @@ function drawSnippet() {
   noStroke();
   fill('black');
   textSize(defaultTextSize);
-  textAlign(LEFT, TOP);
-  text('Snippet ' + (current + 1) + ' of ' + SNIPPETS.length, margin, 44);
   textAlign(RIGHT, TOP);
-  text('Correct so far: ' + score + ' of ' + SNIPPETS.length, canvasWidth - margin, 44);
+  text('Correct so far: ' + score + ' of ' + SNIPPETS.length, canvasWidth - margin, 44 + OFF + 4);
 
   // Goal and code
   textAlign(LEFT, TOP);
   textStyle(BOLD);
-  text('Goal: ' + s.goal, margin, 72);
+  text('Goal: ' + s.goal, margin, 72 + OFF);
   textStyle(NORMAL);
   stroke('silver');
   fill('white');
-  rect(margin, 98, w, 46, 6);
+  rect(margin, 98 + OFF, w, 46, 6);
   noStroke();
   fill('black');
   textFont('monospace');   // code must be shown in a fixed-width font
   textSize(20);
   textAlign(LEFT, CENTER);
-  text(s.code, margin + 14, 121);
+  text(s.code, margin + 14, 121 + OFF);
   textFont('sans-serif');
   textSize(defaultTextSize);
 
   const given = answers[current];
   if (given === undefined) {
-    fill('black');
-    textAlign(LEFT, TOP);
-    text('Will this run correctly, fail to be read (a syntax error), or run but be wrong? Choose an answer below.',
-      margin, 162, w);
     fill('dimgray');
-    text('Keyboard: 1, 2, 3 to answer, N for Next.', margin, 214);
+    textAlign(LEFT, TOP);
+    text('Keyboard: 1, 2, 3 to answer, N for Next.', margin, 172 + OFF);
     return;
   }
 
@@ -262,23 +287,23 @@ function drawSnippet() {
   stroke(right ? 'steelblue' : 'darkorange');
   strokeWeight(2);
   fill(right ? 'honeydew' : 'seashell');
-  rect(margin, 156, w, 92, 8);
+  rect(margin, 156 + OFF, w, 92, 8);
   strokeWeight(1);
   noStroke();
   fill('black');
   textAlign(LEFT, TOP);
   textStyle(BOLD);
   text(right ? '✓ Correct: ' + s.answer : '✗ Not quite: the answer is ' + s.answer,
-    margin + 12, 166);
+    margin + 12, 166 + OFF);
   textStyle(NORMAL);
-  text(s.why, margin + 12, 192, w - 24);
+  text(s.why, margin + 12, 192 + OFF, w - 24);
 
   // Blocks version
   fill('black');
   textStyle(BOLD);
-  text('The same idea in blocks:', margin, 260);
+  text('The same idea in blocks:', margin, 260 + OFF);
   textStyle(NORMAL);
-  drawBlocks(s.blocks, margin, 288);
+  drawBlocks(s.blocks, margin, 288 + OFF);
 }
 
 // Draw one rounded command block with a small notch on top
@@ -346,22 +371,22 @@ function drawScore() {
   textAlign(CENTER, TOP);
   textSize(28);
   textStyle(BOLD);
-  text('You got ' + score + ' of ' + SNIPPETS.length + ' right', canvasWidth / 2, 56);
+  text('You got ' + score + ' of ' + SNIPPETS.length + ' right', canvasWidth / 2, 56 + OFF);
   textStyle(NORMAL);
   textSize(20);
   text(score >= 7 ? 'You can tell the three apart.' : 'Try again to improve your score.',
-    canvasWidth / 2, 98);
+    canvasWidth / 2, 98 + OFF);
 
   textSize(defaultTextSize);
   textAlign(LEFT, TOP);
   const missed = SNIPPETS.map((s, i) => i).filter(i => answers[i] !== SNIPPETS[i].answer);
   if (missed.length === 0) {
-    text('You classified every snippet correctly.', margin, 146, w);
+    text('You classified every snippet correctly.', margin, 146 + OFF, w);
     return;
   }
-  text('Missed snippets and their answers:', margin, 140);
+  text('Missed snippets and their answers:', margin, 140 + OFF);
   missed.forEach((i, row) => {
-    const y = 168 + row * 26;
+    const y = 168 + OFF + row * 26;
     fill('black');
     textFont('monospace');
     text((i + 1) + '. ' + SNIPPETS[i].code, margin, y);

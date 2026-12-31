@@ -1,5 +1,5 @@
 // Block Shape Sorter - p5.js MicroSim for Learning MicroBlocks, Chapter 4
-// CANVAS_HEIGHT: 494
+// CANVAS_HEIGHT: 550
 // The learner sees 10 MicroBlocks blocks, one at a time, in a fixed order.
 // For each block they answer two questions before any feedback:
 //   1. What shape is it: hat, command or reporter?
@@ -11,11 +11,14 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;          // replaced by the container width
-let drawHeight = 370;           // drawing region, no controls in here
+let drawHeight = 426;           // drawing region, no controls in here (includes the question band)
 let controlHeight = 124;        // three rows of controls
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let defaultTextSize = 16;
+const BANNER_Y = 44;            // the question band sits just under the title
+const BANNER_H = 48;
+const OFF = 56;                 // everything below the band is shifted down by this much
 
 // ---- Content (from the chapter's specification) ----
 // label: plain-text name for the results list. img: the block picture saved from the
@@ -214,10 +217,35 @@ function draw() {
   textStyle(NORMAL);
   text('Block Shape Sorter', canvasWidth / 2, 12);
 
+  drawPromptBanner();
   if (stage === 'score') drawScore();
   else drawQuiz();
 
   drawControlLabels();
+}
+
+// The question or task for the current step: large, bold, in a colored band under the title
+function currentPrompt() {
+  if (stage === 'score') return 'You have finished all ' + BLOCKS.length + ' blocks. Read your score below.';
+  const n = 'Block ' + (position + 1) + ' of ' + BLOCKS.length + ': ';
+  if (locked) return n + 'checked. Read the feedback, then press ' + (position === BLOCKS.length - 1 ? 'See score.' : 'Next.');
+  return n + 'what shape is this block, and does a bubble appear when you click it?';
+}
+
+function drawPromptBanner() {
+  stroke('goldenrod');
+  strokeWeight(2);
+  fill('lemonchiffon');
+  rect(margin / 2, BANNER_Y, canvasWidth - margin, BANNER_H, 8);
+  strokeWeight(1);
+  noStroke();
+  fill('black');
+  textStyle(BOLD);
+  textSize(18);
+  textAlign(LEFT, CENTER);
+  text(currentPrompt(), margin, BANNER_Y, canvasWidth - 2 * margin, BANNER_H);
+  textStyle(NORMAL);
+  textSize(defaultTextSize);
 }
 
 function drawControlLabels() {
@@ -238,19 +266,18 @@ function drawQuiz() {
   fill('black');
   textSize(defaultTextSize);
   textAlign(LEFT, TOP);
-  text('Block ' + (position + 1) + ' of ' + BLOCKS.length, margin, 48);
   textAlign(RIGHT, TOP);
-  text('Shape: ' + countTrue(shapeResults) + '  Bubble: ' + countTrue(bubbleResults), canvasWidth - margin, 48);
+  text('Score so far, shape: ' + countTrue(shapeResults) + '  bubble: ' + countTrue(bubbleResults), canvasWidth - margin, 48 + OFF);
 
   // Card holding the block
   stroke('silver');
   fill('white');
-  rect(margin, 76, w, 160, 10);
+  rect(margin, 76 + OFF, w, 160, 10);
   const img = blockImages[position];
-  if (img) image(img, Math.round(canvasWidth / 2 - img.width / 2), Math.round(156 - img.height / 2));
+  if (img) image(img, Math.round(canvasWidth / 2 - img.width / 2), Math.round(156 + OFF - img.height / 2));
 
   // Feedback area
-  const boxY = 246, boxH = 114;
+  const boxY = 246 + OFF, boxH = 114;
   noStroke();
   fill('dimgray');
   textAlign(CENTER, TOP);
@@ -295,12 +322,12 @@ function drawScore() {
   textSize(28);
   textStyle(BOLD);
   text('Shape: ' + shapeScore + ' of ' + BLOCKS.length + '. Bubble: ' + bubbleScore + ' of ' + BLOCKS.length + '.',
-    margin, 70, w);
+    margin, 70 + OFF, w);
   textStyle(NORMAL);
   textSize(20);
   const mastered = shapeScore >= 8 && bubbleScore >= 8;
   text(mastered ? 'You can read a block by its shape.' : 'Try again to get at least 8 of 10 on both.',
-    margin, 112, w);
+    margin, 112 + OFF, w);
 
   // List the blocks missed on either question
   textSize(defaultTextSize);
@@ -314,9 +341,9 @@ function drawScore() {
   }
   textAlign(LEFT, TOP);
   if (lines.length === 0) {
-    text('You got every shape and every bubble right. Press Restart to try again.', margin, 160, w);
+    text('You got every shape and every bubble right. Press Restart to try again.', margin, 160 + OFF, w);
   } else {
-    text('Missed:\n' + lines.join('\n') + '\nPress Restart to try again.', margin, 160, w);
+    text('Missed:\n' + lines.join('\n') + '\nPress Restart to try again.', margin, 160 + OFF, w);
   }
 }
 

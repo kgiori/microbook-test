@@ -1,5 +1,5 @@
 // micro:bit V2 Parts Explorer - HTML/SVG MicroSim for Learning MicroBlocks, Chapter 1
-// CANVAS_HEIGHT: 570
+// CANVAS_HEIGHT: 626
 // Explore mode: select any part of a drawing of the micro:bit V2 (front or
 // back) to read its name, role and description. Quiz mode: six fixed
 // prompts; the learner selects the matching part, one attempt each. A prompt
@@ -304,16 +304,23 @@ function roleBadge(role) {
   return '<span class="role ' + role + '">' + role + '</span>';
 }
 
+// The question or task for the current step goes in the colored band under the toolbar
+function setPrompt(text) {
+  document.getElementById('prompt').textContent = text;
+}
+
 function renderPanel() {
   const p = document.getElementById('panel');
   if (mode === 'explore') {
     if (!selected) {
-      p.innerHTML = '<h2>Select a part to learn what it does</h2>' +
+      setPrompt('Select a part of the board to learn what it does.');
+      p.innerHTML = '<h2>How to explore</h2>' +
         '<p class="muted">Click or tap any part of the board, or use Tab and Enter. ' +
         'Use "Show back of board" to see the parts on the other side. Positions are simplified.</p>';
       return;
     }
     const part = PARTS[selected];
+    setPrompt('Select another part, or press Quiz when you are ready to test yourself.');
     p.innerHTML = '<h2>' + part.name + roleBadge(part.role) + '</h2>' +
       '<p>' + part.desc + '</p><p class="muted">' + ROLE_TEXT[part.role] + '.</p>';
     return;
@@ -321,6 +328,7 @@ function renderPanel() {
 
   // quiz mode
   if (quizDone) {
+    setPrompt('You have finished the quiz. Read your score below.');
     const missedText = quizMissed.length === 0 ? 'You found every part.' :
       'Missed: ' + quizMissed.map(i => (i + 1) + '. ' + QUIZ[i].prompt).join(' ');
     p.innerHTML = '<h2>You got ' + quizScore + ' of ' + QUIZ.length + ' right</h2>' +
@@ -332,7 +340,10 @@ function renderPanel() {
     return;
   }
   const item = QUIZ[q];
-  let html = '<h2>Question ' + (q + 1) + ' of ' + QUIZ.length + '</h2><p>' + item.prompt + '</p>';
+  const qn = 'Question ' + (q + 1) + ' of ' + QUIZ.length + ': ';
+  setPrompt(quizAnswer === null ? qn + item.prompt
+    : qn + 'checked. Read the feedback, then press ' + (q === QUIZ.length - 1 ? 'See score.' : 'Next question.'));
+  let html = '<h2>Question ' + (q + 1) + ' of ' + QUIZ.length + '</h2>';
   if (quizAnswer === null) {
     html += '<p class="muted">Select the part on the board. Some parts are on the back. ' +
             'Correct so far: ' + quizScore + ' of ' + QUIZ.length + '</p>';

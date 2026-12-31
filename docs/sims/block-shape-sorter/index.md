@@ -8,7 +8,7 @@ status: built
 
 # Block Shape Sorter
 
-<iframe src="main.html" height="498px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="554px" width="100%" scrolling="no"></iframe>
 
 [Run the Block Shape Sorter MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -19,6 +19,8 @@ The learner sees 10 MicroBlocks blocks one at a time, always in the same order. 
 Both answers are locked in together with the **Check** button. The sim then says whether each answer was right and gives a one-sentence reason. After block 10 it shows two scores, one for shapes and one for bubbles, and lists any blocks that were missed.
 
 ## How to Use
+
+The question or task for the current step is always in the yellow band under the title.
 
 1. Look at the block and its shape.
 2. Choose **Hat**, **Command** or **Reporter**. On a keyboard, press **H**, **C** or **R**.
@@ -32,7 +34,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/block-shape-sorter/main.html"
-        height="498px"
+        height="554px"
         width="100%"
         scrolling="no"></iframe>
 ```

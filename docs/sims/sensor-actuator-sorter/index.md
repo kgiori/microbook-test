@@ -11,7 +11,7 @@ status: built
 
 # Sensor or Actuator Sorter
 
-<iframe src="main.html" height="414px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="446px" width="100%" scrolling="no"></iframe>
 
 [Run the Sensor or Actuator Sorter MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -22,6 +22,8 @@ The learner sees 12 parts one at a time, in a new random order each time the sim
 Each part gets one answer. The sim then says whether the answer was right and gives a one-sentence reason. After the last part it shows the score, lists any missed parts, and offers a review of those parts with their reasons.
 
 ## How to Use
+
+The question or task for the current step is always in the yellow band under the title.
 
 1. Read the part's name and the question "Does this part measure the world or change it?".
 2. Choose **Sensor** or **Actuator**. On a keyboard, press **S** or **A**.
@@ -35,7 +37,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/sensor-actuator-sorter/main.html"
-        height="414px"
+        height="446px"
         width="100%"
         scrolling="no"></iframe>
 ```

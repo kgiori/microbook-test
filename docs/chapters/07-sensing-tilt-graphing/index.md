@@ -350,7 +350,7 @@ Scientists collect numbers and study them later. Your body can't feel a magnetic
 
 Open the Data Graph window and try it. Was your guess right? A run of a few seconds is plenty. You are using the board to find out where a laptop hides magnets and electric parts that you can't see or feel.
 
-Now save the numbers. Right-click the Data Graph window and choose **export data to CSV file**. A **CSV file** is a plain table of numbers, with a comma between the columns, and any spreadsheet can open it. Yours will have one column, because the graph has one line, with one reading on each row.
+Optionally save the data if you'd like to analyze it further. Right-click the Data Graph window and choose **export data to CSV file**. A **CSV file** is a plain table of numbers, with a comma between the columns, and any spreadsheet can open it. Yours will have one column, because the graph has one line, with one reading on each row.
 
 Here is a sample recorded by the book's author, who waved a micro:bit over different parts of a laptop with this same script. It has 303 readings. You can [download the sample CSV file](../../data/ch07/magnetic-field-laptop.csv){ download } and open it in a spreadsheet to make a chart of your own.
 

@@ -8,7 +8,7 @@ status: built
 
 # Heartbeat Frame-Delay Explorer
 
-<iframe src="main.html" height="510px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="566px" width="100%" scrolling="no"></iframe>
 
 [Run the Heartbeat Frame-Delay Explorer MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -26,6 +26,8 @@ The sim has three parts, in order:
 
 ## How to Use
 
+The question or task for the current step is always in the yellow band under the title.
+
 1. Press **Start** to watch the heart. The sim opens paused.
 2. Type a guess in the box, then press **Reveal** to see the answer and the working.
 3. Move the three sliders. Moving a slider restarts the animation with the new waits.
@@ -38,7 +40,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/heartbeat-frame-delay/main.html"
-        height="510px"
+        height="566px"
         width="100%"
         scrolling="no"></iframe>
 ```

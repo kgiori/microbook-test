@@ -23,7 +23,7 @@
     "version": "2.3.4",
     "canvasDimensions": {
       "width": "responsive",
-      "height": 410
+      "height": 442
     },
     "responsive": true,
     "dependencies": [],

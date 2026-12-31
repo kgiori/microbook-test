@@ -193,7 +193,7 @@ Finished early? Open the **Basic Sensors** and **LED Display** libraries in the 
 
 #### Diagram: Block Shape Sorter
 
-<iframe src="../../sims/block-shape-sorter/main.html" height="498px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/block-shape-sorter/main.html" height="554px" width="100%" scrolling="no"></iframe>
 
 [Run the Block Shape Sorter MicroSim Fullscreen](../../sims/block-shape-sorter/main.html){ .md-button .md-button--primary }
 

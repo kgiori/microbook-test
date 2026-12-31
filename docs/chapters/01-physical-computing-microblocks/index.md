@@ -245,7 +245,7 @@ The sorting activity below lets learners practice exactly that.
 
 #### Diagram: Sensor or Actuator Sorter
 
-<iframe src="../../sims/sensor-actuator-sorter/main.html" height="414px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/sensor-actuator-sorter/main.html" height="446px" width="100%" scrolling="no"></iframe>
 
 [Run the Sensor or Actuator Sorter MicroSim Fullscreen](../../sims/sensor-actuator-sorter/main.html){ .md-button .md-button--primary }
 
@@ -336,7 +336,7 @@ With MicroBlocks, the V2 has two ways to send messages wirelessly. It can use th
 
 #### Diagram: micro:bit V2 Parts Explorer
 
-<iframe src="../../sims/microbit-v2-parts-explorer/main.html" height="574px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/microbit-v2-parts-explorer/main.html" height="630px" width="100%" scrolling="no"></iframe>
 
 [Run the micro:bit V2 Parts Explorer MicroSim Fullscreen](../../sims/microbit-v2-parts-explorer/main.html){ .md-button .md-button--primary }
 
@@ -445,7 +445,7 @@ The last row of the table is the one to remember. Blocks remove syntax errors, b
 
 #### Diagram: Syntax and Logic Error Hunt (Python-like)
 
-<iframe src="../../sims/syntax-error-hunt/main.html" height="504px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/syntax-error-hunt/main.html" height="560px" width="100%" scrolling="no"></iframe>
 
 [Run the Syntax Error Hunt MicroSim Fullscreen](../../sims/syntax-error-hunt/main.html){ .md-button .md-button--primary }
 

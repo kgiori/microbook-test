@@ -11,7 +11,7 @@ status: built
 
 # micro:bit V2 Parts Explorer
 
-<iframe src="main.html" height="574px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="630px" width="100%" scrolling="no"></iframe>
 
 [Run the micro:bit V2 Parts Explorer MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -22,6 +22,8 @@ status: built
 **Quiz** mode asks 6 questions in a fixed order. For each one, the learner selects the matching part. The sim marks the answer, highlights the correct part, and flips the board if that part is on the other side. Part positions are simplified for teaching.
 
 ## How to Use
+
+The question or task for the current step is always in the yellow band under the title.
 
 1. In **Explore** mode, select parts on the front of the board and read their roles.
 2. Choose **Show back of board** and explore the parts there.
@@ -37,7 +39,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/microbit-v2-parts-explorer/main.html"
-        height="574px"
+        height="630px"
         width="100%"
         scrolling="no"></iframe>
 ```

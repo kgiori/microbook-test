@@ -11,7 +11,7 @@ status: built
 
 # Syntax Error Hunt
 
-<iframe src="main.html" height="504px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="560px" width="100%" scrolling="no"></iframe>
 
 [Run the Syntax Error Hunt MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -22,6 +22,8 @@ Each snippet is one line of illustrative code in a Python-like language, shown w
 After each answer the sim reveals the right classification and the reason. It also shows the same idea in blocks. For a syntax error, the blocks cannot be put together that way. For a line that runs but is wrong, the blocks snap together but still have the same mistake. This shows that blocks remove syntax errors, but they do not remove bugs.
 
 ## How to Use
+
+The question or task for the current step is always in the yellow band under the title.
 
 1. Read the goal and the code.
 2. Choose **Runs correctly**, **Syntax error** or **Runs but is wrong**. On a keyboard, press **1**, **2** or **3**.
@@ -35,7 +37,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/syntax-error-hunt/main.html"
-        height="504px"
+        height="560px"
         width="100%"
         scrolling="no"></iframe>
 ```
