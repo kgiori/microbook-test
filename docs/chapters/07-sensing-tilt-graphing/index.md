@@ -391,7 +391,7 @@ Press A, hold the board in the first place, and move it slowly while it records.
 
 Was your order right? Try other places too, such as a fridge door, a pair of headphones or a toy motor. Which place gave the biggest number of all? Some places only give a big number when the board is in just the right spot, so move the board around slowly and keep the highest number you see.
 
-To log for hours, such as the temperature near a window overnight, put `temperature (°C)` in the `graph` block and raise the wait to 1000 milliseconds. The graph is drawn by the MicroBlocks editor on the computer, so the computer must stay awake and the cable must stay plugged in.
+To log for hours, such as the temperature near a window overnight, put `temperature (°C)` in the `graph` block and raise the wait to 1000 milliseconds. The graph is drawn by the MicroBlocks editor on the computer, so the computer must stay awake. If the board needs to sense in a place where the USB cable doesn't reach, power it from a battery pack and connect over Bluetooth (BLE), as in the magnetic field hunt. The computer then has to stay awake and within Bluetooth range of the board.
 
 ## Finished Early?
 
