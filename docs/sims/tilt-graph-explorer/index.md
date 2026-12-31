@@ -3,7 +3,7 @@ title: Tilt and Graph Explorer
 description: "Predict how tilt x and tilt y respond when a micro:bit is tipped, tip a virtual board while a graph draws both values, then match four finished graphs to the motions that drew them."
 social:
    cards: false
-status: built
+status: approved
 ---
 
 # Tilt and Graph Explorer
