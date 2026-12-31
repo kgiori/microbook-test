@@ -8,7 +8,7 @@ status: built
 
 # Tilt and Graph Explorer
 
-<iframe src="main.html" height="624px" width="100%" scrolling="no"></iframe>
+<iframe src="main.html" height="684px" width="100%" scrolling="no"></iframe>
 
 [Run the Tilt and Graph Explorer MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
@@ -26,6 +26,8 @@ The graphs in this sim are illustrative: the sim computes them as 100 × sin(ang
 
 ## How to Use
 
+The question or task for the current step is always in the yellow band under the title.
+
 1. Answer the two prediction questions. Press **Next question** after the first one.
 2. Move the **X angle** slider. The right edge down is positive, and the left edge down is negative.
 3. Move the **Y angle** slider. The edge nearest you down is positive, and the farthest edge down is negative.
@@ -39,7 +41,7 @@ You can add this MicroSim to any web page by adding this to your HTML:
 
 ```html
 <iframe src="https://kgiori.github.io/microbook-test/sims/tilt-graph-explorer/main.html"
-        height="624px"
+        height="684px"
         width="100%"
         scrolling="no"></iframe>
 ```

@@ -250,7 +250,7 @@ Was your guess right? The red line goes down to -100 for the left tip and up to 
 
 In case you don't have a micro:bit, you can visualize tilt data using the virtual board below. In the **Tilt and Graph Explorer**, you tip a board by moving two sliders, and the sim draws the `tilt x` and `tilt y` lines as you go. After you have explored, switch to the second activity: the sim shows a finished graph, and you work out which motion drew it. It shows `tilt x` and `tilt y` only, so try `tilt z` on a real board. You can use it with or without a real board.
 
-<iframe src="../../sims/tilt-graph-explorer/main.html" height="624px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/tilt-graph-explorer/main.html" height="684px" width="100%" scrolling="no"></iframe>
 
 [Run the Tilt and Graph Explorer MicroSim Fullscreen](../../sims/tilt-graph-explorer/main.html){ .md-button .md-button--primary }
 

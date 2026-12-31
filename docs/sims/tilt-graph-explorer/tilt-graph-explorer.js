@@ -1,5 +1,5 @@
 // Tilt and Graph Explorer - p5.js MicroSim for Learning MicroBlocks, Chapter 7
-// CANVAS_HEIGHT: 620
+// CANVAS_HEIGHT: 680
 // The learner tips a virtual micro:bit with two angle sliders. The board reports
 //   tilt x = round(100 * sin(x angle))   (right edge down is positive)
 //   tilt y = round(100 * sin(y angle))   (the edge nearest the learner down is positive)
@@ -12,12 +12,15 @@
 
 // ---- Layout (width responsive, fixed height) ----
 let canvasWidth = 400;            // replaced by the container width
-let drawHeight = 470;             // drawing region, no controls in here
+let drawHeight = 530;             // drawing region, no controls in here
 let controlHeight = 150;          // four rows of controls
 let canvasHeight = drawHeight + controlHeight;
 let margin = 20;
 let sliderLeftMargin = 190;       // room for the slider labels
 let defaultTextSize = 16;
+const BANNER_Y = 40;              // the question or task band, just under the title
+const BANNER_H = 56;
+const CONTENT_Y = 104;            // everything else starts below the band
 const ROW_Y = 5;                  // first row y offset inside the control region
 const ROW_STEP = 35;
 
@@ -223,7 +226,7 @@ function resetAll() {
   predAnswered = false;
   resetMatch();
   mode = 'explore';
-  message = PREDICTIONS[0].q + ' Choose an answer.';
+  message = '';
   lockSliders(true);
   updateControls();
 }
@@ -262,7 +265,7 @@ function onPredict(choice) {
   if (predIndex === 1) {
     predIndex = 2;
     lockSliders(false);
-    message = verdict + p.why + ' Now tip the board: move the X angle and Y angle sliders and watch the numbers and the lines.';
+    message = verdict + p.why;
   } else {
     message = verdict + p.why;
   }
@@ -273,7 +276,7 @@ function onNextQuestion() {
   if (predIndex !== 0 || !predAnswered) return;
   predIndex = 1;
   predAnswered = false;
-  message = PREDICTIONS[1].q + ' Choose an answer.';
+  message = '';
   updateControls();
 }
 
@@ -325,7 +328,7 @@ function onNextGraph() {
     attemptsLeft = MAX_ATTEMPTS;
     resolved = false;
     motionSelect.selected('');
-    message = 'Pick the motion that drew this graph and press Check. You get two attempts.';
+    message = 'You get two attempts.';
   } else {
     matchDone = true;
     const n = results.filter(r => r === true).length;
@@ -411,14 +414,45 @@ function draw() {
   text('Tilt and Graph Explorer', canvasWidth / 2, 8);
   textSize(defaultTextSize);
 
+  drawPromptBanner();
   if (mode === 'explore') drawExploreTop();
   else drawMatchTop();
   drawGraph();
   drawControlLabels();
 }
 
+// The question or task for the current step: large, bold, in a colored band under the title
+function currentPrompt() {
+  if (mode === 'explore') {
+    if (predIndex <= 1) {
+      if (predAnswered) return 'Question ' + (predIndex + 1) + ' of 2 is answered. Press Next question.';
+      return 'Question ' + (predIndex + 1) + ' of 2: ' + PREDICTIONS[predIndex].q;
+    }
+    return 'Tip the board: move the X angle and Y angle sliders, and watch the numbers and the lines.';
+  }
+  if (matchDone) return 'You have finished all four graphs.';
+  if (resolved) return 'Graph ' + (matchIndex + 1) + ' of 4 is finished. Press ' + (matchIndex < GRAPHS.length - 1 ? 'Next graph.' : 'See result.');
+  return 'Graph ' + (matchIndex + 1) + ' of 4: which motion drew this graph? Pick one and press Check.';
+}
+
+function drawPromptBanner() {
+  stroke('goldenrod');
+  strokeWeight(2);
+  fill('lemonchiffon');
+  rect(margin / 2, BANNER_Y, canvasWidth - margin, BANNER_H, 8);
+  strokeWeight(1);
+  noStroke();
+  fill('black');
+  textStyle(BOLD);
+  textSize(18);
+  textAlign(LEFT, CENTER);
+  text(currentPrompt(), margin, BANNER_Y, canvasWidth - 2 * margin, BANNER_H);
+  textStyle(NORMAL);
+  textSize(defaultTextSize);
+}
+
 function drawExploreTop() {
-  const bx = margin, by = 44, bs = 150;
+  const bx = margin, by = CONTENT_Y, bs = 150;
   drawBoard(bx, by, bs);
   noStroke();
   fill('black');
@@ -426,14 +460,14 @@ function drawExploreTop() {
   textSize(defaultTextSize);
   const rx = bx + bs + 24;
   textStyle(BOLD);
-  text('tilt x: ' + tiltX(), rx, 46);
-  text('tilt y: ' + tiltY(), rx, 72);
+  text('tilt x: ' + tiltX(), rx, CONTENT_Y + 2);
+  text('tilt y: ' + tiltY(), rx, CONTENT_Y + 28);
   textStyle(NORMAL);
   fill('dimgray');
-  text(running ? 'Recording the graph' : 'Paused: press Start or move a slider', rx, 100);
+  text(running ? 'Recording the graph' : 'Paused: press Start or move a slider', rx, CONTENT_Y + 56);
   fill('black');
-  text('Lowest edge: ' + lowestEdgeText(), rx, 122);
-  text(message, rx, 148, canvasWidth - rx - margin, 100);
+  text('Lowest edge: ' + lowestEdgeText(), rx, CONTENT_Y + 78);
+  text(message, rx, CONTENT_Y + 104, canvasWidth - rx - margin, 100);
 }
 
 // Top view of the board. The marble rolls toward the lowest edge, like the accelerometer's tiny weight.
@@ -489,12 +523,9 @@ function drawMatchTop() {
   noStroke();
   fill('black');
   textAlign(LEFT, TOP);
-  textStyle(BOLD);
-  textSize(defaultTextSize);
-  text('Graph ' + (matchDone ? 4 : matchIndex + 1) + ' of 4: which motion drew it?', margin, 40);
   textStyle(NORMAL);
   textSize(14);
-  let y = 62;
+  let y = CONTENT_Y;
   for (const k of MOTION_KEYS) {
     textStyle(BOLD);
     text(k + '.', margin, y);
@@ -502,12 +533,12 @@ function drawMatchTop() {
     text(MOTIONS[k].desc, margin + 22, y, canvasWidth - 2 * margin - 22, 36);
     y += textWidth(MOTIONS[k].desc) > canvasWidth - 2 * margin - 22 ? 38 : 20;
   }
-  text(message, margin, max(y + 6, 150), canvasWidth - 2 * margin, 70);
+  text(message, margin, max(y + 6, CONTENT_Y + 88), canvasWidth - 2 * margin, 70);
   textSize(defaultTextSize);
 }
 
 function plotBox() {
-  const px = 56, py = 282;
+  const px = 56, py = 342;
   return { x: px, y: py, w: canvasWidth - px - margin, h: 156 };
 }
 
