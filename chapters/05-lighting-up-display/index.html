@@ -1522,7 +1522,7 @@
 <h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
 <p>Draws images on the 5x5 LED display, responds to buttons, and powers the board from batteries to give a robot face emotions, one part of a Make a Robot project. It delivers the first quick visible win: students attach the micro:bit and a battery pack to a robot they build from cardboard and craft materials. Building the robot body is outside this book, but workshop photos show how fun it is. After this chapter, students can draw emotions on the display, change them with buttons and run a program away from the computer.</p>
 <h2 id="concepts-covered">Concepts Covered<a class="headerlink" href="#concepts-covered" title="Permanent link">&para;</a></h2>
-<p>This chapter covers the following 15 concepts from the learning graph:</p>
+<p>This chapter covers the following 17 concepts from the learning graph:</p>
 <table>
 <thead>
 <tr>
@@ -1538,6 +1538,14 @@
 <tr>
 <td>5x5 LED Display</td>
 <td>60</td>
+</tr>
+<tr>
+<td>Pixel</td>
+<td>22</td>
+</tr>
+<tr>
+<td>X and Y Coordinates</td>
+<td>21</td>
 </tr>
 <tr>
 <td>LED Display Library</td>
@@ -1620,7 +1628,7 @@ By the end of this chapter your robot will show how it feels, using the feelings
 <p>You already know the easiest way to control those lights. The <strong>display</strong> block from Chapter 3 shows a small 5x5 grid right on the block. Each square stands for one LED: a red square is on and a dark square is off. Click a square to switch it on or off.</p>
 <p><img alt="A display block with red squares that draw a smiling face: two eyes and a mouth" src="../../img/examples/ch03/display-smile.png" /></p>
 <p>A new <code>display</code> block already shows a smiley face, as in the picture. Click a square to change it, and click it again to change it back, so you never have to start over. Click the block itself to see the picture on the board.</p>
-<p>When a block needs to name one LED, MicroBlocks uses two numbers, <strong>x</strong> and <strong>y</strong>. The number x counts across from the left and the number y counts down from the top, so (1, 1) is the top left corner and (5, 5) is the bottom right. You have already seen these numbers on the <code>plot</code> block in Chapter 4.</p>
+<p>Each LED is one dot of the picture, which is called a <strong>pixel</strong>. When a block needs to name one pixel, MicroBlocks uses two numbers, <strong>x</strong> and <strong>y</strong>, called its <strong>x and y coordinates</strong>. The number x counts across from the left and the number y counts down from the top, so (1, 1) is the top left corner and (5, 5) is the bottom right. You have already seen these numbers on the <code>plot</code> block in Chapter 4.</p>
 <div class="admonition tip">
 <p class="admonition-title">Challenge: give your smiley a nose</p>
 <p>The <strong>plot</strong> block turns on one LED, and its two inputs are the x and y numbers of that LED. Snap a <code>plot</code> block under your <code>display</code> block to add a nose to the smiley face, then click the stack to run it from the top. Predict the x and y numbers before you type them. Which numbers did you use?</p>
