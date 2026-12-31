@@ -92,25 +92,9 @@ Notice what makes this sensor special. Most of the others copy something your ow
 
 Try it, and bring the magnet in slowly from different sides. Was your guess right? The number is not 0 without a magnet, because the Earth is a giant magnet with a weak field of its own. On the test board it rested near 500. A magnet nearby increases the number, and a strong one held close makes it climb way up.
 
-Clicking gives one reading at a time. To watch a reading change, use the `say` block in a `forever` loop, as you did with `button A` in Chapter 4. Remember the expansion arrow on `say`: it lets one block show two or more values at once.
-
-<div class="script-figure" markdown="1">
-
-![A forever loop containing a say block with tilt x, tilt y and tilt z in its three input slots, and a wait 100 millisecs block](../../img/examples/ch07/say-tilt.png)
-
-[Download script](../../img/examples/ch07/say-tilt.png){ download } and drag the file into MicroBlocks to run it.
-{ .script-hint }
-
-</div>
-
-!!! question "Predict"
-    If you hold the board flat on the desk and click this script, what three numbers do you expect in the bubble? What will happen to them when you rotate the board?
-
-Click the script, hold the board flat and watch the `say` bubble. Then tip it slowly in different directions. Flip it over so the back side is facing up and let it lie flat again. Click the script again to stop it. To watch `light level`, `temperature (°C)` or `magnetic field` change, drag one of them out of the Basic Sensors library into another `forever` `say` script. Run only one `forever` loop at a time, because two loops that both use `say` take turns overwriting each other's bubble.
-
 ## Gravity, Acceleration and the Accelerometer
 
-Where do the tilt numbers come from? From a tiny chip called the **accelerometer**, a sensor that measures how the board is being pushed or pulled along three directions at once. To see what it measures, we need two ideas from physics.
+How does the board know which way it is tilted? It uses a tiny chip called the **accelerometer**, a sensor that measures how the board is being pushed or pulled along three directions at once. To see what it measures, we need two ideas from physics.
 
 **Acceleration** is any change in how fast something moves, or in which direction it moves. You feel it when a car pulls away from a stop and presses you into your seat, and when it turns a corner and leans you sideways. **Gravity** is the pull of the Earth that draws every object toward the ground. It is why a dropped pencil falls, and why "down" is the same direction however you hold the pencil.
 
@@ -151,15 +135,31 @@ Here are the four blocks side by side.
 | `tilt z` | The lean up or down through the board, along the z axis | About 100 | Positive face up, negative face down, about 0 on its edge |
 | `acceleration` | The whole pull on the board, all three axes combined | About 100 | Stays near 100 however you tip the board, and goes higher when you shake it |
 
+Clicking gives one reading at a time. To watch the readings change, use the `say` block in a `forever` loop, as you did with `button A` in Chapter 4. Remember the expansion arrow on `say`: it lets one block show two or more values at once. This script shows all four blocks together.
+
+<div class="script-figure" markdown="1">
+
+![A forever loop containing a say block with tilt x, tilt y, tilt z and acceleration in its four input slots, and a wait 100 millisecs block](../../img/examples/ch07/say-tilt-acceleration.png)
+
+[Download script](../../img/examples/ch07/say-tilt-acceleration.png){ download } and drag the file into MicroBlocks to run it.
+{ .script-hint }
+
+</div>
+
 !!! question "Predict"
-    Hold the board flat and run the `say` script from the last section. Now lift the left edge so the right edge is lower. Will `tilt x` become positive or negative? Which number changes if you lift the edge nearest you instead?
+    If you hold the board flat on the desk and click this script, what four numbers do you expect in the bubble? What will happen to them when you rotate the board?
+
+Click the script, hold the board flat and watch the `say` bubble. Then tip it slowly in different directions. Flip it over so the back side is facing up and let it lie flat again. Click the script again to stop it. To watch `light level`, `temperature (°C)` or `magnetic field` change, drag one of them out of the Basic Sensors library into another `forever` `say` script. Run only one `forever` loop at a time, because two loops that both use `say` take turns overwriting each other's bubble.
+
+!!! question "Predict"
+    Hold the board flat and run the `say` script again. Now lift the left edge so the right edge is lower. Will `tilt x` become positive or negative? Which number changes if you lift the edge nearest you instead?
 
 Tilt the board left and right, and forward and back, slowly. Was your guess right? If you guessed differently, you just found something interesting to explore: ask yourself which edge is lowest each time, because gravity always leads you to the answer.
 
 !!! question "Predict"
     You slowly tip the board from lying flat to standing on its edge. What will `acceleration` do? What will it do when you shake the board?
 
-Use the expansion arrow to add `acceleration` as a fourth value in the `say` block, and test your guess. Watch `tilt z` fall while `tilt x` or `tilt y` rises, and notice that `acceleration` hardly moves until you shake the board.
+Run the `say` script again and test your guess. Watch `tilt z` fall while `tilt x` or `tilt y` rises, and notice that `acceleration` hardly moves until you shake the board.
 
 !!! mascot-warning "The numbers wobble"
     ![Blocksie warning](../../img/mascot/warning.png){ class="mascot-admonition-img" }
